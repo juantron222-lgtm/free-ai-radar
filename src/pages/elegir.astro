@@ -199,6 +199,7 @@ const sinExigencia = (id: (typeof IDS_DE_EXIGENCIA)[number]) =>
                         class="btn btn-ghost btn-sm"
                         href={ROUTES.salida(r.ficha.slug)}
                         target="_blank"
+                        data-astro-prefetch="false"
                         rel={tool?.affiliation.isAffiliate ? 'sponsored noopener noreferrer' : 'noopener noreferrer'}
                       >
                         Ir a {r.ficha.nombre}<span class="sr-only"> (se abre en una pestaña nueva)</span>
