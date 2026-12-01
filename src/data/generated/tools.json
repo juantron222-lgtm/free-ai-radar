@@ -13064,8 +13064,8 @@
     ],
     "freeModel": "open_source",
     "tagline": "El sucesor de AutoGen, en Python y .NET.",
-    "descriptionShort": "Framework multilenguaje con licencia MIT para agentes y flujos multiagente en .NET y Python. Trae patrones de grafo —secuencial, concurrente, traspaso, colaboración en grupo—, middleware, puntos de control, humano en el bucle y observabilidad con OpenTelemetry. Su propio repositorio lo presenta como el sucesor de AutoGen.",
-    "verdict": "Si estabas mirando AutoGen, mira esto: Microsoft lo ha archivado y ya no le da ni parches de seguridad, y su repositorio manda aquí a los proyectos nuevos.",
+    "descriptionShort": "Framework multilenguaje con licencia MIT para agentes y flujos multiagente en .NET y Python. Trae patrones de grafo —secuencial, concurrente, traspaso, colaboración en grupo—, middleware, puntos de control, humano en el bucle y observabilidad con OpenTelemetry. El repositorio de AutoGen lo presenta como su sucesor.",
+    "verdict": "Si estabas mirando AutoGen, mira esto: Microsoft lo archivó el 20 de noviembre de 2026, ya no le da ni parches de seguridad, y su repositorio manda aquí a los proyectos nuevos.",
     "freePlan": {
       "summary": "Publicado con licencia MIT, para Python y .NET. Sin cuotas ni cuenta propias: el coste es el del modelo que se conecte.",
       "limits": [
@@ -13078,14 +13078,14 @@
       "hasWatermark": "no",
       "commercialUse": "yes",
       "creditReset": "none",
-      "verifiedAt": "2026-08-19",
+      "verifiedAt": "2026-12-01",
       "includedCapabilities": [
         {
           "capability": "multi-agent",
           "condition": "biblioteca de código abierto; necesita un modelo",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-12",
+            "checkedAt": "2026-12-01",
             "scope": "local",
             "sourceUrl": "https://github.com/microsoft/agent-framework",
             "sourceKind": "repo",
@@ -13097,7 +13097,7 @@
           "condition": "biblioteca de código abierto; necesita un modelo",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-12",
+            "checkedAt": "2026-12-01",
             "scope": "local",
             "sourceUrl": "https://github.com/microsoft/agent-framework",
             "sourceKind": "repo",
@@ -13126,21 +13126,21 @@
         "label": "Repositorio oficial",
         "kind": "repo",
         "publisher": "github.com",
-        "checkedAt": "2026-08-19"
+        "checkedAt": "2026-12-01"
       },
       {
         "url": "https://github.com/microsoft/autogen",
         "label": "Repositorio de AutoGen: estado",
         "kind": "repo",
         "publisher": "github.com",
-        "checkedAt": "2026-10-17"
+        "checkedAt": "2026-12-01"
       },
       {
         "url": "https://raw.githubusercontent.com/microsoft/agent-framework/main/LICENSE",
         "label": "Licencia oficial (MIT)",
         "kind": "repo",
         "publisher": "raw.githubusercontent.com",
-        "checkedAt": "2026-10-12"
+        "checkedAt": "2026-12-01"
       }
     ],
     "evidence": [
@@ -13149,8 +13149,8 @@
         "outcome": "stated",
         "sourceUrl": "https://github.com/microsoft/agent-framework",
         "sourceKind": "repo",
-        "checkedAt": "2026-08-19",
-        "quote": "an open, multi-language framework for building production-grade AI agents and multi-agent workflows in .NET and Python · graph-based patterns (sequential, concurrent, handoff, group collaboration) · agent skills and tool integration across multiple LLM providers · MIT license.",
+        "checkedAt": "2026-12-01",
+        "quote": "Microsoft Agent Framework (MAF) is an open, multi-language framework for building production-grade AI agents and multi-agent workflows in .NET and Python. · Build multi-agent systems with graph-based workflows supporting sequential, concurrent, handoff, and group collaboration patterns; includes checkpointing, streaming, human-in-the-loop, and time-travel",
         "scope": "local"
       },
       {
@@ -13158,12 +13158,12 @@
         "outcome": "stated",
         "sourceUrl": "https://github.com/microsoft/agent-framework",
         "sourceKind": "repo",
-        "checkedAt": "2026-10-17",
+        "checkedAt": "2026-12-01",
         "quote": "MIT license · A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET",
         "scope": "local"
       },
       {
-        "checkedAt": "2026-10-12",
+        "checkedAt": "2026-12-01",
         "scope": "local",
         "field": "freePlan.commercialUse",
         "outcome": "stated",
@@ -13172,10 +13172,11 @@
         "quote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software"
       }
     ],
-    "nextReviewAt": "2026-11-17",
-    "lastVerifiedAt": "2026-08-19",
-    "updatedAt": "2026-10-17",
-    "access": {}
+    "nextReviewAt": "2027-03-01",
+    "lastVerifiedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "access": {},
+    "auditNotes": "Revisada el 1 de diciembre de 2026: el repositorio, que el 22 de noviembre devolvía 404, vuelve a responder con la misma licencia MIT. El repositorio de AutoGen quedó archivado el 20 de noviembre de 2026 («This repository was archived by the owner on Nov 20, 2026»)."
   },
   {
     "id": "tool_midjourney",
@@ -14691,7 +14692,7 @@
       "en"
     ],
     "privacy": {
-      "dataRetention": "OpenCode dice que sólo guarda tus datos cuando usas sus modelos gratuitos."
+      "dataRetention": "Según su documentación, con varios modelos gratuitos (Big Pickle, Tidepool, Seaglass, Iceman, Flint 40B, Nemotron) los datos se guardan o pueden usarse para mejorar el modelo; DeepSeek V4.1 Flash Free y Hy4 flash Free siguen una política de cero retención."
     },
     "descriptionLong": "",
     "pros": [],
@@ -14727,31 +14728,29 @@
     "licence": "MIT",
     "platforms": [
       "cli",
-      "extension",
       "windows",
       "macos",
       "linux",
       "web"
     ],
     "freeModel": "open_source",
-    "tagline": "Agente de programación de código abierto para terminal, escritorio y editor, con modelos gratuitos que se usan sin crear cuenta.",
-    "descriptionShort": "Agente de programación de código abierto (MIT) que trabaja en la terminal, en una app de escritorio, en la web o como extensión del editor. La herramienta es gratuita y trae modelos gratuitos; con otros proveedores pagas lo que cobren ellos.",
-    "verdict": "La herramienta es gratis y abierta, y trae modelos gratuitos que se usan sin crear cuenta. A cambio, con esos modelos OpenCode sí guarda tus datos; con tus propias claves o modelos locales pagas, o no, lo que cobre ese proveedor.",
+    "tagline": "Agente de programación de código abierto para escritorio, terminal y móvil, con modelos gratuitos que se usan sin crear cuenta.",
+    "descriptionShort": "Agente de programación de código abierto (MIT) que trabaja en una app de escritorio, en la terminal, desde el móvil o desde tu propio código con su SDK. La herramienta es gratuita y trae modelos gratuitos; para más, tu suscripción u OpenCode Go.",
+    "verdict": "La herramienta es gratis y abierta, y trae modelos gratuitos que se usan sin crear cuenta. Pero esos modelos son temporales, y con varios de ellos tus datos se guardan para mejorar el modelo: mira cuál eliges antes de pegarle código privado.",
     "freePlan": {
       "requiresSignup": "no",
       "requiresCreditCard": "unverified",
       "hasWatermark": "unverified",
       "commercialUse": "yes",
       "creditReset": "none",
-      "verifiedAt": "2026-11-01",
-      "summary": "Gratis y de código abierto (MIT). Trae un conjunto de modelos gratuitos que se usan sin crear cuenta; con otros proveedores puede haber costes, los de ese proveedor.",
+      "verifiedAt": "2026-12-01",
+      "summary": "Gratis y de código abierto (MIT). Trae modelos gratuitos, por tiempo limitado, que se usan sin crear cuenta; para más, tu propia suscripción u OpenCode Go desde 10 $/mes.",
       "limits": [
         "La herramienta es gratuita y de código abierto (MIT)",
         "Trae modelos gratuitos que se usan sin crear cuenta",
-        "Los modelos gratuitos los lista su documentación (Big Pickle, GLM-5.3-Flash Free, DeepSeek V4.1 Flash Free y otros)",
-        "Con otros proveedores puede haber costes: los de ese proveedor",
-        "Con los modelos gratuitos, OpenCode guarda tus datos",
-        "En Windows recomiendan usarlo dentro de WSL"
+        "Los modelos gratuitos son por tiempo limitado y cambian; los lista su documentación (Big Pickle, DeepSeek V4.1 Flash Free, Nemotron 3.5 y otros)",
+        "Para más modelos: tu propia suscripción (ChatGPT Plus o Pro, GitHub Copilot) u OpenCode Go, desde 10 $/mes",
+        "Con varios modelos gratuitos, tus datos se guardan y pueden usarse para mejorar el modelo"
       ],
       "includedCapabilities": [
         {
@@ -14759,11 +14758,11 @@
           "condition": "con sus modelos gratuitos, sin cuenta",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-11-01",
+            "checkedAt": "2026-12-01",
             "scope": "product",
             "sourceUrl": "https://opencode.ai/",
             "sourceKind": "official",
-            "quote": "OpenCode comes with a set of free models that you can use without creating an account."
+            "quote": "OpenCode comes with a set of free models. No account needed."
           }
         }
       ]
@@ -14775,7 +14774,7 @@
       "tool-use"
     ],
     "startEffort": "install",
-    "startEffortReason": "Se instala con un comando (curl, npm, Homebrew, Chocolatey o Scoop) o como app de escritorio.",
+    "startEffortReason": "Se instala con un comando (curl, npm, Homebrew y otros), como binario o como app de escritorio. En Windows no hay gestores de paquetes: binario o app.",
     "scores": {
       "freeReal": 8,
       "usefulness": 8,
@@ -14789,51 +14788,51 @@
         "label": "Web oficial",
         "kind": "official",
         "publisher": "opencode.ai",
-        "checkedAt": "2026-11-01"
+        "checkedAt": "2026-12-01"
       },
       {
         "url": "https://opencode.ai/docs/",
         "label": "Documentación",
         "kind": "docs",
         "publisher": "opencode.ai",
-        "checkedAt": "2026-11-01"
+        "checkedAt": "2026-12-01"
       },
       {
         "url": "https://opencode.ai/docs/zen/",
         "label": "Modelos y precios",
         "kind": "pricing",
         "publisher": "opencode.ai",
-        "checkedAt": "2026-11-01"
+        "checkedAt": "2026-12-01"
       },
       {
         "url": "https://github.com/anomalyco/opencode",
         "label": "Repositorio oficial",
         "kind": "repo",
         "publisher": "github.com",
-        "checkedAt": "2026-11-01"
+        "checkedAt": "2026-12-01"
       }
     ],
     "evidence": [
       {
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "scope": "product",
         "field": "freePlan.limits",
         "outcome": "stated",
         "sourceUrl": "https://opencode.ai/",
         "sourceKind": "official",
-        "quote": "OpenCode is 100% free to use. It also comes with a set of free models. There might be additional costs if you connect any other provider."
+        "quote": "The easiest way to start is to download OpenCode and use the free models. No account needed. For more, bring your own subscription or use OpenCode Go."
       },
       {
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "scope": "product",
         "field": "freePlan.requiresSignup",
         "outcome": "stated",
         "sourceUrl": "https://opencode.ai/",
         "sourceKind": "official",
-        "quote": "OpenCode comes with a set of free models that you can use without creating an account."
+        "quote": "OpenCode comes with a set of free models. No account needed."
       },
       {
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "scope": "local",
         "field": "freePlan.commercialUse",
         "outcome": "stated",
@@ -14842,7 +14841,7 @@
         "quote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software"
       },
       {
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "scope": "local",
         "field": "openSource",
         "outcome": "stated",
@@ -14851,19 +14850,20 @@
         "quote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software"
       },
       {
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "scope": "product",
         "field": "capabilities",
         "outcome": "stated",
         "sourceUrl": "https://opencode.ai/",
         "sourceKind": "official",
-        "quote": "OpenCode is an open source agent that helps you write code in your terminal, IDE, or desktop."
+        "quote": "OpenCode is an open source coding agent. Use it in the desktop app, in the terminal, on your phone or from your own code with the SDK."
       }
     ],
     "id": "tool_opencode",
-    "nextReviewAt": "2026-12-01",
-    "lastVerifiedAt": "2026-11-01",
-    "updatedAt": "2026-11-01"
+    "nextReviewAt": "2026-12-31",
+    "lastVerifiedAt": "2026-12-01",
+    "updatedAt": "2026-11-01",
+    "auditNotes": "Revisada el 1 de diciembre de 2026: la portada cambió (app móvil, OpenCode Go desde 10 $/mes, inicio de sesión con ChatGPT Plus/Pro o GitHub Copilot) y ya no dice «100% free»; la gratuidad de la herramienta descansa en la licencia MIT. GLM-5.3-Flash Free ya no está entre los modelos gratuitos. La documentación actual dice que los gestores de paquetes de Windows no están soportados y ya no recomienda WSL. La extensión para editores sólo aparece en la documentación V1 («a previous version of the docs»), así que se retira de plataformas. Sin fechas del fabricante para estos cambios: no van al changelog."
   },
   {
     "skillLevel": "beginner",
