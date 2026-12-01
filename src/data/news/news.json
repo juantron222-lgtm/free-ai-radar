@@ -1,5 +1,110 @@
 [
   {
+    "id": "news-2026-11-30-clipstral",
+    "slug": "clipstral-busqueda-en-imagen-video-y-texto",
+    "title": "Clipstral, de Mistral: 1.200 millones de parámetros con Apache 2.0 que buscan imagen, vídeo y texto en el mismo espacio",
+    "author": "Redacción de Free AI Radar",
+    "summary": "Mistral publicó el 30 de noviembre Mistral Multimodal Embed, al que llama Clipstral: un modelo de pesos abiertos que mete imágenes, vídeos y texto multilingüe en un mismo espacio de representación. Lo importante para quien quiera usarlo está en una frase del anuncio: los pesos y el código de inferencia están en Hugging Face bajo licencia Apache 2.0, con el informe técnico al lado.",
+    "impact": "Lo que resuelve se entiende con un ejemplo: cuando imagen, vídeo y texto comparten espacio, buscar dentro de una colección, clasificarla o quitarle duplicados se reduce a buscar el vecino más cercano, y la consulta puede ser una frase o directamente una imagen parecida. El hueco que dicen llenar es concreto: los codificadores abiertos de hoy pierden precisión en alta resolución, cortan el texto a 32 o 77 tokens, van sólo en inglés y muchos no tocan vídeo. Las comparaciones son suyas y están sin contrastar.",
+    "category": "modelo-multimodal",
+    "eventType": "lanzamiento",
+    "availability": "available",
+    "publishedAt": "2026-11-30",
+    "checkedAt": "2026-12-01",
+    "officialUrl": "https://mistral.ai/news/mistral-multimodal-embed/",
+    "sources": [
+      {
+        "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+        "kind": "official",
+        "label": "Introducing Mistral Multimodal Embed",
+        "checkedAt": "2026-12-01",
+        "publisher": "mistral.ai"
+      }
+    ],
+    "relatedTools": [],
+    "affectsFreePlan": "unverified",
+    "verification": "verified",
+    "status": "published",
+    "unconfirmed": [],
+    "frontPage": true,
+    "image": {
+      "file": "clipstral-busqueda-en-imagen-video-y-texto.webp",
+      "alt": "Discos turquesa, cintas doradas y motas finas de luz flotando en un mismo espacio oscuro, agrupado cada tipo con los suyos.",
+      "kind": "ilustracion-ia",
+      "generator": "ChatGPT (OpenAI)"
+    }
+  },
+  {
+    "id": "news-2026-11-30-google-entrenamiento",
+    "slug": "google-historial-sin-entrenar-modelos",
+    "title": "Google separa guardar el historial de entrenar con él: un ajuste nuevo deja decir que no sin apagar nada",
+    "author": "Redacción de Free AI Radar",
+    "summary": "Google anunció el 30 de noviembre un ajuste que hasta ahora no existía: se puede mantener encendido el historial de servicios de Búsqueda y, a la vez, decir que no a que la actividad futura en esos servicios —Búsqueda, Maps y Shopping— se use para entrenar modelos generativos. Antes las dos cosas venían en el mismo paquete, y quien no quería lo segundo tenía que renunciar a lo primero.",
+    "impact": "Conviene leer dos palabras del anuncio antes de ir a buscarlo. La primera es «futura»: lo que se excluye es la actividad de aquí en adelante, y el texto no dice nada de lo ya recogido. La segunda es el calendario, porque el ajuste no está hoy en todas las cuentas: dicen que se despliega en todo el mundo «a lo largo de los próximos meses». Cuando llegue, se mira y se cambia en la página del historial de servicios de Búsqueda. Es un aviso breve —cuatro frases— pero toca a cualquiera que use el buscador.",
+    "category": "privacidad-licencias",
+    "eventType": "lanzamiento",
+    "availability": "limited",
+    "publishedAt": "2026-11-30",
+    "checkedAt": "2026-12-01",
+    "officialUrl": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "sources": [
+      {
+        "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+        "kind": "official",
+        "label": "We're rolling out a new model training control for Search Services History",
+        "checkedAt": "2026-12-01",
+        "publisher": "blog.google"
+      }
+    ],
+    "relatedTools": [],
+    "affectsFreePlan": "unverified",
+    "verification": "verified",
+    "status": "published",
+    "unconfirmed": [],
+    "frontPage": true,
+    "image": {
+      "file": "google-historial-sin-entrenar-modelos.webp",
+      "alt": "Una vasija oscura y cerrada de la que sale un hilo de luz dorada que se bifurca: una rama sigue a lo lejos y la otra termina en un tapón.",
+      "kind": "ilustracion-ia",
+      "generator": "ChatGPT (OpenAI)"
+    }
+  },
+  {
+    "id": "news-2026-11-30-olmicro",
+    "slug": "olmicro-cinco-modelos-base-abiertos",
+    "title": "Olmicro: cinco modelos base de 275M a 2.700M con los datos, el código y 1.707 puntos intermedios encima de la mesa",
+    "author": "Redacción de Free AI Radar",
+    "summary": "Ai2 publicó el 30 de noviembre Olmicro, cinco modelos base que van de 275 millones a 2.700 millones de parámetros, entrenados con la misma receta y pensados para estudiar y adaptar modelos con recursos de cómputo modestos. Lo que los distingue no es el tamaño: es que abren el proceso entero —los cinco modelos, los puntos intermedios, los datos de entrenamiento, el código y los resultados de evaluación—.",
+    "impact": "Son 1.707 puntos intermedios, guardados cada mil pasos, que es lo que permite mirar cuándo aparece cada capacidad en vez de aceptar el modelo acabado. Los cinco llegan a 64.000 tokens de contexto y la arquitectura híbrida —80 % de capas recurrentes, 20 % de atención completa— baja la memoria con entradas largas. Dos salvedades. Son modelos base, no de instrucciones: no se conversa con ellos tal cual. Y el anuncio los llama completamente abiertos, pero no nombra ninguna licencia: esa parte hay que mirarla en la ficha de cada modelo.",
+    "category": "local-open-source",
+    "eventType": "lanzamiento",
+    "availability": "available",
+    "publishedAt": "2026-11-30",
+    "checkedAt": "2026-12-01",
+    "officialUrl": "https://huggingface.co/blog/allenai/olmicro",
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/allenai/olmicro",
+        "kind": "official",
+        "label": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+        "checkedAt": "2026-12-01",
+        "publisher": "huggingface.co/blog"
+      }
+    ],
+    "relatedTools": [],
+    "affectsFreePlan": "unverified",
+    "verification": "verified",
+    "status": "published",
+    "unconfirmed": [],
+    "frontPage": true,
+    "image": {
+      "file": "olmicro-cinco-modelos-base-abiertos.webp",
+      "alt": "Cinco poliedros de cristal de tamaño creciente alineados sobre una superficie oscura, con su estructura interna a la vista y un rastro de puntos de luz detrás.",
+      "kind": "ilustracion-ia",
+      "generator": "ChatGPT (OpenAI)"
+    }
+  },
+  {
     "id": "news-2026-11-23-claude-retiradas",
     "slug": "claude-retira-sonnet-45-y-opus-45",
     "title": "Anthropic marca la retirada de Claude Opus 4.5 para enero, y la de Sonnet 4.5 vence el 30 de noviembre",
