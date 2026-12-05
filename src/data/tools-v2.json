@@ -3332,13 +3332,13 @@
   {
     "id": "tool_cursor",
     "slug": "cursor",
-    "name": "Cursor",
-    "tagline": "Editor completo con agentes; su plan gratuito vive ahora dentro de The X Subscription.",
-    "descriptionShort": "Un editor de código con IA integrada, no una extensión: sustituye al editor. Desde agosto de 2026 es de SpaceX y desde el 12 de octubre se vende dentro de The X Subscription, junto a Grok y X Premium. El plan gratuito da «Limited agent requests» de un fondo de uso que comparte con Grok y se renueva cada semana, sin publicar cuánto.",
+    "name": "Grok Build (antes Cursor)",
+    "tagline": "El editor con agentes que antes se llamaba Cursor: desde el 30 de noviembre de 2026 es Grok Build, con un plan gratuito de uso limitado.",
+    "descriptionShort": "Un editor de código con IA integrada, no una extensión: sustituye al editor. Era Cursor; SpaceX lo compró en agosto de 2026 y desde el 30 de noviembre se llama Grok Build. El plan gratuito da peticiones de agente y de chat «limitadas», de un fondo de uso que comparte con el resto de Grok y se renueva cada semana, sin publicar cuánto.",
     "descriptionLong": "Cursor es un fork de VS Code con IA integrada: entiende el proyecto entero, edita varios archivos a la vez y trabaja con agentes locales y en la nube. SpaceX completó su compra el 14 de agosto de 2026 y, desde el 12 de octubre, sus planes se venden como parte de The X Subscription, que junta Cursor, Grok y X Premium. El plan gratuito incluye peticiones de agente y de chat limitadas, de un fondo de uso compartido con Grok que se renueva cada semana. Quien ya pagaba Cursor puede quedarse en su plan anterior.",
     "kind": "agent",
     "verification": "partially_verified",
-    "nextReviewAt": "2027-01-18",
+    "nextReviewAt": "2027-01-05",
     "categorySlug": "codigo",
     "secondaryCategories": [
       "agentes"
@@ -3354,31 +3354,31 @@
     ],
     "freeModel": "freemium",
     "freePlan": {
-      "summary": "Plan gratuito de The X Subscription: peticiones de agente y de chat limitadas, de un fondo de uso compartido con Grok que se renueva cada semana. No publica la cantidad ni si pide tarjeta. El plan de pago más barato es Plus, 8 $ al mes, sólo con modelos Grok; Premium, 30 $, incluye las ventajas de Cursor Pro.",
+      "summary": "Plan gratuito de Grok: peticiones de chat y de agente de Grok Build limitadas, de un fondo de uso compartido con el resto de Grok que se renueva cada semana. No publica la cantidad ni si pide tarjeta. El plan de pago más barato es Plus, 8 $ al mes; desde Premium, 30 $, los modelos de terceros en Grok Build se cobran aparte.",
       "limits": [
         "Peticiones de agente y de chat limitadas: la cantidad no se publica",
-        "El fondo de uso se comparte con Grok y se renueva cada semana",
-        "La página de precios ya no dice si pide tarjeta",
-        "Plan de pago más barato: Plus, 8 $/mes, sólo con modelos Grok",
-        "Premium, 30 $/mes, incluye lo de Cursor Pro"
+        "El fondo de uso se comparte con todo Grok (chat, imagen y vídeo, voz, Build y Bot) y se renueva cada semana",
+        "La página de precios no dice si pide tarjeta",
+        "Plan de pago más barato: Plus, 8 $/mes",
+        "Los modelos de terceros en Grok Build se cobran aparte"
       ],
       "requiresSignup": "yes",
       "requiresCreditCard": "unverified",
       "hasWatermark": "unverified",
       "commercialUse": "unverified",
       "creditReset": "weekly",
-      "verifiedAt": "2026-11-19",
+      "verifiedAt": "2026-12-05",
       "includedCapabilities": [
         {
           "capability": "repository-editing",
-          "condition": "peticiones de agente limitadas, sin cifra publicada, de un fondo compartido con Grok",
+          "condition": "peticiones de agente limitadas, sin cifra publicada, de un fondo de uso compartido con el resto de Grok",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-11-19",
+            "checkedAt": "2026-12-05",
             "scope": "product",
-            "sourceUrl": "https://cursor.com/pricing",
+            "sourceUrl": "https://grok.com/pricing",
             "sourceKind": "pricing",
-            "quote": "Free · $0 · Limited agent requests · Limited Chat requests"
+            "quote": "Free · $0 · […] Limited Grok Build agent requests"
           }
         }
       ]
@@ -3397,15 +3397,15 @@
       "optOutAvailable": "unverified"
     },
     "officialUrl": "https://cursor.com/",
-    "pricingUrl": "https://cursor.com/pricing",
+    "pricingUrl": "https://grok.com/pricing",
     "docsUrl": "https://cursor.com/docs/agent/overview",
     "sources": [
       {
-        "url": "https://cursor.com/pricing",
-        "label": "Precios oficiales",
+        "url": "https://grok.com/pricing",
+        "label": "Precios de Grok (la de Cursor redirige aquí)",
         "kind": "pricing",
-        "publisher": "cursor.com",
-        "checkedAt": "2026-11-19"
+        "publisher": "grok.com",
+        "checkedAt": "2026-12-05"
       },
       {
         "url": "https://cursor.com/terms-of-service",
@@ -3426,6 +3426,13 @@
         "kind": "official",
         "publisher": "cursor.com",
         "checkedAt": "2026-11-19"
+      },
+      {
+        "url": "https://grok.com/news/cursor-is-now-grok-build",
+        "label": "Cursor is now Grok Build",
+        "kind": "official",
+        "publisher": "grok.com",
+        "checkedAt": "2026-12-05"
       }
     ],
     "scores": {
@@ -3435,7 +3442,7 @@
       "transparency": 6,
       "creatorValue": 8
     },
-    "verdict": "Sigue siendo la forma más cómoda de probar un agente de código dentro de un editor, pero el gratuito cambió el 12 de octubre: ya no se llama Hobby, la página ya no dice si pide tarjeta y el fondo de uso se comparte con Grok. Cuánto entra, no lo publica.",
+    "verdict": "Cambia el nombre, no el editor: Grok Build es la app de Cursor, y según el anuncio el IDE, las sesiones de agente y los modelos de terceros funcionan como antes. El plan gratuito sigue sin decir cuánto uso da, y ese uso sale del mismo fondo que el chat, las imágenes y la voz de Grok.",
     "pros": [],
     "cons": [
       "La cantidad de peticiones del plan gratuito no se publica",
@@ -3448,7 +3455,9 @@
     "alternativeNames": [
       "GitHub Copilot",
       "Windsurf",
-      "Continue.dev"
+      "Continue.dev",
+      "Cursor",
+      "Grok Build"
     ],
     "changelog": [
       {
@@ -3467,6 +3476,12 @@
         "kind": "other",
         "summary": "Cursor pasa a venderse dentro de The X Subscription, con Grok y X Premium. El plan gratuito deja de llamarse Hobby y de decir «No credit card required»; su uso sale de un fondo compartido con Grok que se renueva cada semana. Los planes de pago son Plus (8 $), Premium (30 $, con lo de Cursor Pro), Super (100 $) y Ultra (200 $). Quien ya pagaba Cursor puede quedarse en su plan.",
         "sourceUrl": "https://x.ai/news/x-subscription"
+      },
+      {
+        "date": "2026-11-30",
+        "kind": "other",
+        "sourceUrl": "https://grok.com/news/cursor-is-now-grok-build",
+        "summary": "Cursor pasa a llamarse Grok Build. Según el anuncio, la app de Cursor se convierte en la de escritorio de Grok Build y la experiencia del IDE, las sesiones de agente y los modelos de terceros no cambian. Su página de precios redirige a la de Grok, con un fondo de uso común para todo Grok."
       }
     ],
     "affiliation": {
@@ -3478,26 +3493,26 @@
     },
     "status": "published",
     "detectedAt": "2023-10-01",
-    "lastVerifiedAt": "2026-11-19",
+    "lastVerifiedAt": "2026-12-05",
     "updatedAt": "2026-11-19",
     "evidence": [
       {
-        "checkedAt": "2026-11-19",
+        "checkedAt": "2026-12-05",
         "scope": "product",
         "field": "freePlan.limits",
         "outcome": "stated",
-        "sourceUrl": "https://cursor.com/pricing",
+        "sourceUrl": "https://grok.com/pricing",
         "sourceKind": "pricing",
-        "quote": "Free · $0 · /month · Get started with: · Limited · AI usage · Limited agent requests · Limited Chat requests · Plus · $8 · /month · *Only Grok models are available on this plan · Premium · $30"
+        "quote": "Free · $0 · /month · Get started · Limited · AI usage · AI features · Limited Chat requests · Limited Grok Build agent requests · Plus · $8 · /month · […] Third-party models in Grok Build are billed separately"
       },
       {
-        "checkedAt": "2026-11-19",
+        "checkedAt": "2026-12-05",
         "scope": "product",
         "field": "freePlan.requiresCreditCard",
         "outcome": "not_published",
-        "sourceUrl": "https://cursor.com/pricing",
+        "sourceUrl": "https://grok.com/pricing",
         "sourceKind": "pricing",
-        "lookedFor": "Si el plan gratuito pide tarjeta. La página de precios, ya dentro de The X Subscription, dejó de decir «No credit card required»; sólo dice que los planes de pago admiten tarjeta («Self-serve plans support all major credit and debit cards»)."
+        "lookedFor": "Si el plan gratuito pide tarjeta. La página de precios de Grok, a la que redirige la de Cursor, no lo dice."
       },
       {
         "checkedAt": "2026-11-19",
@@ -3509,13 +3524,13 @@
         "lookedFor": "Si el plan gratuito permite usar comercialmente el código generado. Las condiciones definen las «Suggestions» y las limitaciones sobre ellas, pero no dicen nada de uso comercial."
       },
       {
-        "checkedAt": "2026-11-19",
+        "checkedAt": "2026-12-05",
         "scope": "product",
         "field": "freePlan.creditReset",
         "outcome": "stated",
-        "sourceUrl": "https://cursor.com/pricing",
+        "sourceUrl": "https://grok.com/pricing",
         "sourceKind": "pricing",
-        "quote": "Every tier includes a pool of AI usage shared across Cursor and Grok […] Your allowance refreshes weekly"
+        "quote": "Every tier includes one pool of AI usage shared across Grok […] Your allowance refreshes weekly"
       }
     ],
     "startEffort": "install",
@@ -3527,7 +3542,7 @@
     ],
     "startEffortReason": "Es un editor que se descarga e instala; después basta una cuenta.",
     "licences": {},
-    "auditNotes": "Pasa de `free_real` a `freemium`: hay plan gratuito permanente, pero con las peticiones de agente limitadas y sin cifra publicada. `computer-use` no se marca: controla un navegador, no tu ordenador.",
+    "auditNotes": "Pasa de `free_real` a `freemium`: hay plan gratuito permanente, pero con las peticiones de agente limitadas y sin cifra publicada. `computer-use` no se marca: controla un navegador, no tu ordenador. Cambio del 5 de diciembre de 2026, aprobado por Juan: Cursor se presenta ahora como Grok Build (anuncio del 30 de noviembre). Se mantiene el slug cursor para no romper enlaces ni perder posicionamiento; el nombre visible pasa a «Grok Build (antes Cursor)». La nota «*Only Grok models are available on this plan» desapareció del plan Plus.",
     "access": {},
     "productType": "ide"
   },
@@ -7007,11 +7022,11 @@
     "useCases": [],
     "freeModel": "freemium",
     "freePlan": {
-      "summary": "El plan Free de 0 $/mes de The X Subscription incluye generación de imágenes con límite («Limited»); la de vídeo no aparece en Free. El uso sale de un fondo compartido con Cursor que se renueva cada semana; xAI no publica la cantidad. El plan de pago más barato es Plus, 8 $ al mes.",
+      "summary": "El plan Free de Grok, a 0 $/mes, incluye generación de imágenes «Limited»; el vídeo no está ni en Free ni en Plus: empieza en Premium, 30 $ al mes. El uso sale de un fondo común a todo Grok que se renueva cada semana; xAI no publica la cantidad.",
       "limits": [
         "Generación de imágenes: limitada en el plan Free",
-        "Generación de vídeo: no incluida en el plan Free",
-        "El uso sale de un fondo compartido con Cursor que se renueva cada semana; la cantidad no se publica",
+        "Generación de vídeo: no incluida en Free ni en Plus; desde Premium, 30 $/mes",
+        "El uso sale de un fondo común a todo Grok (chat, imagen y vídeo, voz, Build y Bot) que se renueva cada semana; la cantidad no se publica",
         "Plan de pago más barato: Plus, 8 $/mes"
       ],
       "requiresSignup": "yes",
@@ -7019,7 +7034,7 @@
       "hasWatermark": "unverified",
       "commercialUse": "unverified",
       "creditReset": "weekly",
-      "verifiedAt": "2026-11-22",
+      "verifiedAt": "2026-12-05",
       "excludedCapabilities": [
         "text-to-video",
         "image-to-video"
@@ -7054,11 +7069,11 @@
         "checkedAt": "2026-08-13"
       },
       {
-        "url": "https://x.ai/pricing",
+        "url": "https://grok.com/pricing",
         "label": "Página oficial de precios",
         "kind": "pricing",
-        "publisher": "x.ai",
-        "checkedAt": "2026-10-17"
+        "publisher": "grok.com",
+        "checkedAt": "2026-12-05"
       },
       {
         "url": "https://x.ai/grok",
@@ -7119,16 +7134,16 @@
     },
     "status": "published",
     "detectedAt": "2026-08-12",
-    "lastVerifiedAt": "2026-11-22",
+    "lastVerifiedAt": "2026-12-05",
     "updatedAt": "2026-11-22",
     "evidence": [
       {
         "field": "freePlan.limits",
         "outcome": "stated",
-        "sourceUrl": "https://x.ai/pricing",
+        "sourceUrl": "https://grok.com/pricing",
         "sourceKind": "pricing",
-        "checkedAt": "2026-11-22",
-        "quote": "Free · $0 · /month · Limited · AI usage · Limited Chat requests · Limited agent requests · Compare features across plans · Image generation (Imagine) · Limited · Video generation · Plus · $8",
+        "checkedAt": "2026-12-05",
+        "quote": "Free · $0 /month · Get started · Plus · $8 /month · Get Plus · Premium · $30 /month · […] Image generation · Limited · Included · Included · Included · Included · Video generation · Not included · Not included · Included · Included · Included [Columnas: Free · Plus · Premium · Super · Ultra.]",
         "scope": "cloud"
       },
       {
@@ -7143,20 +7158,20 @@
       {
         "field": "freePlan.excludedCapabilities",
         "outcome": "stated",
-        "checkedAt": "2026-10-22",
+        "checkedAt": "2026-12-05",
         "scope": "product",
-        "sourceUrl": "https://x.ai/pricing",
+        "sourceUrl": "https://grok.com/pricing",
         "sourceKind": "pricing",
-        "quote": "Compare features across plans · Image generation (Imagine) · Limited · Video generation · Grok API access [En la columna Free, «Image generation (Imagine)» dice «Limited» y «Video generation» no lleva marca; en las de pago, sí.]"
+        "quote": "Video generation · Not included · Not included · Included · Included · Included [Columnas: Free · Plus · Premium · Super · Ultra.]"
       },
       {
-        "checkedAt": "2026-10-22",
+        "checkedAt": "2026-12-05",
         "scope": "product",
         "field": "freePlan.creditReset",
         "outcome": "stated",
-        "sourceUrl": "https://x.ai/pricing",
+        "sourceUrl": "https://grok.com/pricing",
         "sourceKind": "pricing",
-        "quote": "Every tier includes a pool of AI usage shared across Grok and Cursor. Within Grok, the pool covers Chat, Imagine, Voice, and Bot. […] Your allowance refreshes weekly"
+        "quote": "Every tier includes one pool of AI usage shared across Grok […] Your allowance refreshes weekly"
       },
       {
         "checkedAt": "2026-11-22",
@@ -7168,7 +7183,7 @@
         "lookedFor": "Si se puede usar comercialmente lo generado. Los términos dicen «You Own Your User Content» —lo que subes y lo que genera es tuyo—, pero no dicen si puede usarse con fines comerciales."
       }
     ],
-    "auditNotes": "La tarjeta de SuperGrok anuncia «Image and video generation», lo que sugiere que ninguna de las dos está en el plan gratuito; la tabla comparativa dice lo contrario para imagen. Se toma la tabla, que es donde xAI declara plan por plan. Filas de control usadas: SSO y RBAC, marcadas sólo en Enterprise.",
+    "auditNotes": "La tarjeta de SuperGrok anuncia «Image and video generation», lo que sugiere que ninguna de las dos está en el plan gratuito; la tabla comparativa dice lo contrario para imagen. Se toma la tabla, que es donde xAI declara plan por plan. Filas de control usadas: SSO y RBAC, marcadas sólo en Enterprise. Revisada el 5 de diciembre de 2026: x.ai/pricing redirige a grok.com/pricing. La tabla comparativa marca ahora el vídeo como «Not included» también en Plus; el fondo de uso es común a todo Grok (Cursor pasó a llamarse Grok Build el 30 de noviembre).",
     "pricingUrl": "https://x.ai/pricing",
     "startEffortReason": "Hay que iniciar sesión con cuenta de X o correo antes de poder generar.",
     "licences": {},

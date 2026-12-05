@@ -205,7 +205,7 @@ describe('la verificación de agosto de 2026', () => {
     const limits = tool.freePlan.limits.join(' ');
     // Desde el 12 de octubre de 2026 (The X Subscription) la tabla dice «Limited».
     expect(limits).toContain('Generación de imágenes: limitada en el plan Free');
-    expect(limits).toContain('Generación de vídeo: no incluida en el plan Free');
+    expect(limits).toContain('Generación de vídeo: no incluida en Free ni en Plus');
   });
 
   it('Krea no promete un uso comercial que su tabla marca como excluido', () => {
