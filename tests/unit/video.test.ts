@@ -180,13 +180,15 @@ describe('la verificación de vídeo', () => {
      * al mes» renovables. Ese día su tabla de precios daba al plan gratuito
      * «0 credits / month · packs only», así que generar exige comprar. Una
      * cantidad gratuita anunciada junto a un plan que no la da es la clase de
-     * medio dato que manda a alguien a registrarse para nada.
+     * medio dato que manda a alguien a registrarse para nada. El 5 de
+     * diciembre la tabla cambió la frase por «Try all models with credit
+     * packs»: lo mismo con otras palabras, y la ficha cita las nuevas.
      */
     const tool = bySlug.get('pika-labs')!;
     expect(tool.freeModel).toBe('paid_only');
     expect(tool.freePlan.creditReset).toBe('none');
     expect(tool.freePlan.creditsAmount).toBeUndefined();
-    expect(tool.freePlan.limits.join(' ')).toMatch(/packs only/i);
+    expect(tool.freePlan.limits.join(' ')).toMatch(/credit packs/i);
   });
 
   it('Pika dice lo que su tabla marca, ni más ni menos', () => {

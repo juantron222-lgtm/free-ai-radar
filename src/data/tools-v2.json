@@ -12393,9 +12393,9 @@
     ],
     "freeModel": "paid_only",
     "freePlan": {
-      "summary": "La tabla de precios da al plan gratuito «0 credits / month · packs only»: no hay asignación mensual y generar exige comprar packs. Incluye todos los modelos, dos vídeos y dos imágenes con audio en paralelo, y salida sin marca de agua. La licencia comercial figura como no incluida. El plan de pago más barato es Starter, 8 $/mes en anual con 900 créditos.",
+      "summary": "El plan gratuito de Pika, a 0 $, se presenta como «Try all models with credit packs»: para generar hay que comprar packs de créditos, y la página no menciona créditos gratis. Incluye todos los modelos, dos vídeos y dos imágenes con audio en paralelo, y salida sin marca de agua. La licencia comercial figura como no incluida. El plan de pago más barato es Starter, 8 $/mes en anual.",
       "limits": [
-        "Sin créditos mensuales: «0 credits / month · packs only»",
+        "Para generar hay que comprar packs de créditos: «Try all models with credit packs»",
         "Todos los modelos",
         "2 vídeos · 2 imágenes con audio en paralelo",
         "Sin marca de agua",
@@ -12406,7 +12406,7 @@
       "hasWatermark": "no",
       "commercialUse": "no",
       "creditReset": "none",
-      "verifiedAt": "2026-10-12"
+      "verifiedAt": "2026-12-05"
     },
     "openSource": "no",
     "hosting": "cloud",
@@ -12501,8 +12501,8 @@
         "sourceUrl": "https://pika.art/pricing",
         "sourceKind": "pricing",
         "scope": "product",
-        "checkedAt": "2026-10-12",
-        "quote": "Free 0 credits / month · packs only — Included: All models · Included: 2 video · 2 image + audio in parallel · Included: No watermark · Not included: Commercial license · Not included: Priority queue · Not included: Early access to new models"
+        "checkedAt": "2026-12-05",
+        "quote": "Free · Try all models with credit packs · Free · START FREE · Included: · All models · Included: · 2 video · 2 image + audio in parallel · Included: · No watermark · Not included: · Commercial license […] Free: $0; credit packs available; no watermark."
       },
       {
         "field": "freePlan.hasWatermark",
@@ -12532,7 +12532,7 @@
       "video-editing"
     ],
     "startEffortReason": "Requiere cuenta; los créditos mensuales van asociados a ella.",
-    "auditNotes": "`hasWatermark: no` es de las pocas veces que este campo puede afirmarse: la página lo dice del plan gratuito con esas palabras. Uso comercial y tarjeta siguen sin constar.",
+    "auditNotes": "`hasWatermark: no` es de las pocas veces que este campo puede afirmarse: la página lo dice del plan gratuito con esas palabras. Uso comercial y tarjeta siguen sin constar. Revisada el 5 de diciembre de 2026: la página cambia «0 credits / month · packs only» por «Try all models with credit packs»; la ficha sigue como sólo de pago, porque generar exige comprar packs.",
     "licences": {},
     "access": {}
   },
@@ -15325,7 +15325,14 @@
     "notFor": [],
     "alternatives": [],
     "alternativeNames": [],
-    "changelog": [],
+    "changelog": [
+      {
+        "date": "2026-12-05",
+        "kind": "other",
+        "sourceUrl": "https://zapier.com/pricing",
+        "summary": "La página de precios ya no tiene un plan Agents Free con 400 actividades al mes. Ahora dice que todos los planes incluyen «acceso básico» a Agents, sin cifra, y el plan gratuito de Zapier sigue en 100 tareas al mes. Lo vimos el 5 de diciembre; Zapier no publica desde cuándo."
+      }
+    ],
     "affiliation": {
       "isAffiliate": false
     },
@@ -15339,7 +15346,7 @@
     "slug": "zapier-agents",
     "name": "Zapier Agents",
     "kind": "platform",
-    "verification": "verified",
+    "verification": "partially_verified",
     "categorySlug": "automatizacion",
     "officialUrl": "https://zapier.com/agents",
     "pricingUrl": "https://zapier.com/pricing",
@@ -15353,31 +15360,30 @@
     "descriptionShort": "Agentes que trabajan sobre el catálogo de integraciones de Zapier: se les da una instrucción y actúan a través de más de 9.000 aplicaciones, con desencadenantes, horarios y datos de la empresa. El plan gratuito incluye 400 actividades de agente al mes.",
     "verdict": "La vía más corta para que un agente haga algo en las aplicaciones que ya usas, sin escribir código. Lo que se agota son actividades, no mensajes.",
     "freePlan": {
-      "summary": "El plan gratuito de Zapier da 100 tareas al mes y «acceso básico a los productos de IA (Agents, Chatbots, MCP)», con 400 actividades de agente al mes. El plan de pago más barato es Professional, 19,99 $/mes con facturación anual y 750 tareas al mes.",
+      "summary": "El plan gratuito de Zapier, «Free forever», da 100 tareas al mes y Zaps de dos pasos. Zapier dice que todos sus planes incluyen acceso básico a Agents, pero ya no publica cuántas actividades de agente entran en el gratuito: el antiguo plan Agents Free de 400 actividades al mes ha desaparecido de la página. El plan de pago más barato es Professional, desde 19,99 $/mes con 750 tareas.",
       "limits": [
-        "400 actividades de agente al mes",
         "100 tareas al mes en el plan gratuito de Zapier",
+        "Agents: «acceso básico» en todos los planes; la cantidad de actividades no se publica",
         "Flujos de dos pasos: desencadenante y una acción",
-        "Plan de pago más barato: Professional, 19,99 $/mes anual (750 tareas)"
+        "Plan de pago más barato: Professional, desde 19,99 $/mes (750 tareas)"
       ],
       "requiresSignup": "yes",
       "requiresCreditCard": "no",
       "hasWatermark": "no",
       "commercialUse": "unverified",
-      "creditsAmount": "400 actividades/mes",
       "creditReset": "monthly",
-      "verifiedAt": "2026-11-22",
+      "verifiedAt": "2026-12-05",
       "includedCapabilities": [
         {
           "capability": "tool-use",
-          "condition": "400 actividades de agente al mes",
+          "condition": "acceso básico; la cantidad no se publica",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-11-22",
+            "checkedAt": "2026-12-05",
             "scope": "product",
-            "sourceUrl": "https://zapier.com/pricing#agents",
+            "sourceUrl": "https://zapier.com/pricing",
             "sourceKind": "pricing",
-            "quote": "Agents Free · Free · Try it free · 400 activities per month · […] Interact with your agents in the Chrome Extension"
+            "quote": "Teach, talk to, and direct AI-powered bots. Equip your Agents with company knowledge and have them do work across 10,000+ apps. All plans include basic access, with premium add-ons available for purchase. [Tabla «AI products», fila «Zapier Agents»: marca de incluido en Free, Professional, Team y Enterprise; comprobado el 5-12-2026.]"
           }
         },
         {
@@ -15385,11 +15391,11 @@
           "condition": "100 tareas al mes, Zaps de dos pasos",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-11-22",
+            "checkedAt": "2026-12-05",
             "scope": "product",
             "sourceUrl": "https://zapier.com/pricing",
             "sourceKind": "pricing",
-            "quote": "Free · Free forever · $0 /month · Start automating with AI. Zaps, Tables, and Forms included (100 tasks per month). · Key features: Zapier automation platform · Unlimited Zaps, Tables, and Forms · Two-step Zaps"
+            "quote": "Free · Free forever · $0 · /month · 100 tasks · Free features: ·  · Next Gen ZapsBETA  · Zapier MCP  · Zapier SDKBETA  · Two-step Zaps"
           }
         }
       ]
@@ -15433,21 +15439,21 @@
     ],
     "evidence": [
       {
-        "checkedAt": "2026-11-22",
+        "checkedAt": "2026-12-05",
         "scope": "product",
         "field": "freePlan.limits",
         "outcome": "stated",
-        "sourceUrl": "https://zapier.com/pricing#agents",
+        "sourceUrl": "https://zapier.com/pricing",
         "sourceKind": "pricing",
-        "quote": "Free · Free forever · $0 /month · Start automating with AI. Zaps, Tables, and Forms included (100 tasks per month). · Two-step Zaps · Agents Free · Free · Try it free · 400 activities per month · […] Interact with your agents in the Chrome Extension"
+        "quote": "Free · Free forever · $0 · /month · 100 tasks · Free features: ·  · Next Gen ZapsBETA  · Zapier MCP  · Zapier SDKBETA  · Two-step Zaps […] Teach, talk to, and direct AI-powered bots. Equip your Agents with company knowledge and have them do work across 10,000+ apps. All plans include basic access, with premium add-ons available for purchase. [Tabla «AI products», fila «Zapier Agents»: marca de incluido en Free, Professional, Team y Enterprise; comprobado el 5-12-2026.]"
       },
       {
         "field": "capabilities",
         "outcome": "stated",
         "sourceUrl": "https://zapier.com/agents",
         "sourceKind": "official",
-        "checkedAt": "2026-08-19",
-        "quote": "do work across 9,000+ apps — on command and while you sleep · connect to your business data and perform tasks · equipped with company knowledge through FAQs, docs, and public links.",
+        "checkedAt": "2026-12-05",
+        "quote": "Equip your Agents with company knowledge and have them do work across 10,000+ apps — on command and while you sleep. […] connect to your business data and perform tasks across 10,000+ apps",
         "scope": "cloud"
       },
       {
@@ -15470,9 +15476,10 @@
       }
     ],
     "nextReviewAt": "2027-01-21",
-    "lastVerifiedAt": "2026-11-22",
+    "lastVerifiedAt": "2026-12-05",
     "updatedAt": "2026-11-22",
-    "access": {}
+    "access": {},
+    "auditNotes": "Revisada el 5 de diciembre de 2026: desaparece la cifra de 400 actividades; Agents queda con «acceso básico» sin cantidad publicada, por eso baja a parcialmente verificada."
   },
   {
     "skillLevel": "beginner",
@@ -16331,7 +16338,14 @@
     "notFor": [],
     "alternatives": [],
     "alternativeNames": [],
-    "changelog": [],
+    "changelog": [
+      {
+        "date": "2026-12-05",
+        "kind": "free_plan_reduced",
+        "sourceUrl": "https://flow.google.com/about",
+        "summary": "El plan gratuito pierde la extensión de vídeo, que pasa a Google AI Plus (4,99 $/mes). Los modelos incluidos cambian: Omni 1.2 Flash, limitado a 10 segundos, sustituye a Gemini Omni Flash; Veo 3.1 pasa a ser Veo 3.1 Lite, y se añade Nano Banana 2.1. Lo vimos el 5 de diciembre; Google no publica desde cuándo."
+      }
+    ],
     "affiliation": {
       "isAffiliate": false
     },
@@ -16365,12 +16379,13 @@
       "hasWatermark": "unverified",
       "commercialUse": "unverified",
       "creditReset": "daily",
-      "verifiedAt": "2026-10-11",
-      "summary": "Plan gratuito con 50 créditos diarios de Google Flow, con acceso a Veo 3.1, Nano Banana Pro y Gemini Omni Flash, texto a vídeo, fotogramas a vídeo, extensión y edición de vídeo y escalado de imagen a 2K. El plan de pago más barato, Google AI Plus, cuesta 4,99 $ al mes y suma 200 créditos mensuales.",
+      "verifiedAt": "2026-12-05",
+      "summary": "Plan gratuito con 50 créditos diarios de Google Flow, con acceso a Omni 1.2 Flash (vídeos de hasta 10 segundos), Veo 3.1 Lite, Nano Banana Pro y Nano Banana 2.1: texto a vídeo, fotogramas a vídeo, edición de vídeo y escalado de imagen a 2K. La extensión de vídeo ya no entra en el plan gratuito: empieza en Google AI Plus, que cuesta 4,99 $ al mes y suma 200 créditos mensuales.",
       "limits": [
         "50 créditos de Google Flow al día",
-        "Veo 3.1, Nano Banana Pro y Gemini Omni Flash",
+        "Omni 1.2 Flash (vídeos de hasta 10 s), Veo 3.1 Lite, Nano Banana Pro y Nano Banana 2.1",
         "Escalado de imagen hasta 2K",
+        "Sin extensión de vídeo: empieza en Google AI Plus",
         "La página no dice cuántos vídeos salen de 50 créditos",
         "Plan de pago más barato: Google AI Plus, 4,99 $/mes"
       ],
@@ -16381,11 +16396,11 @@
           "condition": "50 créditos al día",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-11",
+            "checkedAt": "2026-12-05",
             "scope": "product",
             "sourceUrl": "https://flow.google.com/about",
             "sourceKind": "pricing",
-            "quote": "Free of Charge · Included Features: · 50 daily Google Flow credits · Gemini Omni Flash · Nano Banana Pro · Veo 3.1 · Google Flow Tools (Usage only) · Agent · Text to Video · Frames to Video · Ingredients to Video · Video Extension · Video-to-video editing · Scenebuilder"
+            "quote": "Free of Charge · Get started · Included Features: · 50 daily Google Flow credits · Omni 1.2 Flash (≤10s) · Nano Banana Pro · Nano Banana 2.1 · Veo 3.1 Lite · Google Flow Tools (Usage only) · Agent · Text to Video · Frames to Video · Ingredients to Video · Video-to-video editing · Scenebuilder · 2K image upscaling"
           }
         },
         {
@@ -16393,23 +16408,11 @@
           "condition": "50 créditos al día (Frames to Video)",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-11",
+            "checkedAt": "2026-12-05",
             "scope": "product",
             "sourceUrl": "https://flow.google.com/about",
             "sourceKind": "pricing",
-            "quote": "Free of Charge · Included Features: · 50 daily Google Flow credits · Gemini Omni Flash · Nano Banana Pro · Veo 3.1 · Google Flow Tools (Usage only) · Agent · Text to Video · Frames to Video · Ingredients to Video · Video Extension · Video-to-video editing · Scenebuilder"
-          }
-        },
-        {
-          "capability": "video-extend",
-          "condition": "50 créditos al día",
-          "evidence": {
-            "outcome": "stated",
-            "checkedAt": "2026-10-11",
-            "scope": "product",
-            "sourceUrl": "https://flow.google.com/about",
-            "sourceKind": "pricing",
-            "quote": "Free of Charge · Included Features: · 50 daily Google Flow credits · Gemini Omni Flash · Nano Banana Pro · Veo 3.1 · Google Flow Tools (Usage only) · Agent · Text to Video · Frames to Video · Ingredients to Video · Video Extension · Video-to-video editing · Scenebuilder"
+            "quote": "Free of Charge · Get started · Included Features: · 50 daily Google Flow credits · Omni 1.2 Flash (≤10s) · Nano Banana Pro · Nano Banana 2.1 · Veo 3.1 Lite · Google Flow Tools (Usage only) · Agent · Text to Video · Frames to Video · Ingredients to Video · Video-to-video editing · Scenebuilder · 2K image upscaling"
           }
         },
         {
@@ -16417,11 +16420,11 @@
           "condition": "50 créditos al día (Video-to-video editing)",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-11",
+            "checkedAt": "2026-12-05",
             "scope": "product",
             "sourceUrl": "https://flow.google.com/about",
             "sourceKind": "pricing",
-            "quote": "Free of Charge · Included Features: · 50 daily Google Flow credits · Gemini Omni Flash · Nano Banana Pro · Veo 3.1 · Google Flow Tools (Usage only) · Agent · Text to Video · Frames to Video · Ingredients to Video · Video Extension · Video-to-video editing · Scenebuilder"
+            "quote": "Free of Charge · Get started · Included Features: · 50 daily Google Flow credits · Omni 1.2 Flash (≤10s) · Nano Banana Pro · Nano Banana 2.1 · Veo 3.1 Lite · Google Flow Tools (Usage only) · Agent · Text to Video · Frames to Video · Ingredients to Video · Video-to-video editing · Scenebuilder · 2K image upscaling"
           }
         },
         {
@@ -16429,13 +16432,16 @@
           "condition": "50 créditos al día, con Nano Banana Pro",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-11",
+            "checkedAt": "2026-12-05",
             "scope": "product",
             "sourceUrl": "https://flow.google.com/about",
             "sourceKind": "pricing",
-            "quote": "Free of Charge · Included Features: · 50 daily Google Flow credits · Gemini Omni Flash · Nano Banana Pro · Veo 3.1 · Google Flow Tools (Usage only) · Agent · Text to Video · Frames to Video · Ingredients to Video · Video Extension · Video-to-video editing · Scenebuilder"
+            "quote": "Free of Charge · Get started · Included Features: · 50 daily Google Flow credits · Omni 1.2 Flash (≤10s) · Nano Banana Pro · Nano Banana 2.1 · Veo 3.1 Lite · Google Flow Tools (Usage only) · Agent · Text to Video · Frames to Video · Ingredients to Video · Video-to-video editing · Scenebuilder · 2K image upscaling"
           }
         }
+      ],
+      "excludedCapabilities": [
+        "video-extend"
       ]
     },
     "capabilities": [
@@ -16473,8 +16479,8 @@
         "sourceUrl": "https://flow.google.com/about",
         "sourceKind": "pricing",
         "scope": "product",
-        "checkedAt": "2026-10-11",
-        "quote": "Try Google Flow free of charge or upgrade to one of our plans below. Free of Charge — Included Features: 50 daily Google Flow credits · Gemini Omni Flash · Nano Banana Pro · Veo 3.1"
+        "checkedAt": "2026-12-05",
+        "quote": "Try Google Flow free of charge or upgrade to one of our plans below. Free of Charge · Get started · Included Features: · 50 daily Google Flow credits · Omni 1.2 Flash (≤10s) · Nano Banana Pro · Nano Banana 2.1 · Veo 3.1 Lite · Google Flow Tools (Usage only) · Agent · Text to Video · Frames to Video · Ingredients to Video · Video-to-video editing · Scenebuilder · 2K image upscaling"
       },
       {
         "field": "freePlan.creditReset",
@@ -16482,7 +16488,7 @@
         "sourceUrl": "https://flow.google.com/about",
         "sourceKind": "pricing",
         "scope": "product",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-05",
         "quote": "50 daily Google Flow credits"
       },
       {
@@ -16491,8 +16497,8 @@
         "sourceUrl": "https://flow.google.com/about",
         "sourceKind": "pricing",
         "scope": "product",
-        "checkedAt": "2026-09-24",
-        "quote": "Text to Video · Frames to Video · Ingredients to Video · Video Extension · Video-to-video editing · Scenebuilder · 2K image upscaling · Characters · Avatars"
+        "checkedAt": "2026-12-05",
+        "quote": "Text to Video · Frames to Video · Ingredients to Video · Video-to-video editing · Scenebuilder · 2K image upscaling · Characters · Avatars […] Video Extension (with Ingredients)"
       },
       {
         "field": "freePlan.requiresSignup",
@@ -16520,12 +16526,22 @@
         "sourceUrl": "https://policies.google.com/terms",
         "sourceKind": "terms",
         "lookedFor": "Si el uso gratuito permite usar comercialmente lo generado. Flow remite a las condiciones de Google, que sólo dicen «Google won’t claim ownership over that content»; su página de planes no lo menciona."
+      },
+      {
+        "field": "freePlan.excludedCapabilities",
+        "outcome": "stated",
+        "sourceUrl": "https://flow.google.com/about",
+        "sourceKind": "pricing",
+        "scope": "product",
+        "checkedAt": "2026-12-05",
+        "quote": "Free of Charge · Get started · Included Features: · 50 daily Google Flow credits · Omni 1.2 Flash (≤10s) · Nano Banana Pro · Nano Banana 2.1 · Veo 3.1 Lite · Google Flow Tools (Usage only) · Agent · Text to Video · Frames to Video · Ingredients to Video · Video-to-video editing · Scenebuilder · 2K image upscaling […] Google AI Plus · $4.99/mo* · Get started · Included Features: · 50 daily Google Flow credits · + · 200 monthly Google Flow credits · Everything for free users · + · Omni 1.2 Flash (11-15s) · Video Extension (with Ingredients)"
       }
     ],
     "id": "tool_google-flow",
     "nextReviewAt": "2026-12-23",
     "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-09-24"
+    "updatedAt": "2026-09-24",
+    "auditNotes": "Revisada el 5 de diciembre de 2026: la extensión de vídeo sale del plan gratuito; modelos renombrados (Omni 1.2 Flash, Veo 3.1 Lite)."
   },
   {
     "secondaryCategories": [],
@@ -16685,7 +16701,14 @@
     "notFor": [],
     "alternatives": [],
     "alternativeNames": [],
-    "changelog": [],
+    "changelog": [
+      {
+        "date": "2026-12-05",
+        "kind": "free_plan_improved",
+        "sourceUrl": "https://www.vidu.com/pricing",
+        "summary": "El vídeo del modelo Q4 a 540P cuesta ahora 2 créditos por segundo en el plan gratuito, la mitad que antes (4). Lo vimos el 5 de diciembre; Vidu no publica desde cuándo."
+      }
+    ],
     "affiliation": {
       "isAffiliate": false
     },
@@ -16719,12 +16742,12 @@
       "hasWatermark": "yes",
       "commercialUse": "no",
       "creditReset": "daily",
-      "verifiedAt": "2026-10-22",
+      "verifiedAt": "2026-12-05",
       "summary": "Sin suscripción, Vidu da créditos de prueba al registrarse y créditos por iniciar sesión cada día. La página no publica cuántos ni cuánto vídeo sale de ellos. Lo que se descarga en el plan gratuito lleva marca de agua y no se puede usar comercialmente.",
       "limits": [
         "Créditos de prueba al registrarse",
         "Créditos por iniciar sesión cada día; la cantidad no se publica",
-        "Modelo Q4 a 540P: 4 créditos por segundo de vídeo",
+        "Modelo Q4 a 540P: 2 créditos por segundo de vídeo",
         "10 referencias al mes",
         "Las descargas del plan gratuito llevan marca de agua"
       ]
@@ -16760,13 +16783,13 @@
     ],
     "evidence": [
       {
-        "checkedAt": "2026-10-11",
+        "checkedAt": "2026-12-05",
         "scope": "product",
         "field": "freePlan.limits",
         "outcome": "stated",
         "sourceUrl": "https://www.vidu.com/pricing",
         "sourceKind": "pricing",
-        "quote": "Free · $0 / month · Q4 model usage: 540P 4 credits/sec · 10 references/month · […] How to Get Credits? 1. Sign-up Bonus: New users receive trial credits upon registering for Vidu. […] 3. Daily Login: Earn credits by logging in every day."
+        "quote": "Free · $0 / month · Q4 model usage: 540P 2 credits/sec · 10 references/month · […] How to Get Credits? 1. Sign-up Bonus: New users receive trial credits upon registering for Vidu. […] 3. Daily Login: Earn credits by logging in every day."
       },
       {
         "field": "freePlan.creditReset",
@@ -16817,7 +16840,8 @@
     "id": "tool_vidu",
     "nextReviewAt": "2026-12-23",
     "lastVerifiedAt": "2026-10-22",
-    "updatedAt": "2026-10-22"
+    "updatedAt": "2026-10-22",
+    "auditNotes": "Revisada el 5 de diciembre de 2026: Q4 a 540P baja de 4 a 2 créditos por segundo."
   },
   {
     "secondaryCategories": [],
