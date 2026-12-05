@@ -1480,11 +1480,11 @@
           "condition": "conversaciones de texto cotidianas ilimitadas, sujetas a medidas contra el abuso",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-11-20",
+            "checkedAt": "2026-12-05",
             "scope": "product",
             "sourceUrl": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
             "sourceKind": "help",
-            "quote": "Free users have unlimited everyday text chats, subject to abuse-prevention safeguards. File uploads, image generation, voice, data analysis, and other tools have separate usage limits. ChatGPT will notify you when you reach an applicable limit."
+            "quote": "On the Free tier, you can send unlimited everyday text messages, subject to safeguards against abuse."
           }
         },
         {
@@ -1492,11 +1492,11 @@
           "condition": "con su propio límite, sin cifra publicada",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-11-20",
+            "checkedAt": "2026-12-05",
             "scope": "product",
             "sourceUrl": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
             "sourceKind": "help",
-            "quote": "Free users have unlimited everyday text chats, subject to abuse-prevention safeguards. File uploads, image generation, voice, data analysis, and other tools have separate usage limits. ChatGPT will notify you when you reach an applicable limit."
+            "quote": "Tools such as image creation have separate limits. · Create images in ChatGPT"
           }
         },
         {
@@ -1504,11 +1504,11 @@
           "condition": "voz, con su propio límite, sin cifra publicada",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-11-20",
+            "checkedAt": "2026-12-05",
             "scope": "product",
-            "sourceUrl": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
-            "sourceKind": "help",
-            "quote": "Free users have unlimited everyday text chats, subject to abuse-prevention safeguards. File uploads, image generation, voice, data analysis, and other tools have separate usage limits. ChatGPT will notify you when you reach an applicable limit."
+            "sourceUrl": "https://chatgpt.com/pricing",
+            "sourceKind": "pricing",
+            "quote": "Intelligence for everyday tasks · […] Limited voice chats"
           }
         },
         {
@@ -7075,8 +7075,8 @@
         "outcome": "stated",
         "sourceUrl": "https://www.genspark.ai/helpcenter/super-agent",
         "sourceKind": "help",
-        "checkedAt": "2026-08-20",
-        "quote": "Super Agent breaks your request into steps, chooses the right tools, and carries the work through to a finished result. [...] dedicated sandbox environment: real browser, own filesystem, and powerful execution [...] connects to your everyday apps and data so it can act with real context.",
+        "checkedAt": "2026-12-05",
+        "quote": "It breaks the request into steps, picks tools for each one, and keeps the working files between steps. · It plans the steps, runs them on a cloud computer, and hands back files you can open",
         "scope": "cloud"
       },
       {
@@ -8121,9 +8121,11 @@
       "hasWatermark": "unverified",
       "commercialUse": "unverified",
       "creditReset": "none",
-      "verifiedAt": "2026-10-17",
-      "summary": "Sin capa gratuita documentada. Precios estándar por millón de tokens en contexto corto: Astra, 10 $ de entrada y 50 $ de salida; 6.1 Sol, 2 $ y 10 $; 6.1 Terra, 1 $ y 5 $; Luna, 0,10 $ y 0,50 $. El contexto largo se tarifa aparte.",
+      "verifiedAt": "2026-12-05",
+      "summary": "Sin capa gratuita documentada. Precios estándar por millón de tokens en contexto corto: 6.2 Astra, 8 $ de entrada y 40 $ de salida; 6.2 Sol, 2 $ y 10 $; Astra, 10 $ y 50 $; 6.1 Sol, 2 $ y 10 $; 6.1 Terra, 1 $ y 5 $; Luna, 0,10 $ y 0,50 $. El contexto largo se tarifa aparte.",
       "limits": [
+        "GPT-6.2 Astra: 8 $/M entrada · 40 $/M salida (contexto corto)",
+        "GPT-6.2 Sol: 2 $/M entrada · 10 $/M salida (contexto corto)",
         "GPT-6 Astra: 10 $/M entrada · 50 $/M salida (contexto corto)",
         "GPT-6.1 Sol: 2 $/M entrada · 10 $/M salida (contexto corto)",
         "GPT-6.1 Terra: 1 $/M entrada · 5 $/M salida (contexto corto)",
@@ -8174,6 +8176,13 @@
         "kind": "docs",
         "publisher": "help.openai.com",
         "checkedAt": "2026-10-17"
+      },
+      {
+        "url": "https://developers.openai.com/api/docs/pricing?latest-pricing-expanded=true",
+        "label": "Precios de la API, tabla completa",
+        "kind": "pricing",
+        "publisher": "developers.openai.com",
+        "checkedAt": "2026-12-05"
       }
     ],
     "evidence": [
@@ -8187,16 +8196,16 @@
         "quote": "GPT-6 Astra · Our most capable model for the most demanding work · GPT-6.1 Sol · Near-Astra performance for complex work at a lower cost · GPT-6 Luna · Our most efficient model for focused, high-volume tasks"
       },
       {
-        "checkedAt": "2026-11-02",
+        "checkedAt": "2026-12-05",
         "field": "freePlan.limits",
         "outcome": "stated",
         "scope": "api",
-        "sourceUrl": "https://developers.openai.com/api/docs/pricing",
+        "sourceUrl": "https://developers.openai.com/api/docs/pricing?latest-pricing-expanded=true",
         "sourceKind": "pricing",
-        "quote": "Model Input Output Cached input 30m write 12h write gpt-6-astra $10.00 $50.00 $1.00 $12.50 $25.00 gpt-6.1-sol $2.00 $10.00 $0.10 $2.50 $5.00 gpt-6.1-terra $1.00 $5.00 $0.05 $1.25 $2.50 gpt-6-luna $0.10 $0.50 $0.01 [Contexto corto; los precios de contexto largo están en otra pestaña de la tabla.]"
+        "quote": "gpt-6.2-astra $8.00 $40.00 · gpt-6.2-sol $2.00 $10.00 · gpt-6-astra $10.00 $50.00 · gpt-6.1-sol $2.00 $10.00 · gpt-6.1-terra $1.00 $5.00 · gpt-6-luna $0.10 $0.50 [Modelo · entrada · salida, por millón de tokens, contexto corto, tarifa estándar.]"
       }
     ],
-    "auditNotes": "`chat` y `chatFree` se quedan sin afirmar: help.openai.com, openai.com/chatgpt/pricing y el blog devuelven 403 a toda lectura automática, así que no hay forma de comprobar qué modelo sirve el plan gratuito de ChatGPT. Las capacidades se quedan en lo que la tabla de modelos demuestra.",
+    "auditNotes": "`chat` y `chatFree` se quedan sin afirmar: help.openai.com, openai.com/chatgpt/pricing y el blog devuelven 403 a toda lectura automática, así que no hay forma de comprobar qué modelo sirve el plan gratuito de ChatGPT. Las capacidades se quedan en lo que la tabla de modelos demuestra. El 5 de diciembre de 2026 la tabla de precios de la API encabeza con GPT-6.2 Astra (8 $/40 $) y GPT-6.2 Sol (2 $/10 $); los precios de los demás modelos GPT-6 no cambian. La tabla completa sólo se ve con «All models» desplegado: la evidencia cita esa URL.",
     "slug": "gpt-5-6",
     "id": "tool_gpt-5-6",
     "nextReviewAt": "2027-01-15",
@@ -8435,11 +8444,11 @@
           "condition": "código abierto; necesita un modelo",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-11-22",
+            "checkedAt": "2026-12-05",
             "scope": "local",
             "sourceUrl": "https://github.com/assafelovic/gpt-researcher",
             "sourceKind": "repo",
-            "quote": "GPT Researcher the first open deep research agent designed for both web and local research on any given task."
+            "quote": "GPT Researcher is the first open deep research agent designed for both web and local research on any given task."
           }
         }
       ]
@@ -11403,8 +11412,8 @@
         "outcome": "stated",
         "sourceUrl": "https://docs.langchain.com/oss/python/langgraph/overview",
         "sourceKind": "docs",
-        "checkedAt": "2026-08-19",
-        "quote": "Create stateful agents with both short-term working memory for ongoing reasoning and long-term memory across sessions · Incorporate human oversight by inspecting and modifying agent state at any point · Build agents that persist through failures and can run for extended periods, resuming from where they left off.",
+        "checkedAt": "2026-12-05",
+        "quote": "LangGraph is the orchestration runtime: durable execution, streaming, human-in-the-loop, and persistence. · Memory: Short-term thread state and longer-term memory across sessions.",
         "scope": "local"
       },
       {
