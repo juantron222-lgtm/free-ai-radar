@@ -1,5 +1,121 @@
 [
   {
+    "id": "news-2026-12-04-qwen4-35b-a3b",
+    "slug": "qwen4-35b-a3b-apache-2-y-cuantizados",
+    "title": "Qwen 4 sale con Apache 2.0, un millón de tokens de contexto y tres versiones cuantizadas para correrlo en casa",
+    "author": "Redacción de Free AI Radar",
+    "summary": "El equipo Qwen de Alibaba publicó el 4 de diciembre Qwen4-35B-A3B en Hugging Face: un modelo de mezcla de expertos nativamente multimodal —acepta texto, imagen y vídeo— con unos 35.000 millones de parámetros y unos 3.800 millones activos por token, ventana de contexto de un millón de tokens y licencia Apache 2.0. Hugging Face dice haber trabajado con el equipo Qwen para que el primer día funcionara ya en transformers, llama.cpp, Llama App, vLLM, SGLang, MLX y sus servicios de inferencia.",
+    "impact": "Lo que importa aquí no es el tamaño, es la licencia y lo que viene con ella: Apache 2.0 y tres versiones cuantizadas en el Hub —de 4, 6 y 8 bits—, que es la diferencia entre mirar un modelo y descargarlo. En Apple Silicon va con oMLX y mlx-lm. Dos salvedades antes de creerse el titular. Contando la incrustación por capa el total ronda los 56.000 millones, así que local no quiere decir ligero: la única cifra en máquina propia que dan es un 22 % de mejora en un Apple Silicon M5 con la versión de 4 bits. Y las comparaciones con otros modelos son suyas, sin contrastar.",
+    "category": "local-open-source",
+    "eventType": "lanzamiento",
+    "availability": "available",
+    "publishedAt": "2026-12-04",
+    "checkedAt": "2026-12-05",
+    "officialUrl": "https://huggingface.co/blog/qwen4",
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/qwen4",
+        "kind": "official",
+        "label": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+        "checkedAt": "2026-12-05",
+        "publisher": "huggingface.co/blog"
+      }
+    ],
+    "relatedTools": [],
+    "affectsFreePlan": "unverified",
+    "verification": "verified",
+    "status": "published",
+    "unconfirmed": [],
+    "frontPage": true
+  },
+  {
+    "id": "news-2026-12-03-flux-3-1-image",
+    "slug": "flux-3-1-image-edicion-con-mascara",
+    "title": "FLUX 3.1 Image: tres segundos por imagen, edición con máscara y precio por imagen de 0,015 dólares",
+    "author": "Redacción de Free AI Radar",
+    "summary": "Black Forest Labs presentó el 3 de diciembre FLUX 3.1 Image, y lo resume en una frase: generar y editar imágenes en tres segundos. Las cifras que dan son tres segundos a un megapíxel y menos de quince a dieciséis, con generación y edición hasta 4K. Lo nuevo que de verdad cambia cómo se trabaja es la edición con máscara: se pinta encima la zona que se quiere cambiar, se describe el cambio y el resto de la imagen no se toca.",
+    "impact": "El precio está escrito, que no es lo habitual: 0,015 dólares por imagen de un megapíxel en el modo rápido y 0,030 en el de calidad, con las imágenes de entrada incluidas en los dos. Además del pincel de máscara se puede fijar un color con su código hexadecimal, marcar con un rectángulo dónde va lo que se añade, y cambiar o traducir el texto de una imagen manteniendo la tipografía. Dos salvedades. Está en Image Studio y en la API, y los pesos abiertos sólo aparecen como una licencia para empresas, no como descarga. Y la comparación con Nano Banana 2.1 es suya, sin contrastar.",
+    "category": "imagen",
+    "eventType": "lanzamiento",
+    "availability": "available",
+    "publishedAt": "2026-12-03",
+    "checkedAt": "2026-12-05",
+    "officialUrl": "https://bfl.ai/blog/flux-3-1",
+    "sources": [
+      {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "kind": "official",
+        "label": "Introducing FLUX 3.1 Image",
+        "checkedAt": "2026-12-05",
+        "publisher": "bfl.ai"
+      }
+    ],
+    "relatedTools": [],
+    "affectsFreePlan": "unverified",
+    "verification": "verified",
+    "status": "published",
+    "unconfirmed": [],
+    "frontPage": true
+  },
+  {
+    "id": "news-2026-12-02-gemini-4-live-translate",
+    "slug": "gemini-4-live-translate-mas-de-70-idiomas",
+    "title": "Gemini 4 Live Translate traduce voz en directo en más de 70 idiomas y se despliega en Google Translate y en Meet",
+    "author": "Redacción de Free AI Radar",
+    "summary": "Google anunció el 2 de diciembre dos modelos de voz en tiempo real: Gemini 4 Live y Gemini 4 Live Translate. El segundo es el que toca a más gente: traduce voz en directo en más de 70 idiomas y recorta a casi la mitad el tiempo que tarda en empezar a hablar, de más de tres segundos a menos de dos. Dónde está hoy: Live Translate se despliega en Google Translate y en Google Meet, y Gemini 4 Live ya está en la aplicación de Gemini y en Antigravity, y llega al buscador.",
+    "impact": "La palabra que conviene leer dos veces es «desplegándose»: no es un interruptor que aparezca hoy en todas las cuentas, y la propia nota dice que a Gemini para empresas y a las gafas con Gemini llegará más adelante. En la aplicación entran además voces con acentos locales de Estados Unidos, Reino Unido, India, Indonesia, Corea del Sur y Brasil. Para quien programa hay más de 2.000 voces en AI Studio, pero clonar una voz propia queda en los proyectos de nivel 3 de la API, con consentimiento verbal verificado. Las medidas de velocidad y de calidad son suyas, sobre sus propias pruebas.",
+    "category": "audio",
+    "eventType": "lanzamiento",
+    "availability": "limited",
+    "publishedAt": "2026-12-02",
+    "checkedAt": "2026-12-05",
+    "officialUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "sources": [
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "kind": "official",
+        "label": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+        "checkedAt": "2026-12-05",
+        "publisher": "blog.google"
+      }
+    ],
+    "relatedTools": [],
+    "affectsFreePlan": "unverified",
+    "verification": "verified",
+    "status": "published",
+    "unconfirmed": [],
+    "frontPage": true
+  },
+  {
+    "id": "news-2026-12-02-mistral-marcado-y-deteccion",
+    "slug": "mistral-marca-de-agua-c2pa-y-pagina-de-comprobacion",
+    "title": "Mistral empieza a marcar lo que generan sus modelos: marca de agua, metadatos C2PA y una página pública para comprobarlo",
+    "author": "Redacción de Free AI Radar",
+    "summary": "Mistral anunció el 2 de diciembre que empieza a marcar y a detectar lo que generan sus modelos, con dos técnicas distintas e independientes. Una es una marca de agua: una señal imperceptible metida en el propio contenido que una máquina puede leer. La otra son metadatos con firma digital y sello de tiempo que siguen la especificación C2PA, un estándar técnico abierto. Y para comprobar un archivo publican dos cosas: una API de detección y una página pública, mistral.ai/verify.",
+    "impact": "Lo que cambia según dónde se use. En Vibe el marcado va siempre encendido, y se aplica a todos los modelos alojados, propios y de terceros, salvo los de OCR y los de transcripción de voz. En la API y en Studio viene apagado por omisión: hay que pedirlo. Las salvedades están en la propia nota, y conviene leerlas antes de fiarse de un veredicto. La detección es estadística y puede fallar en los dos sentidos, es más fiable en textos largos, hay salidas que no se marcan por razones legales o técnicas, y si una parte del documento la escribió el modelo puede marcarse el documento entero.",
+    "category": "privacidad-licencias",
+    "eventType": "lanzamiento",
+    "availability": "available",
+    "publishedAt": "2026-12-02",
+    "checkedAt": "2026-12-05",
+    "officialUrl": "https://mistral.ai/news/content-authenticity/",
+    "sources": [
+      {
+        "url": "https://mistral.ai/news/content-authenticity/",
+        "kind": "official",
+        "label": "Content authenticity and detection tools for generative AI transparency",
+        "checkedAt": "2026-12-05",
+        "publisher": "mistral.ai"
+      }
+    ],
+    "relatedTools": [],
+    "affectsFreePlan": "unverified",
+    "verification": "verified",
+    "status": "published",
+    "unconfirmed": [],
+    "frontPage": true
+  },
+  {
     "id": "news-2026-11-30-clipstral",
     "slug": "clipstral-busqueda-en-imagen-video-y-texto",
     "title": "Clipstral, de Mistral: 1.200 millones de parámetros con Apache 2.0 que buscan imagen, vídeo y texto en el mismo espacio",
