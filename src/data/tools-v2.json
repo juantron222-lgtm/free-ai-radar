@@ -944,7 +944,7 @@
         "Hay que crear cuenta",
         "Modelo por defecto el 17 de octubre de 2026: GPT-5.6 Luna; GPT-6 se está desplegando sólo en planes de pago, aunque la página de precios lo nombre en el gratuito («Unlimited text chats with GPT-6»)",
         "Conversaciones de texto cotidianas ilimitadas, sujetas a medidas contra el abuso",
-        "Archivos subidos, imágenes, voz, análisis de datos y otras herramientas: cada uno con su límite, sin cifra publicada",
+        "Herramientas como la creación de imágenes tienen límites aparte; al llegar al límite, ChatGPT dice cuándo puedes volver a usarlas",
         "La asignación de modelo la decide OpenAI y cambia sin aviso",
         "No es código abierto ni se ejecuta en local"
       ],
@@ -1202,13 +1202,13 @@
     ],
     "evidence": [
       {
-        "checkedAt": "2026-11-20",
+        "checkedAt": "2026-12-05",
         "scope": "product",
         "field": "freePlan.limits",
         "outcome": "stated",
         "sourceUrl": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
         "sourceKind": "help",
-        "quote": "Free users have unlimited everyday text chats, subject to abuse-prevention safeguards. File uploads, image generation, voice, data analysis, and other tools have separate usage limits. ChatGPT will notify you when you reach an applicable limit."
+        "quote": "On the Free tier, you can send unlimited everyday text messages, subject to safeguards against abuse. Tools such as image creation have separate limits. When you reach a limit, ChatGPT shows when you can try again."
       },
       {
         "field": "capabilities",
@@ -4555,13 +4555,13 @@
         "quote": "10k credits per month"
       },
       {
-        "checkedAt": "2026-11-22",
+        "checkedAt": "2026-12-05",
         "scope": "product",
         "field": "freePlan.creditReset",
         "outcome": "stated",
         "sourceUrl": "https://elevenlabs.io/pricing",
         "sourceKind": "pricing",
-        "quote": "Your credit allowance resets at the start of each billing cycle, which begins on the day you subscribed. […] Rollover does not apply to the Free plan."
+        "quote": "Credits reset each billing cycle, starting the day you subscribed. On paid plans, unused credits roll over for up to two months, up to 2x your quota (balance capped at 3x). Rollover ends if you downgrade or cancel and does not apply to Free."
       },
       {
         "checkedAt": "2026-11-22",
@@ -7412,9 +7412,9 @@
         "outcome": "stated",
         "sourceUrl": "https://www.heygen.com/pricing",
         "sourceKind": "pricing",
-        "checkedAt": "2026-11-20",
+        "checkedAt": "2026-12-05",
         "scope": "product",
-        "quote": "You can try HeyGen for free, no credit card required."
+        "quote": "You can try HeyGen's AI video generator for free, no credit card required."
       },
       {
         "field": "freePlan.commercialUse",
@@ -12023,7 +12023,7 @@
     "descriptionLong": "Perplexity AI redefine la búsqueda web combinando resultados de búsqueda en tiempo real con generación de lenguaje natural. Cada respuesta incluye citas y enlaces a las fuentes originales, permitiendo verificar la información. Soporta múltiples modelos (GPT-4, Claude, Sonar), búsqueda de imágenes, subida de archivos para análisis, y colecciones de hilos de investigación. El plan gratuito usa el modelo Sonar propio.",
     "kind": "app",
     "verification": "partially_verified",
-    "nextReviewAt": "2027-01-19",
+    "nextReviewAt": "2027-01-02",
     "categorySlug": "investigacion",
     "secondaryCategories": [],
     "tags": [],
@@ -12124,6 +12124,13 @@
         "label": "Página oficial de precios",
         "kind": "pricing",
         "checkedAt": "2026-11-20"
+      },
+      {
+        "url": "https://www.perplexity.ai/hub/legal/terms-of-service-prior-2026-01-23",
+        "label": "Términos vigentes (hasta el 31-12-2026)",
+        "kind": "official",
+        "publisher": "perplexity.ai",
+        "checkedAt": "2026-12-05"
       }
     ],
     "scores": {
@@ -12168,7 +12175,7 @@
     "detectedAt": "2023-08-01",
     "lastVerifiedAt": "2026-11-20",
     "updatedAt": "2026-11-20",
-    "auditNotes": "No entra en Imagen. Dos razones, las dos de fuente oficial: el plan gratuito excluye expresamente la generación de imágenes, y cuando la hay no la genera Perplexity sino GPT Image 1, Nano Banana o Seedream 4.5, elegidos en ajustes. Marcarla con text-to-image diría que genera imágenes, igual que decirlo de una plataforma que aloja modelos ajenos. requiresSignup baja de «no» a «unverified»: ninguna página oficial afirma que se pueda buscar sin cuenta.",
+    "auditNotes": "No entra en Imagen. Dos razones, las dos de fuente oficial: el plan gratuito excluye expresamente la generación de imágenes, y cuando la hay no la genera Perplexity sino GPT Image 1, Nano Banana o Seedream 4.5, elegidos en ajustes. Marcarla con text-to-image diría que genera imágenes, igual que decirlo de una plataforma que aloja modelos ajenos. requiresSignup baja de «no» a «unverified»: ninguna página oficial afirma que se pueda buscar sin cuenta. El 5 de diciembre de 2026, la página de términos ya muestra por defecto los que entran en vigor el 1 de enero de 2027, y en ellos no aparece la cláusula «personal, non-commercial use only». Los vigentes (actualizados el 23 de enero de 2026) siguen diciéndola. Se revisa el 2 de enero: si la cláusula ha desaparecido, uso comercial pasa a «sin comprobar» salvo que los nuevos términos lo permitan de forma explícita.",
     "startEffort": "signup",
     "capabilities": [
       "api",
@@ -12198,9 +12205,9 @@
       {
         "field": "freePlan.commercialUse",
         "outcome": "stated",
-        "sourceUrl": "https://www.perplexity.ai/hub/legal/terms-of-service",
+        "sourceUrl": "https://www.perplexity.ai/hub/legal/terms-of-service-prior-2026-01-23",
         "sourceKind": "terms",
-        "checkedAt": "2026-11-20",
+        "checkedAt": "2026-12-05",
         "scope": "product",
         "quote": "We hereby permit you to use the Services for your personal, non-commercial use only"
       },
@@ -15709,7 +15716,8 @@
         "15 creaciones rápidas al día, que se renuevan al día siguiente",
         "Después, sin coste a velocidad estándar",
         "Hasta 200 peticiones cada 24 horas, ediciones incluidas",
-        "El vídeo sólo se crea desde la app móvil de Bing"
+        "El vídeo sólo se crea desde la app móvil de Bing",
+        "Marca de agua visible: con sesión iniciada se pone o se quita en Ajustes; sin sesión, la página no lo aclara"
       ],
       "creditsAmount": "15 creaciones rápidas al día",
       "includedCapabilities": [
@@ -15761,6 +15769,13 @@
         "kind": "docs",
         "publisher": "bing.com",
         "checkedAt": "2026-10-23"
+      },
+      {
+        "url": "https://www.bing.com/images/create/ai-image-generator/faq",
+        "label": "Preguntas frecuentes",
+        "kind": "docs",
+        "publisher": "bing.com",
+        "checkedAt": "2026-12-05"
       }
     ],
     "evidence": [
@@ -15794,12 +15809,12 @@
       {
         "field": "freePlan.hasWatermark",
         "outcome": "stated",
-        "sourceUrl": "https://www.bing.com/images/create/help",
+        "sourceUrl": "https://www.bing.com/images/create/ai-image-generator/faq",
         "sourceKind": "help",
         "scope": "product",
-        "checkedAt": "2026-09-24",
-        "quote": "If you'd like to make it easier for others to recognize that an image was created with AI, you can choose to add a visible watermark to your Bing Image Creator images.",
-        "basis": "La marca visible es una opción que activa quien crea, no algo que el servicio añada por su cuenta."
+        "checkedAt": "2026-12-05",
+        "quote": "After signing in, you can turn the watermark on or off in Settings for images you create",
+        "basis": "Con sesión iniciada, quien crea decide si la imagen lleva marca visible. La página no dice qué pasa sin iniciar sesión."
       },
       {
         "field": "privacy.trainsOnUserData",
@@ -15841,7 +15856,8 @@
     "id": "tool_bing-image-creator",
     "nextReviewAt": "2026-12-23",
     "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-11-02"
+    "updatedAt": "2026-11-02",
+    "auditNotes": "El 5 de diciembre de 2026 la ayuda ya no dice «you can choose to add a visible watermark»: ahora hay un interruptor «Remove watermark» y la frase «After signing in, you can turn the watermark on or off in Settings». Sigue en «no» para quien inicia sesión; sin sesión no consta."
   },
   {
     "secondaryCategories": [
@@ -17643,13 +17659,13 @@
         "lookedFor": "Si el plan Personal pide tarjeta. La página de precios sólo dice que la prueba de Pro no la pide («No credit card is required»); del plan gratuito no dice nada."
       },
       {
-        "checkedAt": "2026-10-12",
+        "checkedAt": "2026-12-05",
         "scope": "cloud",
         "field": "freePlan.commercialUse",
         "outcome": "stated",
         "sourceUrl": "https://zed.dev/terms",
         "sourceKind": "terms",
-        "quote": "Customer may access and use the Service only for Customer’s internal business purposes or for individuals, for personal non-commercial purposes"
+        "quote": "Customer may access and use each Product Customer uses only for Customer's internal business purposes or for individuals, for personal non-commercial purposes"
       }
     ],
     "id": "tool_zed",
