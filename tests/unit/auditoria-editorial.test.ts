@@ -309,14 +309,18 @@ describe('las cifras huérfanas se retiran, no se maquillan', () => {
      * El 19 de noviembre de 2026 Microsoft ya no cuenta (sólo Google o Apple)
      * y el aviso de que puede variar desapareció con la tarjeta del plan
      * gratuito de su página de precios.
+     *
+     * El 26 de noviembre de 2026 dejó de darlos a las cuentas nuevas: la ficha
+     * publica ese cero y a quién le quedan los 30, con la cita de su página.
      */
     const ideogram = tools.find((t) => t.slug === 'ideogram')!;
-    expect(ideogram.freePlan.creditsAmount).toBe('30 créditos/semana');
-    expect(citaDe(evidenciaDe(ideogram, 'freePlan.limits')!)).toMatch(/30 credits each week/);
+    const cita = citaDe(evidenciaDe(ideogram, 'freePlan.limits')!);
+    expect(cita).toMatch(/zero free credits/);
+    expect(cita).toMatch(/keep 30 credits a week/);
     const texto = `${ideogram.tagline} ${ideogram.descriptionShort} ${ideogram.freePlan.summary} ${ideogram.freePlan.limits.join(' ')}`;
     expect(texto).not.toMatch(/10 créditos lentos|diez créditos lentos/i);
-    expect(texto, 'debe decir a quién se los dan').toMatch(/sólo si te registras con Google o Apple/);
-    expect(texto, 'y a quién no').toMatch(/con Microsoft o con correo y contraseña/);
+    expect(texto, 'debe decir a quién se los dan').toMatch(/conservan 30 créditos a la semana/);
+    expect(texto, 'y a quién no').toMatch(/cero créditos gratis/);
     expect(texto, 'el aviso retirado no se arrastra').not.toMatch(/puede variar/);
   });
 

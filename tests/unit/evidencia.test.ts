@@ -914,9 +914,10 @@ describe('un filtro sobre un hecho con alcance dice qué promete', () => {
   });
 
   it('y una afirmación que sí cubre el producto no lleva matiz', () => {
-    const ideogram = tools.find((t) => t.slug === 'ideogram')!;
-    expect(ideogram.freePlan.commercialUse).toBe('yes');
-    expect(matizDeAlcance(ideogram, 'freePlan.commercialUse')).toBeUndefined();
+    // Era Ideogram hasta que cerró su plan gratuito a cuentas nuevas (26-11-2026).
+    const canva = tools.find((t) => t.slug === 'canva')!;
+    expect(canva.freePlan.commercialUse).toBe('yes');
+    expect(matizDeAlcance(canva, 'freePlan.commercialUse')).toBeUndefined();
   });
 
   it('sigue sin dejar pasar lo desconocido: la semántica no lo relaja', () => {

@@ -149,17 +149,17 @@ describe('lo que se comprobó el 11 de octubre de 2026', () => {
     expect(ficha('grok-imagine').freePlan.excludedCapabilities).toEqual(['text-to-video', 'image-to-video']);
   });
 
-  it('Ideogram: escalar es de pago; quitar el fondo, no', () => {
+  it('Ideogram: sin plan gratuito, no se listan inclusiones ni exclusiones', () => {
     /*
-     * La ficha decía «Sin Magic Fill, Extend, escalado ni recorte de fondo».
-     * Su FAQ: «Upscale sizes need a paid plan», y quitar el fondo «costs 1
-     * credit», sin plan de pago.
+     * Hasta noviembre de 2026 la ficha separaba lo que el plan gratuito
+     * incluía (quitar el fondo) de lo que no (escalar). Desde el 26 de
+     * noviembre una cuenta nueva no recibe créditos gratis: no hay plan
+     * gratuito al que llegar, y listar sus capacidades engañaría.
      */
     const t = ficha('ideogram');
-    expect(t.freePlan.excludedCapabilities).toEqual(['upscaling']);
-    const publicado = [t.freePlan.summary, ...t.freePlan.limits].join(' ');
-    expect(publicado).not.toMatch(/recorte de fondo[^.]*no incluid|ni recorte de fondo/i);
-    expect(publicado).toContain('Quitar el fondo: disponible, por 1 crédito');
+    expect(t.freeModel).toBe('paid_only');
+    expect(t.freePlan.includedCapabilities).toEqual([]);
+    expect(t.freePlan.excludedCapabilities).toEqual([]);
   });
 
   it('Claude: la app declara lo que hace su plan gratuito, con cita', () => {
@@ -194,15 +194,22 @@ describe('lo que se comprobó el 11 de octubre de 2026', () => {
      * que la ficha no afirma ni lo uno ni lo otro.
      *
      * Revisada otra vez el 19 de noviembre: Microsoft dejó de dar créditos.
+     *
+     * Y el 5 de diciembre, con el visto bueno de Juan: desde el 26 de
+     * noviembre las cuentas nuevas empiezan con cero créditos, entren como
+     * entren. Sólo las anteriores que ya los tenían y los creadores con
+     * insignia siguen recibiéndolos.
      */
     const t = ficha('ideogram');
     const publicado = [t.freePlan.summary, ...t.freePlan.limits].join(' ');
-    expect(t.freePlan.creditsAmount).toBe('30 créditos/semana');
-    expect(publicado).toContain('sólo si te registras con Google o Apple');
-    expect(publicado).not.toMatch(/Google, Apple o Microsoft/);
+    expect(t.freeModel).toBe('paid_only');
+    expect(t.freePlan.creditsAmount).toBeUndefined();
+    expect(publicado).toMatch(/cero créditos gratis/);
+    expect(publicado).toMatch(/conservan 30 créditos a la semana/);
+    expect(publicado).not.toMatch(/sólo si te registras con Google o Apple/);
     expect(publicado).not.toMatch(/lienzos|referencia de estilo|de personaje/i);
-    expect(t.freePlan.includedCapabilities.map((i) => i.capability)).toContain('background-removal');
-    expect(t.lastVerifiedAt >= '2026-11-19').toBe(true);
+    expect(t.lastVerifiedAt >= '2026-12-05').toBe(true);
     expect(t.changelog.some((c) => c.kind === 'free_plan_reduced' && /Microsoft/.test(c.summary))).toBe(true);
+    expect(t.changelog.some((c) => c.date === '2026-11-26' && c.kind === 'free_plan_reduced')).toBe(true);
   });
 });

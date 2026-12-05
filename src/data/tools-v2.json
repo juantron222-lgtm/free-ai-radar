@@ -7942,6 +7942,12 @@
         "kind": "free_plan_reduced",
         "sourceUrl": "https://docs.ideogram.ai/plans-and-billing/available-plans",
         "summary": "Las cuentas creadas con Microsoft dejan de recibir los 30 créditos semanales gratis: ahora sólo los dan las que se registran con Google o Apple. Su documentación detalla además dos topes del plan gratuito: 10 ediciones con imagen de referencia en total y 100 descripciones a la semana. Lo vimos el 19 de noviembre; no publica desde cuándo."
+      },
+      {
+        "date": "2026-11-26",
+        "kind": "free_plan_reduced",
+        "sourceUrl": "https://docs.ideogram.ai/plans-and-billing/available-plans",
+        "summary": "Ideogram deja de dar créditos gratis a las cuentas nuevas: las creadas desde el 26 de noviembre de 2026 a las 03:30 UTC empiezan con cero, entren como entren, y sólo pueden mirar hasta comprar créditos o suscribirse. Las cuentas anteriores que ya los recibían conservan 30 a la semana, y los creadores con insignia reciben entre 250 y 1.250."
       }
     ],
     "affiliation": {
@@ -7966,72 +7972,28 @@
       "web"
     ],
     "skillLevel": "beginner",
-    "freeModel": "credits",
-    "tagline": "30 créditos a la semana si entras con Google, Apple o Microsoft; escalar y parte de la edición, de pago.",
-    "descriptionShort": "Generador de imagen conocido por escribir texto legible dentro de la imagen. Su plan gratuito da 30 créditos a la semana a quien entra con Google, Apple o Microsoft —con correo y contraseña, ninguno—; todo lo que generas es público, y escalar, Extend y Select area son de pago.",
-    "verdict": "Publica la cantidad, pero sólo para quien se registra con Google o Apple: con correo y contraseña no hay créditos gratis. Cada imagen con sus modelos actuales gasta de 3 a 10 de esos 30 créditos semanales, todo lo que generas es público, y escalar, Extend y Select area son de pago.",
+    "freeModel": "paid_only",
+    "tagline": "Generador de imagen con texto legible; desde el 26 de noviembre de 2026, las cuentas nuevas no reciben créditos gratis.",
+    "descriptionShort": "Generador de imagen conocido por escribir texto legible dentro de la imagen. Desde el 26 de noviembre de 2026, una cuenta nueva no recibe créditos gratis: para generar hay que comprarlos o suscribirse. Sólo las cuentas anteriores que ya los tenían y las de creadores con insignia siguen recibiendo créditos semanales.",
+    "verdict": "Sigue siendo de los mejores escribiendo texto dentro de una imagen, pero ya no es gratis para quien llega: desde el 26 de noviembre de 2026 las cuentas nuevas empiezan con cero créditos. Si tu cuenta es anterior y recibías los 30 semanales, los conservas.",
     "freePlan": {
-      "summary": "Plan gratuito de 0 $ con 30 créditos a la semana, que se renuevan los sábados a las 00:00 UTC, sólo si te registras con Google o Apple: las cuentas creadas con Microsoft o con correo y contraseña no reciben créditos gratis. Cada generación gasta créditos —de 3 a 10 por imagen con Ideogram 4.5 o 4.0, según la calidad— y, al agotarlos, toca esperar a los de la semana siguiente o comprar más. Una generación en ejecución o en cola, y todo lo que generas es público. Quitar el fondo cuesta 1 crédito; escalar, y en Studio Extend, Select area (antes Magic Fill) y Remix, requieren plan de pago.",
+      "summary": "Desde el 26 de noviembre de 2026, una cuenta nueva sólo puede mirar: para generar hay que comprar créditos o suscribirse. Las cuentas creadas antes que ya recibían créditos gratis conservan 30 a la semana, renovados los sábados a las 00:00 UTC, y quien tiene una insignia de creador recibe entre 250 y 1.250 a la semana. Plus cuesta 20 $/mes (15 $/mes en anual).",
       "limits": [
-        "30 créditos a la semana, renovados los sábados a las 00:00 UTC, sólo si te registras con Google o Apple; con Microsoft o con correo y contraseña, ninguno",
-        "Una imagen con Ideogram 4.5 o 4.0, sin imágenes de origen, gasta de 3 a 10 créditos según la calidad",
-        "Cada generación gasta créditos: al agotarlos, toca esperar a los de la semana siguiente o comprar más",
-        "1 generación en ejecución o en cola",
-        "10 ediciones con imagen de referencia en total, no por semana",
-        "100 descripciones de imagen (Describe) a la semana",
-        "Todo lo que generas es público: la generación privada es de pago",
-        "Quitar el fondo: disponible, por 1 crédito",
-        "De pago: escalar, y en Studio Extend, Select area (antes Magic Fill) y Remix",
-        "Sin plan de pago, se descarga en JPEG a tamaño original; en PNG, sólo las imágenes transparentes y a 1K",
-        "Vídeo y modelos premium de otros proveedores: sólo con plan de pago o créditos comprados",
+        "Cuentas nuevas desde el 26 de noviembre de 2026: cero créditos gratis, entren con Google, Apple, Microsoft o correo",
+        "Para generar: créditos de pago por uso o una suscripción",
+        "Cuentas anteriores que ya los recibían: conservan 30 créditos a la semana, renovados los sábados a las 00:00 UTC",
+        "Insignia de creador: 250, 500 o 1.250 créditos a la semana según el nivel",
+        "Lo generado con créditos de pago por uso o semanales gratis es público",
         "Plan de pago más barato: Plus, 20 $/mes (15 $/mes en anual), 2.400 créditos al mes"
       ],
       "requiresSignup": "yes",
       "requiresCreditCard": "unverified",
       "hasWatermark": "unverified",
-      "commercialUse": "yes",
-      "creditReset": "weekly",
-      "verifiedAt": "2026-11-19",
-      "excludedCapabilities": [
-        "upscaling"
-      ],
-      "creditsAmount": "30 créditos/semana",
-      "includedCapabilities": [
-        {
-          "capability": "text-to-image",
-          "evidence": {
-            "outcome": "stated",
-            "checkedAt": "2026-11-19",
-            "scope": "product",
-            "sourceUrl": "https://docs.ideogram.ai/create/models",
-            "sourceKind": "docs",
-            "quote": "Every plan, free included, can use Auto and all Ideogram models."
-          }
-        },
-        {
-          "capability": "image-to-image",
-          "condition": "6 créditos por imagen",
-          "evidence": {
-            "outcome": "stated",
-            "checkedAt": "2026-11-19",
-            "scope": "product",
-            "sourceUrl": "https://docs.ideogram.ai/edit/remix",
-            "sourceKind": "docs",
-            "quote": "[Tabla «You can remix in two places»] Remix app — Plan: Any plan (6 credits per image) · Remix in Studio — Plan: Paid plan"
-          }
-        },
-        {
-          "capability": "background-removal",
-          "evidence": {
-            "outcome": "stated",
-            "checkedAt": "2026-11-19",
-            "scope": "product",
-            "sourceUrl": "https://docs.ideogram.ai/create/transparent-backgrounds",
-            "sourceKind": "docs",
-            "quote": "[Tabla: Way · Best when · Plan] Remove BG afterwards · You already have the image · Free and paid"
-          }
-        }
-      ]
+      "commercialUse": "unverified",
+      "creditReset": "none",
+      "verifiedAt": "2026-12-05",
+      "excludedCapabilities": [],
+      "includedCapabilities": []
     },
     "capabilities": [
       "text-to-image",
@@ -8048,7 +8010,7 @@
     "startEffort": "signup",
     "startEffortReason": "Pide iniciar sesión antes de generar; los créditos van asociados a la cuenta.",
     "scores": {
-      "freeReal": 5,
+      "freeReal": 1,
       "usefulness": 8,
       "ease": 8,
       "transparency": 9,
@@ -8130,13 +8092,13 @@
         "scope": "cloud"
       },
       {
-        "checkedAt": "2026-11-19",
+        "checkedAt": "2026-12-05",
         "field": "freePlan.commercialUse",
-        "outcome": "stated",
+        "outcome": "not_published",
         "sourceUrl": "https://ideogram.ai/legal/tos",
         "sourceKind": "terms",
         "scope": "product",
-        "quote": "We do not claim any ownership rights in your User Input or User Output, and we do not restrict your ability to use User Output for your own purposes (including for commercial purposes)."
+        "lookedFor": "Si el plan gratuito permite el uso comercial. Desde el 26 de noviembre de 2026 una cuenta nueva no tiene plan gratuito al que llegar; los términos permiten el uso comercial de lo generado a cualquier usuario, pero eso ya no describe un plan gratuito."
       },
       {
         "checkedAt": "2026-11-19",
@@ -8148,13 +8110,13 @@
         "lookedFor": "Si el plan gratuito estampa una marca. Las condiciones sólo prohíben retirar las marcas que existan («remove any watermarks included on any User Output»), sin decir si el plan gratuito las pone; ninguna de las 77 páginas de su documentación ni la de precios menciona marca de agua."
       },
       {
-        "checkedAt": "2026-11-19",
+        "checkedAt": "2026-12-05",
         "field": "freePlan.limits",
         "outcome": "stated",
         "sourceUrl": "https://docs.ideogram.ai/plans-and-billing/available-plans",
         "sourceKind": "docs",
         "scope": "product",
-        "quote": "Free accounts get 30 credits each week if they signed up with Google or Apple. The credits reset every Saturday at 00:00 UTC. Accounts created with Microsoft or with an email and password don't get free credits, unless you later link a Google or Apple sign-in that uses the same verified email; they can buy credits or subscribe. · 10 edited images in total, not each week, from edits that work from reference images, such as AI edit in Studio. · 100 Describes a week. · Ideogram 4.5 image, Low, Medium or High quality\t3, 6 or 10 per image"
+        "quote": "A new account starts with browsing access. To generate, buy pay-as-you-go credits or choose a subscription. Some existing accounts and creator badge holders qualify for weekly free credits · New accounts without a creator badge start with zero free credits, regardless of sign-in method. · accounts created before November 26, 2026 at 03:30 UTC keep 30 credits a week if they were already eligible. · Leading Creator gets 250, Top Creator gets 500 and Elite Creator gets 1,250 credits a week"
       },
       {
         "checkedAt": "2026-11-19",
@@ -8175,18 +8137,18 @@
         "quote": "[Tabla: Upscale app · Studio layer · Upscale & download] The Upscale app needs a paid plan or bought credits. The other two need a paid plan. Without a plan, buy credits and use the Upscale app."
       },
       {
-        "checkedAt": "2026-11-19",
+        "checkedAt": "2026-12-05",
         "field": "freePlan.creditReset",
         "outcome": "stated",
         "sourceUrl": "https://docs.ideogram.ai/plans-and-billing/available-plans",
         "sourceKind": "docs",
         "scope": "product",
-        "quote": "[Tabla: Plan · Monthly billing · Yearly billing · Credits each month] Free · $0 · $0 · 30 a week (see Free plan)"
+        "quote": "New accounts without a creator badge start with zero free credits, regardless of sign-in method."
       }
     ],
-    "auditNotes": "Revisión completa el 11 de octubre de 2026 contra su documentación de planes (verificada por ellos el 1 de octubre) y su página de precios. La página de precios dice que la cantidad puede variar, y que editar con IA y usar imagen de referencia piden créditos prioritarios, que el plan gratuito no tiene; su documentación los da por disponibles en cualquier plan. Por esa contradicción la ficha no afirma si el plan gratuito incluye editar con IA ni usar imágenes de referencia. Marca de agua y tarjeta no aparecen en ninguna página oficial.",
-    "nextReviewAt": "2027-01-18",
-    "lastVerifiedAt": "2026-11-19",
+    "auditNotes": "Revisión completa el 11 de octubre de 2026 contra su documentación de planes (verificada por ellos el 1 de octubre) y su página de precios. La página de precios dice que la cantidad puede variar, y que editar con IA y usar imagen de referencia piden créditos prioritarios, que el plan gratuito no tiene; su documentación los da por disponibles en cualquier plan. Por esa contradicción la ficha no afirma si el plan gratuito incluye editar con IA ni usar imágenes de referencia. Marca de agua y tarjeta no aparecen en ninguna página oficial. Cambio del 5 de diciembre de 2026, aprobado por Juan: pasa de «créditos» a «sólo de pago», porque una cuenta nueva ya no recibe créditos gratis. Se vacían las capacidades incluidas y excluidas del plan gratuito, que describían un plan al que ya no se puede llegar; la cita «Every plan, free included, can use Auto and all Ideogram models» había desaparecido de la documentación. La puntuación de gratuidad baja de 5 a 1. Uso comercial del plan gratuito pasa a «sin comprobar», como en el resto de fichas sin plan gratuito. Sus términos siguen diciendo, para cualquier usuario: «We do not claim any ownership rights in your User Input or User Output, and we do not restrict your ability to use User Output for your own purposes (including for commercial purposes).»",
+    "nextReviewAt": "2027-01-05",
+    "lastVerifiedAt": "2026-12-05",
     "updatedAt": "2026-11-19",
     "licences": {},
     "access": {}

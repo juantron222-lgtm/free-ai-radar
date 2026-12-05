@@ -46,7 +46,7 @@ export const COMPARACIONES: readonly ComparacionUtil[] = [
   {
     id: 'imagen-sin-instalar',
     titulo: 'Generar imágenes sin instalar nada',
-    motivo: 'La pregunta de siempre en Imagen: cuál se puede usar hoy en el navegador y qué te llevas —marca de agua incluida—.',
+    motivo: 'La pregunta de siempre en Imagen: cuál se puede usar hoy en el navegador y qué te llevas —marca de agua incluida—. Ojo: desde el 26 de noviembre de 2026, Ideogram es de pago para las cuentas nuevas.',
     slugs: ['ideogram', 'leonardo-ai', 'playground-ai', 'krea'],
   },
   {

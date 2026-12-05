@@ -332,9 +332,12 @@ describe('la captura de interfaz es evidencia auxiliar, no una condición', () =
      *
      * El 11 de octubre de 2026 su documentación volvió a dar una cifra, 30 a
      * la semana, y la ficha la publica con esa cita. Ni el 10 ni el 12.
+     *
+     * Desde el 26 de noviembre de 2026 las cuentas nuevas no reciben créditos
+     * gratis y la ficha no publica cantidad para el plan gratuito.
      */
     const ficha = tools.find((t) => t.slug === 'ideogram')!;
-    expect(ficha.freePlan.creditsAmount, 'sólo la cantidad documentada').toBe('30 créditos/semana');
+    expect(ficha.freePlan.creditsAmount, 'sólo la cantidad documentada').toBeUndefined();
     expect(JSON.stringify(ficha.freePlan.limits), 'el 12 observado no puede colarse como cuota').not.toMatch(
       /12 créditos/
     );
