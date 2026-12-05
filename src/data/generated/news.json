@@ -26,7 +26,13 @@
     "verification": "verified",
     "status": "published",
     "unconfirmed": [],
-    "frontPage": true
+    "frontPage": true,
+    "image": {
+      "file": "qwen4-35b-a3b-apache-2-y-cuantizados.webp",
+      "alt": "Primer plano de un cubo de cristal translúcido sobre una mesa oscura, con capas de estructura cristalina que brillan en ámbar dentro de él y espacio negro vacío a la derecha.",
+      "kind": "ilustracion-ia",
+      "generator": "ChatGPT (OpenAI)"
+    }
   },
   {
     "id": "news-2026-12-03-flux-3-1-image",
@@ -55,7 +61,13 @@
     "verification": "verified",
     "status": "published",
     "unconfirmed": [],
-    "frontPage": true
+    "frontPage": true,
+    "image": {
+      "file": "flux-3-1-image-edicion-con-mascara.webp",
+      "alt": "Una única pincelada ancha de cobre fundido, brillante y con textura, barre en horizontal una superficie azul oscuro mate que queda intacta alrededor.",
+      "kind": "ilustracion-ia",
+      "generator": "ChatGPT (OpenAI)"
+    }
   },
   {
     "id": "news-2026-12-02-gemini-4-live-translate",
@@ -84,7 +96,13 @@
     "verification": "verified",
     "status": "published",
     "unconfirmed": [],
-    "frontPage": true
+    "frontPage": true,
+    "image": {
+      "file": "gemini-4-live-translate-mas-de-70-idiomas.webp",
+      "alt": "Dos cintas de luz, una coral por la izquierda y otra turquesa por la derecha, avanzan sobre fondo negro y se entrelazan en el centro, reflejadas en un suelo brillante.",
+      "kind": "ilustracion-ia",
+      "generator": "ChatGPT (OpenAI)"
+    }
   },
   {
     "id": "news-2026-12-02-mistral-marcado-y-deteccion",
@@ -113,7 +131,13 @@
     "verification": "verified",
     "status": "published",
     "unconfirmed": [],
-    "frontPage": true
+    "frontPage": true,
+    "image": {
+      "file": "mistral-marca-de-agua-c2pa-y-pagina-de-comprobacion.webp",
+      "alt": "Hoja de papel crema con un patrón geométrico entrelazado grabado en relieve, visible sólo donde la luz rasante roza los bordes y desvanecido hacia la derecha.",
+      "kind": "ilustracion-ia",
+      "generator": "ChatGPT (OpenAI)"
+    }
   },
   {
     "id": "news-2026-11-30-clipstral",
