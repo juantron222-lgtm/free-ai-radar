@@ -22,7 +22,7 @@ export function resolveNewsImage(image: Pick<NewsImage, 'file'>): ImageMetadata 
 /** Pie de la imagen: qué es y de dónde sale. Nunca se omite. */
 export function newsImageCredit(image: NewsImage): string {
   if (image.kind === 'ilustracion-ia') {
-    return `Ilustración generada con IA (${image.generator}). No es una imagen real del producto.`;
+    return `Ilustración generada con IA mediante ${image.generator}. No es una imagen real del producto.`;
   }
   const host = image.sourceUrl ? new URL(image.sourceUrl).hostname.replace(/^www\./, '') : '';
   const fecha = image.capturedAt
