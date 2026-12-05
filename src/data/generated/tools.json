@@ -2336,7 +2336,14 @@
     "bestFor": [],
     "notFor": [],
     "alternativeNames": [],
-    "changelog": [],
+    "changelog": [
+      {
+        "date": "2026-12-05",
+        "kind": "free_plan_reduced",
+        "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+        "summary": "La documentación de precios de Anthropic dice ahora que la API de Claude no tiene capa gratuita ni prueba y que las cuentas nuevas no incluyen créditos gratis. Antes decía que recibían «a small amount of free credits». Lo vimos el 5 de diciembre de 2026; no publica desde cuándo."
+      }
+    ],
     "affiliation": {
       "isAffiliate": false
     },
@@ -2363,7 +2370,7 @@
       "api",
       "web"
     ],
-    "freeModel": "trial",
+    "freeModel": "paid_only",
     "tagline": "Lo que Anthropic recomienda cuando Opus no llega, a 10 $ y 50 $ por millón de tokens.",
     "descriptionShort": "El modelo de Claude «for demanding reasoning and long-horizon agentic work», presentado en septiembre de 2026. Es el mismo modelo que Mythos 5.1, con salvaguardas de ciberseguridad y biología. Un millón de tokens de contexto, 128K de salida y pensamiento adaptativo siempre activo.",
     "verdict": "La propia documentación dice que se empiece por Opus 5.5 y se pase a Fable 5.1 sólo si no basta («when your evals on Claude Opus 5.5 at higher effort still fall short»). Cuesta 2,5 veces Opus por token y no entra en el plan Free de claude.ai.",
@@ -2372,14 +2379,14 @@
       "requiresCreditCard": "unverified",
       "hasWatermark": "unverified",
       "commercialUse": "unverified",
-      "creditReset": "one_off",
-      "verifiedAt": "2026-10-22",
-      "summary": "Sin capa gratuita de API, aunque las cuentas nuevas reciben «a small amount of free credits» para probarla; Anthropic no dice cuánto. 10 $ por millón de tokens de entrada y 50 $ de salida. En claude.ai no está en el plan Free: en Pro se usa con créditos de uso y en Max, hasta la mitad de los límites semanales.",
+      "creditReset": "none",
+      "verifiedAt": "2026-12-05",
+      "summary": "Sin capa gratuita de API ni prueba: las cuentas nuevas ya no reciben créditos gratis. 10 $ por millón de tokens de entrada y 50 $ de salida. En claude.ai no está en el plan Free: en Pro se usa con créditos de uso y en Max, hasta la mitad de los límites semanales.",
       "limits": [
         "10 $/M de entrada · 50 $/M de salida",
         "Contexto de 1M de tokens · salida máxima de 128K",
         "No entra en el plan Free de claude.ai: en Pro, con créditos de uso; en Max, hasta el 50 % de los límites semanales",
-        "Sin capa gratuita de API; las cuentas nuevas reciben unos créditos de prueba, sin cifra publicada, que se registran como asignación única"
+        "Sin capa gratuita de API ni prueba: las cuentas nuevas ya no reciben créditos gratis"
       ]
     },
     "access": {
@@ -2480,13 +2487,13 @@
         "quote": "Claude Fable 5.1 · For demanding reasoning and long-horizon agentic work · $10 / MTok · $50 / MTok"
       },
       {
-        "checkedAt": "2026-10-22",
+        "checkedAt": "2026-12-05",
         "scope": "api",
         "field": "freePlan.creditReset",
         "outcome": "stated",
         "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
         "sourceKind": "pricing",
-        "quote": "Are there free tiers or trials? · New users receive a small amount of free credits to test the API. Contact sales for information about extended trials for enterprise evaluation."
+        "quote": "Are there free tiers or trials? · The Claude API has no free tier or self-serve trial, and new accounts don’t include free credits."
       },
       {
         "checkedAt": "2026-10-23",
@@ -2497,7 +2504,8 @@
         "sourceKind": "terms",
         "lookedFor": "Si se puede usar comercialmente lo que genera la API. Los términos comerciales dicen que el cliente «owns its Outputs» y que Anthropic le cede sus derechos sobre ellos, pero no hablan de uso comercial; los créditos se rigen por unos «Supplemental Credits Terms» aparte."
       }
-    ]
+    ],
+    "auditNotes": "Cambio del 5 de diciembre de 2026, aprobado por Juan: de «prueba temporal» a «sólo de pago», porque las cuentas nuevas de la API ya no reciben créditos gratis. Lo que diga la ficha sobre el plan gratuito de claude.ai no cambia."
   },
   {
     "skillLevel": "beginner",
@@ -2521,6 +2529,12 @@
         "kind": "launch",
         "summary": "Anthropic presenta Claude Haiku 5.5: pasa de 200.000 a un millón de tokens de contexto y de 64K a 128K de salida, y baja de 1 $ y 5 $ por millón a 0,10 $ y 0,50 $ en prompts de hasta 100.000 tokens. Haiku 4.5 pasa a la lista de modelos anteriores. La ficha describía Haiku 4.5 hasta esta revisión.",
         "sourceUrl": "https://www.anthropic.com/claude-haiku-5-5"
+      },
+      {
+        "date": "2026-12-05",
+        "kind": "free_plan_reduced",
+        "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+        "summary": "La documentación de precios de Anthropic dice ahora que la API de Claude no tiene capa gratuita ni prueba y que las cuentas nuevas no incluyen créditos gratis. Antes decía que recibían «a small amount of free credits». Lo vimos el 5 de diciembre de 2026; no publica desde cuándo."
       }
     ],
     "affiliation": {
@@ -2542,7 +2556,7 @@
     "platforms": [
       "api"
     ],
-    "freeModel": "trial",
+    "freeModel": "paid_only",
     "tagline": "La gama rápida y barata de Anthropic, ahora con un millón de tokens de contexto.",
     "descriptionShort": "La gama pequeña: «For high-volume, latency-sensitive tasks such as classification, extraction, and routing». Desde 0,10 $ por millón de tokens de entrada y 0,50 $ de salida, con ventana de un millón y salida máxima de 128K. Acepta texto e imagen.",
     "verdict": "Deja de separarse de las gamas mayores por contexto: Haiku 4.5 tenía 200k y Haiku 5.5 tiene el millón de Opus y Sonnet. Lo que la distingue ahora es el precio, con un tramo más caro para los prompts de más de 100.000 tokens.",
@@ -2551,15 +2565,15 @@
       "requiresCreditCard": "unverified",
       "hasWatermark": "unverified",
       "commercialUse": "unverified",
-      "creditReset": "one_off",
-      "verifiedAt": "2026-10-17",
-      "summary": "Sin capa gratuita de API, aunque las cuentas nuevas reciben «a small amount of free credits» para probarla; Anthropic no dice cuánto. 0,10 $ por millón de tokens de entrada y 0,50 $ de salida en prompts de hasta 100.000 tokens; 0,50 $ y 2,50 $ por encima.",
+      "creditReset": "none",
+      "verifiedAt": "2026-12-05",
+      "summary": "Sin capa gratuita de API ni prueba: las cuentas nuevas ya no reciben créditos gratis. 0,10 $ por millón de tokens de entrada y 0,50 $ de salida en prompts de hasta 100.000 tokens; 0,50 $ y 2,50 $ por encima.",
       "limits": [
         "0,10 $/M de entrada · 0,50 $/M de salida (prompts de hasta 100.000 tokens)",
         "0,50 $/M de entrada · 2,50 $/M de salida (prompts de más de 100.000 tokens)",
         "Contexto de 1M de tokens · salida máxima de 128K",
         "Incluida en el plan gratuito de claude.ai",
-        "Sin capa gratuita de API; las cuentas nuevas reciben unos créditos de prueba, sin cifra publicada, que se registran como asignación única"
+        "Sin capa gratuita de API ni prueba: las cuentas nuevas ya no reciben créditos gratis"
       ]
     },
     "access": {
@@ -2651,13 +2665,13 @@
         "lookedFor": "Si hace falta tarjeta para gastar los créditos de bienvenida. La página describe la facturación («Credit card and invoicing options available») pero no dice si la tarjeta es requisito para empezar."
       },
       {
-        "checkedAt": "2026-10-17",
+        "checkedAt": "2026-12-05",
         "scope": "api",
         "field": "freePlan.creditReset",
         "outcome": "stated",
         "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
         "sourceKind": "pricing",
-        "quote": "Are there free tiers or trials? · New users receive a small amount of free credits to test the API. Contact sales for information about extended trials for enterprise evaluation."
+        "quote": "Are there free tiers or trials? · The Claude API has no free tier or self-serve trial, and new accounts don’t include free credits."
       },
       {
         "checkedAt": "2026-10-23",
@@ -2673,7 +2687,8 @@
     "id": "tool_claude-haiku-4-5",
     "nextReviewAt": "2027-01-15",
     "lastVerifiedAt": "2026-10-17",
-    "updatedAt": "2026-10-23"
+    "updatedAt": "2026-10-23",
+    "auditNotes": "Cambio del 5 de diciembre de 2026, aprobado por Juan: de «prueba temporal» a «sólo de pago», porque las cuentas nuevas de la API ya no reciben créditos gratis. Lo que diga la ficha sobre el plan gratuito de claude.ai no cambia."
   },
   {
     "skillLevel": "beginner",
@@ -2697,6 +2712,12 @@
         "kind": "launch",
         "summary": "Anthropic presenta Claude Opus 5.5, primer modelo de la familia 5.5, y lo pone a 4 $ por millón de tokens de entrada y 20 $ de salida, un 20 % menos que Opus 5 (5 $ y 25 $). Opus 5 pasa a la lista de modelos anteriores. La ficha describía Opus 5 hasta esta revisión.",
         "sourceUrl": "https://www.anthropic.com/claude-opus-5-5"
+      },
+      {
+        "date": "2026-12-05",
+        "kind": "free_plan_reduced",
+        "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+        "summary": "La documentación de precios de Anthropic dice ahora que la API de Claude no tiene capa gratuita ni prueba y que las cuentas nuevas no incluyen créditos gratis. Antes decía que recibían «a small amount of free credits». Lo vimos el 5 de diciembre de 2026; no publica desde cuándo."
       }
     ],
     "affiliation": {
@@ -2720,7 +2741,7 @@
       "api",
       "web"
     ],
-    "freeModel": "trial",
+    "freeModel": "paid_only",
     "tagline": "Un millón de tokens de contexto y pensamiento adaptativo siempre activo.",
     "descriptionShort": "La gama que Anthropic propone como punto de partida: «For long-running agentic coding and knowledge work». Ventana de un millón de tokens, 128K de salida máxima y pensamiento adaptativo siempre activo. Acepta texto e imagen; genera texto.",
     "verdict": "La documentación la señala como la opción por defecto («start with Claude Opus 5.5 for most workloads»). Por API se paga por token; en claude.ai la tabla de planes la deja fuera del gratuito: Opus empieza en Pro.",
@@ -2729,14 +2750,14 @@
       "requiresCreditCard": "unverified",
       "hasWatermark": "unverified",
       "commercialUse": "unverified",
-      "creditReset": "one_off",
-      "verifiedAt": "2026-10-17",
-      "summary": "Sin capa gratuita de API, aunque las cuentas nuevas reciben «a small amount of free credits» para probarla; Anthropic no dice cuánto. 4 $ por millón de tokens de entrada y 20 $ de salida.",
+      "creditReset": "none",
+      "verifiedAt": "2026-12-05",
+      "summary": "Sin capa gratuita de API ni prueba: las cuentas nuevas ya no reciben créditos gratis. 4 $ por millón de tokens de entrada y 20 $ de salida.",
       "limits": [
         "4 $/M de entrada · 20 $/M de salida",
         "Contexto de 1M de tokens · salida máxima de 128K",
         "No entra en el plan gratuito de claude.ai: empieza en Pro",
-        "Sin capa gratuita de API; las cuentas nuevas reciben unos créditos de prueba, sin cifra publicada, que se registran como asignación única"
+        "Sin capa gratuita de API ni prueba: las cuentas nuevas ya no reciben créditos gratis"
       ]
     },
     "access": {
@@ -2820,13 +2841,13 @@
         "quote": "Claude Opus 5.5 · $4 / input MTok · $20 / output MTok · claude-opus-5-5"
       },
       {
-        "checkedAt": "2026-10-17",
+        "checkedAt": "2026-12-05",
         "scope": "api",
         "field": "freePlan.creditReset",
         "outcome": "stated",
         "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
         "sourceKind": "pricing",
-        "quote": "Are there free tiers or trials? · New users receive a small amount of free credits to test the API. Contact sales for information about extended trials for enterprise evaluation."
+        "quote": "Are there free tiers or trials? · The Claude API has no free tier or self-serve trial, and new accounts don’t include free credits."
       },
       {
         "checkedAt": "2026-10-23",
@@ -2842,7 +2863,8 @@
     "id": "tool_claude-opus-5",
     "nextReviewAt": "2027-01-15",
     "lastVerifiedAt": "2026-10-17",
-    "updatedAt": "2026-10-23"
+    "updatedAt": "2026-10-23",
+    "auditNotes": "Cambio del 5 de diciembre de 2026, aprobado por Juan: de «prueba temporal» a «sólo de pago», porque las cuentas nuevas de la API ya no reciben créditos gratis. Lo que diga la ficha sobre el plan gratuito de claude.ai no cambia."
   },
   {
     "id": "tool_claude-sonnet-5",
@@ -2866,20 +2888,20 @@
       "Comparar coste por token antes de elegir modelo para un proyecto",
       "Programación asistida y análisis de documentos"
     ],
-    "freeModel": "trial",
+    "freeModel": "paid_only",
     "freePlan": {
       "requiresSignup": "yes",
       "requiresCreditCard": "unverified",
       "hasWatermark": "unverified",
       "commercialUse": "unverified",
-      "creditReset": "one_off",
-      "verifiedAt": "2026-10-17",
-      "summary": "Sin capa gratuita de API, aunque las cuentas nuevas reciben «a small amount of free credits» para probarla; Anthropic no dice cuánto. 2 $ por millón de tokens de entrada y 10 $ de salida.",
+      "creditReset": "none",
+      "verifiedAt": "2026-12-05",
+      "summary": "Sin capa gratuita de API ni prueba: las cuentas nuevas ya no reciben créditos gratis. 2 $ por millón de tokens de entrada y 10 $ de salida.",
       "limits": [
         "2 $/M de entrada · 10 $/M de salida",
         "Contexto de 1M de tokens · salida máxima de 128K",
         "Incluida en el plan gratuito de claude.ai",
-        "Sin capa gratuita de API; las cuentas nuevas reciben unos créditos de prueba, sin cifra publicada, que se registran como asignación única"
+        "Sin capa gratuita de API ni prueba: las cuentas nuevas ya no reciben créditos gratis"
       ]
     },
     "openSource": "no",
@@ -2976,6 +2998,12 @@
         "kind": "launch",
         "summary": "Anthropic presenta Claude Sonnet 5.5 al mismo precio que Sonnet 5 (2 $ por millón de entrada y 10 $ de salida) y con la lectura de caché a la mitad. Sonnet 5 pasa a la lista de modelos anteriores. La ficha describía Sonnet 5 hasta esta revisión.",
         "sourceUrl": "https://www.anthropic.com/claude-sonnet-5-5"
+      },
+      {
+        "date": "2026-12-05",
+        "kind": "free_plan_reduced",
+        "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+        "summary": "La documentación de precios de Anthropic dice ahora que la API de Claude no tiene capa gratuita ni prueba y que las cuentas nuevas no incluyen créditos gratis. Antes decía que recibían «a small amount of free credits». Lo vimos el 5 de diciembre de 2026; no publica desde cuándo."
       }
     ],
     "affiliation": {
@@ -3017,13 +3045,13 @@
         "quote": "Claude Sonnet 5.5 · $2 / input MTok · $10 / output MTok · claude-sonnet-5-5"
       },
       {
-        "checkedAt": "2026-10-17",
+        "checkedAt": "2026-12-05",
         "scope": "api",
         "field": "freePlan.creditReset",
         "outcome": "stated",
         "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
         "sourceKind": "pricing",
-        "quote": "Are there free tiers or trials? · New users receive a small amount of free credits to test the API. Contact sales for information about extended trials for enterprise evaluation."
+        "quote": "Are there free tiers or trials? · The Claude API has no free tier or self-serve trial, and new accounts don’t include free credits."
       },
       {
         "checkedAt": "2026-10-23",
@@ -3044,7 +3072,8 @@
       "apiFree": "no",
       "weights": "no",
       "chatWhere": "claude.ai"
-    }
+    },
+    "auditNotes": "Cambio del 5 de diciembre de 2026, aprobado por Juan: de «prueba temporal» a «sólo de pago», porque las cuentas nuevas de la API ya no reciben créditos gratis. Lo que diga la ficha sobre el plan gratuito de claude.ai no cambia."
   },
   {
     "skillLevel": "beginner",
@@ -6526,6 +6555,12 @@
         "kind": "launch",
         "summary": "Google abre Gemini 4 Argon a los desarrolladores en el nivel de pago de la API («Start building using the paid tier of the Gemini API»), y a los suscriptores de Google AI Ultra en AI Studio. No tiene capa gratuita.",
         "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-argon/"
+      },
+      {
+        "date": "2026-12-01",
+        "kind": "shutdown",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/changelog",
+        "summary": "Google declara obsoleto Gemini 4 Argon: desde el 15 de diciembre de 2026 deja de poder elegirse en AI Studio y las peticiones a gemini-4-argon pasan automáticamente a Gemini 4 Carbon, al precio de Carbon. El mismo día terminó el precio de lanzamiento: 4 $ por millón de tokens de entrada y 20 $ de salida."
       }
     ],
     "affiliation": {
@@ -6539,8 +6574,8 @@
     "licences": {},
     "slug": "gemini-4-argon",
     "id": "tool_gemini-4-argon",
-    "nextReviewAt": "2027-01-20",
-    "lastVerifiedAt": "2026-10-22",
+    "nextReviewAt": "2026-12-16",
+    "lastVerifiedAt": "2026-12-05",
     "updatedAt": "2026-10-22",
     "kind": "model",
     "categorySlug": "modelos",
@@ -6555,22 +6590,22 @@
       "web"
     ],
     "freeModel": "paid_only",
-    "tagline": "El modelo insignia de Google, sin capa gratuita ni en la API ni en la app.",
-    "descriptionShort": "«Our flagship reasoning model», con un millón de tokens de contexto y respuestas de hasta un millón. Google lo abrió a los desarrolladores el 13 de octubre de 2026 en el nivel de pago de la API; en la app Gemini empieza en Google AI Pro.",
-    "verdict": "Si buscas algo gratis, no es por aquí: la tabla de precios dice «Gemini 4 Argon is not available on the Free tier» y el plan sin coste de la app usa Flash-Lite. Para probar la API sin pagar, Gemini 3.8 Flash sí tiene capa gratuita.",
+    "tagline": "Retirado el 15 de diciembre de 2026: desde ese día, sus peticiones las contesta Gemini 4 Carbon.",
+    "descriptionShort": "El modelo de razonamiento que Google abrió a los desarrolladores el 13 de octubre de 2026, con un millón de tokens de contexto. Google lo ha declarado obsoleto: desde el 15 de diciembre de 2026 no se puede elegir en AI Studio y las peticiones a su nombre las atiende Gemini 4 Carbon, a su precio.",
+    "verdict": "No empieces nada nuevo con él: Google lo retira el 15 de diciembre de 2026 y manda sus peticiones a Gemini 4 Carbon, que cuesta lo mismo (4 $ y 20 $ por millón de tokens). Si tienes una integración con Argon, revisa el límite de salida y los tiempos de espera: Carbon puede pensar más.",
     "freePlan": {
       "requiresSignup": "unverified",
       "requiresCreditCard": "unverified",
       "hasWatermark": "unverified",
       "commercialUse": "unverified",
       "creditReset": "none",
-      "verifiedAt": "2026-10-22",
-      "summary": "Sin plan gratuito. En la API sólo está en el nivel de pago: 2 $ por millón de tokens de entrada y 10 $ de salida hasta el 30 de noviembre de 2026, y 4 $ y 20 $ desde el 1 de diciembre. En la app Gemini, el plan sin coste da acceso a Flash-Lite; Argon empieza en Google AI Pro, 21,99 € al mes.",
+      "verifiedAt": "2026-12-05",
+      "summary": "Sin plan gratuito. Google lo retira: desde el 15 de diciembre de 2026 las peticiones a gemini-4-argon las atiende Gemini 4 Carbon, al precio de Carbon. Desde el 1 de diciembre cuesta 4 $ por millón de tokens de entrada y 20 $ de salida, lo mismo que Carbon.",
       "limits": [
         "Sin capa gratuita en la API («not available on the Free tier»)",
-        "2 $/M de entrada · 10 $/M de salida hasta el 30 de noviembre de 2026; 4 $ y 20 $ desde el 1 de diciembre",
-        "Contexto de 1M de tokens y respuestas de hasta 1M",
-        "En la app Gemini, desde Google AI Pro (21,99 €/mes en España)"
+        "Obsoleto: desde el 15 de diciembre de 2026 no se puede elegir en AI Studio y sus peticiones pasan a Gemini 4 Carbon",
+        "4 $/M de entrada · 20 $/M de salida desde el 1 de diciembre de 2026 (hasta el 30 de noviembre, 2 $ y 10 $)",
+        "Contexto de 1M de tokens y respuestas de hasta 1M"
       ]
     },
     "access": {
@@ -6597,6 +6632,7 @@
       "creatorValue": 4
     },
     "alternatives": [
+      "gemini-4-carbon",
       "gemini-3-flash",
       "gemini-3-pro"
     ],
@@ -6606,14 +6642,14 @@
         "label": "Modelos de la API de Gemini",
         "kind": "docs",
         "publisher": "ai.google.dev",
-        "checkedAt": "2026-10-22"
+        "checkedAt": "2026-12-05"
       },
       {
         "url": "https://ai.google.dev/gemini-api/docs/pricing",
         "label": "Precios de la API de Gemini",
         "kind": "pricing",
         "publisher": "ai.google.dev",
-        "checkedAt": "2026-10-22"
+        "checkedAt": "2026-12-05"
       },
       {
         "url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-argon/",
@@ -6628,6 +6664,13 @@
         "kind": "pricing",
         "publisher": "gemini.google",
         "checkedAt": "2026-10-22"
+      },
+      {
+        "url": "https://ai.google.dev/gemini-api/docs/changelog",
+        "label": "Registro de cambios de la API de Gemini",
+        "kind": "docs",
+        "publisher": "ai.google.dev",
+        "checkedAt": "2026-12-05"
       }
     ],
     "evidence": [
@@ -6641,15 +6684,163 @@
         "quote": "Gemini 4 Argon · Our flagship reasoning model with a unified 1M context window and long decodes up to 1M tokens."
       },
       {
-        "checkedAt": "2026-10-22",
+        "checkedAt": "2026-12-05",
         "scope": "api",
         "field": "freePlan.limits",
         "outcome": "stated",
         "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
         "sourceKind": "pricing",
-        "quote": "Gemini 4 Argon · gemini-4-argon · Note: Gemini 4 Argon is not available on the Free tier. · Input price · Not available · $2.00 through November 30, 2026. · $4.00 starting December 1, 2026. · Output price (including thinking tokens) · Not available · $10.00 through November 30, 2026. · $20.00 starting December 1, 2026."
+        "quote": "Gemini 4 Argon (gemini-4-argon) is deprecated. Effective December 15, 2026, it will no longer be available to select in Google AI Studio. API requests to gemini-4-argon will automatically route to Gemini 4 Carbon (gemini-4-carbon) at Gemini 4 Carbon rates. · Gemini 4 Argon is not available on the Free tier. · [Tabla, nivel de pago] Input price\tNot available\t$4.00 · Output price (including thinking tokens)\tNot available\t$20.00"
       }
-    ]
+    ],
+    "auditNotes": "Cambio del 5 de diciembre de 2026, aprobado por Juan: retirada anunciada el 1 de diciembre, efectiva el 15. Se revisa el 16 de diciembre para pasarla a «retirada» con replacedBy gemini-4-carbon. La página de planes de la app ya no nombra Argon, así que se quita «En la app Gemini, desde Google AI Pro»."
+  },
+  {
+    "skillLevel": "beginner",
+    "secondaryCategories": [],
+    "tags": [],
+    "useCases": [],
+    "languages": [
+      "en"
+    ],
+    "privacy": {},
+    "descriptionLong": "",
+    "pros": [],
+    "cons": [],
+    "bestFor": [],
+    "notFor": [],
+    "alternativeNames": [],
+    "changelog": [
+      {
+        "date": "2026-11-10",
+        "kind": "launch",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/changelog",
+        "summary": "Google publica Gemini 4 Carbon en la API, con precio de lanzamiento de 2 $ por millón de tokens de entrada y 10 $ de salida hasta el 30 de noviembre de 2026. Desde el 1 de diciembre cuesta 4 $ y 20 $."
+      }
+    ],
+    "affiliation": {
+      "isAffiliate": false
+    },
+    "sponsorship": {
+      "isSponsored": false
+    },
+    "status": "published",
+    "detectedAt": "2026-12-05",
+    "licences": {},
+    "slug": "gemini-4-carbon",
+    "id": "tool_gemini-4-carbon",
+    "nextReviewAt": "2027-01-05",
+    "lastVerifiedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "kind": "model",
+    "categorySlug": "modelos",
+    "name": "Gemini 4 Carbon",
+    "verification": "partially_verified",
+    "officialUrl": "https://ai.google.dev/gemini-api/docs/models",
+    "pricingUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+    "hosting": "cloud",
+    "openSource": "no",
+    "platforms": [
+      "api",
+      "web"
+    ],
+    "freeModel": "paid_only",
+    "tagline": "El modelo de razonamiento más capaz de Google, sin capa gratuita: 4 $ y 20 $ por millón de tokens.",
+    "descriptionShort": "El modelo de razonamiento que Google presenta como el más capaz, para programación compleja, matemáticas y ciencia, y agentes de varios pasos, con respuestas de hasta un millón de tokens. Disponible en la API desde el 10 de noviembre de 2026; sustituye a Gemini 4 Argon, que se retira el 15 de diciembre.",
+    "verdict": "Si buscas algo gratis, no es por aquí: la tabla de precios dice «Gemini 4 Carbon is not available on the Free tier», y en la app la página de planes lo incluye en Google AI Ultra. Para probar la API sin pagar, Gemini 3.8 Flash sí tiene capa gratuita.",
+    "freePlan": {
+      "requiresSignup": "unverified",
+      "requiresCreditCard": "unverified",
+      "hasWatermark": "unverified",
+      "commercialUse": "unverified",
+      "creditReset": "none",
+      "verifiedAt": "2026-12-05",
+      "summary": "Sin plan gratuito. En la API sólo está en el nivel de pago: 4 $ por millón de tokens de entrada y 20 $ de salida desde el 1 de diciembre de 2026 (2 $ y 10 $ hasta el 30 de noviembre). En la app Gemini, la página de planes lo incluye en Google AI Ultra, desde 99,99 € al mes.",
+      "limits": [
+        "Sin capa gratuita en la API («not available on the Free tier»)",
+        "4 $/M de entrada · 20 $/M de salida · 0,20 $/M de entrada en caché",
+        "Respuestas de hasta 1M de tokens",
+        "En la app Gemini, en Google AI Ultra (desde 99,99 €/mes en España)"
+      ]
+    },
+    "access": {
+      "chat": "yes",
+      "chatFree": "no",
+      "api": "yes",
+      "apiFree": "no",
+      "weights": "no",
+      "chatWhere": "gemini.google.com"
+    },
+    "capabilities": [
+      "text-generation",
+      "code-generation",
+      "reasoning",
+      "api"
+    ],
+    "startEffort": "signup",
+    "startEffortReason": "Por API con clave y facturación activa; en la app, con una suscripción Google AI Ultra.",
+    "scores": {
+      "freeReal": 0,
+      "usefulness": 10,
+      "ease": 5,
+      "transparency": 9,
+      "creatorValue": 4
+    },
+    "alternatives": [
+      "gemini-3-flash",
+      "gemini-3-pro"
+    ],
+    "sources": [
+      {
+        "url": "https://ai.google.dev/gemini-api/docs/pricing",
+        "label": "Precios de la API de Gemini",
+        "kind": "pricing",
+        "publisher": "ai.google.dev",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "url": "https://ai.google.dev/gemini-api/docs/models",
+        "label": "Modelos de la API de Gemini",
+        "kind": "docs",
+        "publisher": "ai.google.dev",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "url": "https://ai.google.dev/gemini-api/docs/changelog",
+        "label": "Registro de cambios de la API de Gemini",
+        "kind": "docs",
+        "publisher": "ai.google.dev",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "url": "https://gemini.google/subscriptions/",
+        "label": "Planes de Google AI",
+        "kind": "pricing",
+        "publisher": "gemini.google",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "evidence": [
+      {
+        "checkedAt": "2026-12-05",
+        "scope": "api",
+        "field": "capabilities",
+        "outcome": "stated",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+        "sourceKind": "pricing",
+        "quote": "Gemini 4 Carbon · Our most capable reasoning model, built for complex software engineering, deep mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long-decode generation up to 1M tokens."
+      },
+      {
+        "checkedAt": "2026-12-05",
+        "scope": "api",
+        "field": "freePlan.limits",
+        "outcome": "stated",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+        "sourceKind": "pricing",
+        "quote": "Gemini 4 Carbon is not available on the Free tier. · [Tabla, nivel de pago] Input price\tNot available\t$4.00 · Output price (including thinking tokens)\tNot available\t$20.00 · Context caching price\tNot available\t$0.20"
+      }
+    ],
+    "auditNotes": "Ficha creada el 5 de diciembre de 2026, aprobada por Juan, al anunciarse la retirada de Gemini 4 Argon en su favor. El acceso desde la app se apoya en la página de planes de España, que pone «Incluye Gemini 4 Carbon» sobre Google AI Ultra; en AI Pro sólo aparece en el Modo IA de la Búsqueda, y la ficha no lo da como incluido en la app."
   },
   {
     "skillLevel": "beginner",

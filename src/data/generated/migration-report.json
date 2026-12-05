@@ -1,11 +1,15 @@
 {
-  "generatedAt": "2026-12-05T13:11:54.629Z",
+  "generatedAt": "2026-12-05T13:49:27.850Z",
   "source": "src/data/tools.json",
   "inputCount": 0,
-  "outputCount": 122,
+  "outputCount": 123,
   "dropped": [],
   "duplicates": [],
   "issues": [
+    {
+      "tool": "-",
+      "issue": "Categoría fuera de taxonomía: modelos"
+    },
     {
       "tool": "-",
       "issue": "Categoría fuera de taxonomía: modelos"
@@ -101,5 +105,5 @@
   ],
   "unknownAlternatives": [],
   "scoreDeltas": [],
-  "nativeCount": 122
+  "nativeCount": 123
 }

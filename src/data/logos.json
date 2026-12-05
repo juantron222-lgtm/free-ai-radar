@@ -1444,6 +1444,20 @@
     "cobertura": 0.68,
     "placa": "oscura"
   },
+  "gemini-4-carbon": {
+    "ruta": "/logos/gemini-3-pro.png",
+    "sourceUrl": "https://www.gstatic.com/devrel-devsite/prod/veec7311b6c5f99ef32994eb65aab7022195f72bfa4f3d934bdc7556da7fa7c3b/googledevai/images/touchicon-180-new.png",
+    "sourceKind": "favicon",
+    "formatoOriginal": "png",
+    "descubiertoEn": "https://ai.google.dev/gemini-api/docs/models",
+    "ancho": 128,
+    "alto": 128,
+    "bytes": 4615,
+    "obtenidoEl": "2026-09-16",
+    "luminancia": 218,
+    "cobertura": 0.68,
+    "placa": "oscura"
+  },
   "ltx-2": {
     "ruta": "/logos/ltx-video.png",
     "sourceUrl": "https://github.com/Lightricks.png",

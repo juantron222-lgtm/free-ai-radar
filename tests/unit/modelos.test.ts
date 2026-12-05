@@ -310,10 +310,13 @@ describe('la verificación de modelos', () => {
      * Claude Opus pasó de «de pago» a «sólo prueba» el 17 de octubre de 2026:
      * la API da «a small amount of free credits» a las cuentas nuevas. Prueba
      * no es capa gratuita, y eso es lo que se exige.
+     *
+     * El 5 de diciembre de 2026 volvió a «de pago»: la documentación dice que
+     * las cuentas nuevas «don’t include free credits».
      */
     const opus = bySlug.get('claude-opus-5')!;
-    expect(opus.freeModel).toBe('trial');
-    expect(opus.freePlan.creditReset).toBe('one_off');
+    expect(opus.freeModel).toBe('paid_only');
+    expect(opus.freePlan.creditReset).toBe('none');
     expect(opus.access.apiFree).toBe('no');
   });
 
