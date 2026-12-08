@@ -867,8 +867,8 @@
         "outcome": "stated",
         "sourceUrl": "https://cartesia.ai/pricing",
         "sourceKind": "pricing",
-        "checkedAt": "2026-08-18",
-        "quote": "Text to Speech (Sonic) · Speech to Text (Ink) · Voice Cloning (instant and professional) · Voice Agents (Line)",
+        "checkedAt": "2026-12-08",
+        "quote": "Free · $0 · /mo · Start free · 20K credits / month · $1 prepaid agents / month · Text to Speech · Speech to Text […] Instant voice cloning […] Pro voice cloning […] Voice Agents",
         "scope": "cloud"
       },
       {
@@ -3019,7 +3019,7 @@
       "limits": [
         "Funciona sin conexión: el núcleo no descarga nada si no se lo pides",
         "Compatible con GPU NVIDIA, AMD, Intel, Apple Silicon y Ascend",
-        "La versión portátil para Windows funciona también sólo con CPU",
+        "Hay una versión portátil para Windows: se descomprime y se ejecuta",
         "Los nodos de API de Comfy son opcionales y de pago",
         "Licencia GPL-3.0: permite usarlo, también para trabajar; cada modelo que cargues tiene su propia licencia"
       ],
@@ -3028,7 +3028,7 @@
       "hasWatermark": "unverified",
       "commercialUse": "yes",
       "creditReset": "none",
-      "verifiedAt": "2026-11-02",
+      "verifiedAt": "2026-12-08",
       "includedCapabilities": [
         {
           "capability": "text-to-image",
@@ -3128,9 +3128,7 @@
     "detectedAt": "2024-02-20",
     "lastVerifiedAt": "2026-11-02",
     "updatedAt": "2026-10-23",
-    "auditNotes": [
-      "El repositorio pasó de comfyanonymous/ComfyUI a Comfy-Org/ComfyUI. La URL anterior redirige, pero nombraba a un propietario que ya no lo es."
-    ],
+    "auditNotes": "El repositorio pasó de comfyanonymous/ComfyUI a Comfy-Org/ComfyUI. La URL anterior redirige, pero nombraba a un propietario que ya no lo es. Revisada el 8 de diciembre de 2026: el README ya no dice que la versión portátil funcione sólo con CPU, así que la ficha deja de afirmarlo.",
     "startEffort": "technical",
     "capabilities": [
       "text-to-image",
@@ -3166,8 +3164,8 @@
         "sourceUrl": "https://github.com/Comfy-Org/ComfyUI",
         "sourceKind": "repo",
         "scope": "local",
-        "quote": "Supports all operating systems and GPU types (NVIDIA, AMD, Intel, Apple Silicon, Ascend). · Runs fully offline: core does not download anything unless you request it. · the optional paid Comfy API nodes · There is a portable standalone build for Windows that should work for running on Nvidia GPUs or for running on your CPU only.",
-        "checkedAt": "2026-11-02"
+        "quote": "It is available on Windows, Linux, and macOS, locally with our desktop application, our portable install or on our cloud. […] Runs fully offline: core does not download anything unless you request it. […] the optional paid Comfy API nodes […] docs/installation.md has the full detail: PyTorch commands for NVIDIA, AMD ROCm on Linux and Windows, Intel Arc, Apple Silicon, Huawei Ascend NPU […] Windows Portable for a self-contained build you can unzip and run.",
+        "checkedAt": "2026-12-08"
       },
       {
         "checkedAt": "2026-11-02",
@@ -4414,44 +4412,44 @@
           "capability": "text-to-speech",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-11",
+            "checkedAt": "2026-12-08",
             "scope": "product",
             "sourceUrl": "https://elevenlabs.io/pricing",
             "sourceKind": "pricing",
-            "quote": "Free · $0 per month · Build for free · Text to Speech · Speech to Text · Sound Effects · Voice Design · Music · Productions · Image · 3 Projects in Studio · 10k credits per month"
+            "quote": "Free · $0 · /mo · Build for free · Text to Speech · Speech to Text · Sound Effects · Voice Design · Music · Productions · Image · 3 Projects in Studio · 10k credits · per month"
           }
         },
         {
           "capability": "transcription",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-11",
+            "checkedAt": "2026-12-08",
             "scope": "product",
             "sourceUrl": "https://elevenlabs.io/pricing",
             "sourceKind": "pricing",
-            "quote": "Free · $0 per month · Build for free · Text to Speech · Speech to Text · Sound Effects · Voice Design · Music · Productions · Image · 3 Projects in Studio · 10k credits per month"
+            "quote": "Free · $0 · /mo · Build for free · Text to Speech · Speech to Text · Sound Effects · Voice Design · Music · Productions · Image · 3 Projects in Studio · 10k credits · per month"
           }
         },
         {
           "capability": "sound-effects",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-11",
+            "checkedAt": "2026-12-08",
             "scope": "product",
             "sourceUrl": "https://elevenlabs.io/pricing",
             "sourceKind": "pricing",
-            "quote": "Free · $0 per month · Build for free · Text to Speech · Speech to Text · Sound Effects · Voice Design · Music · Productions · Image · 3 Projects in Studio · 10k credits per month"
+            "quote": "Free · $0 · /mo · Build for free · Text to Speech · Speech to Text · Sound Effects · Voice Design · Music · Productions · Image · 3 Projects in Studio · 10k credits · per month"
           }
         },
         {
           "capability": "text-to-music",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-11",
+            "checkedAt": "2026-12-08",
             "scope": "product",
             "sourceUrl": "https://elevenlabs.io/pricing",
             "sourceKind": "pricing",
-            "quote": "Free · $0 per month · Build for free · Text to Speech · Speech to Text · Sound Effects · Voice Design · Music · Productions · Image · 3 Projects in Studio · 10k credits per month"
+            "quote": "Free · $0 · /mo · Build for free · Text to Speech · Speech to Text · Sound Effects · Voice Design · Music · Productions · Image · 3 Projects in Studio · 10k credits · per month"
           }
         },
         {
@@ -6364,11 +6362,11 @@
           "condition": "con Nano Banana; Nano Banana 2.1 es de pago",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-11",
+            "checkedAt": "2026-12-08",
             "scope": "product",
             "sourceUrl": "https://gemini.google/overview/image-generation/",
             "sourceKind": "official",
-            "quote": "Bring your wildest ideas to life at the speed and quality you need with Nano Banana. Available for free. Upgrade to a Google AI Plan to unlock Nano Banana 2.1, our most advanced image model with enhanced quality, reasoning, and visual design."
+            "quote": "Dales vida a tus ideas más atrevidas con la velocidad y la calidad que necesitas con Nano Banana. Disponible sin coste económico. Cambia a un plan superior de IA de Google para acceder a Nano Banana 2.1, nuestro modelo de imagen más avanzado con calidad, razonamiento y diseño visual mejorados."
           }
         },
         {
@@ -6746,13 +6744,13 @@
     ],
     "evidence": [
       {
-        "checkedAt": "2026-10-17",
+        "checkedAt": "2026-12-08",
         "scope": "api",
         "field": "capabilities",
         "outcome": "stated",
         "sourceUrl": "https://developers.openai.com/api/docs/models",
         "sourceKind": "docs",
-        "quote": "GPT-6 Astra · Our most capable model for the most demanding work · GPT-6.1 Sol · Near-Astra performance for complex work at a lower cost · GPT-6 Luna · Our most efficient model for focused, high-volume tasks"
+        "quote": "GPT-6.2 Astra · Our most capable model for your hardest projects, from start to finish. […] GPT-6.2 Sol · Our go-to model for everyday work, from coding to powering agents at scale. […] GPT-6 Luna · Our most efficient model for focused, high-volume tasks."
       },
       {
         "checkedAt": "2026-12-05",
@@ -7448,8 +7446,8 @@
         "outcome": "stated",
         "sourceUrl": "https://www.heygen.com/pricing",
         "sourceKind": "pricing",
-        "checkedAt": "2026-08-15",
-        "quote": "Full Video Translation, with lip sync",
+        "checkedAt": "2026-12-08",
+        "quote": "Avatar Lipsync, our proven AI Avatar engine […] Video Translation & Languages […] limited trial access to premium features like Avatar 6, Video Agent, and lip-sync translation",
         "scope": "cloud"
       },
       {
@@ -8727,7 +8725,7 @@
         "basis": "Su página de planes da «Generated content is for commercial use» sólo a los planes de pago (Standard, Pro, Premier)."
       },
       {
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-08",
         "scope": "product",
         "field": "freePlan.creditReset",
         "outcome": "stated",
@@ -11265,8 +11263,8 @@
         "outcome": "stated",
         "sourceUrl": "https://docs.mistral.ai/getting-started/models/models_overview/",
         "sourceKind": "docs",
-        "checkedAt": "2026-08-20",
-        "quote": "Mistral Small 4 (Apache 2.0) — Hybrid instruct/reasoning/coding",
+        "checkedAt": "2026-12-08",
+        "quote": "Mistral Small 4 · Mistral Small 4 · v26.03 · Hybrid model unifying instruct, reasoning, and coding in a single efficient model.",
         "scope": "product"
       },
       {
@@ -12064,11 +12062,11 @@
           "condition": "búsquedas básicas prácticamente ilimitadas",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-11",
+            "checkedAt": "2026-12-08",
             "scope": "product",
             "sourceUrl": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you.html",
             "sourceKind": "help",
-            "quote": "What do I get with the Free (Standard) plan? Search history access · Practically unlimited basic searches · Very limited amount of Pro Searches · We pick the best model to use for your query · Basic file uploads (limited) · No access to advanced AI models, image generation, or premium support."
+            "quote": "What do I get with the Free (Standard) plan? · Search history access · Practically unlimited basic searches · Very limited amount of Pro Searches · Perplexity picks the best model for your query · Basic file uploads (limited) · No access to advanced AI models, image generation, or premium support."
           }
         },
         {
@@ -12076,11 +12074,11 @@
           "condition": "el modelo lo elige Perplexity; sin modelos avanzados",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-11",
+            "checkedAt": "2026-12-08",
             "scope": "product",
             "sourceUrl": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you.html",
             "sourceKind": "help",
-            "quote": "What do I get with the Free (Standard) plan? Search history access · Practically unlimited basic searches · Very limited amount of Pro Searches · We pick the best model to use for your query · Basic file uploads (limited) · No access to advanced AI models, image generation, or premium support."
+            "quote": "What do I get with the Free (Standard) plan? · Search history access · Practically unlimited basic searches · Very limited amount of Pro Searches · Perplexity picks the best model for your query · Basic file uploads (limited) · No access to advanced AI models, image generation, or premium support."
           }
         }
       ]
@@ -12998,8 +12996,8 @@
         "outcome": "stated",
         "sourceUrl": "https://playground.com/",
         "sourceKind": "official",
-        "checkedAt": "2026-08-12",
-        "quote": "ACTIVE For exploring and casual creation Limited image generation Create up to 10 images every 3 hours Limited · ess to the full premium template library Enhanced image editing Upscaling and background removal included Up t · sthetic Background Image Tools Background Removal Upscale AI Resize Logo Generator Mockup Generator File Conve",
+        "checkedAt": "2026-12-08",
+        "quote": "Image Tools · Background Removal · Upscale · AI Resize · Logo Generator · Mockup Generator · File Converter",
         "scope": "cloud"
       },
       {
@@ -13198,8 +13196,8 @@
         "outcome": "stated",
         "sourceUrl": "https://huggingface.co/Qwen/Qwen3.8-27B",
         "sourceKind": "repo",
-        "checkedAt": "2026-08-20",
-        "quote": "262,144 tokens natively, extensible to 1,000,000 · Text, images, videos · thinking mode by default, reasoning_effort (xhigh, medium, low)",
+        "checkedAt": "2026-12-08",
+        "quote": "a native vision-language model that understands images and videos, with flexible thinking control […] Context Length: 262,144 natively and extensible up to 1,000,000 tokens. […] Thinking mode is on by default and can be disabled per request; reasoning depth can be tuned with reasoning_effort",
         "scope": "local"
       }
     ],
@@ -13779,8 +13777,8 @@
         "outcome": "stated",
         "sourceUrl": "https://docs.replit.com/replitai/agent",
         "sourceKind": "docs",
-        "checkedAt": "2026-08-19",
-        "quote": "Unlike a chatbot that only answers questions, Agent takes action: it sets up your project, creates applications, checks its work, and fixes problems · Agent writes code, sets up infrastructure, and tests the result · pull data from BigQuery, Linear, Slack, Notion, and more directly from chat.",
+        "checkedAt": "2026-12-08",
+        "quote": "Unlike a chatbot that only answers questions, Replit takes action: it sets up your project, creates applications, checks its work, and fixes problems along the way. […] Replit writes code, sets up infrastructure, and tests the result. […] pull data from BigQuery, Linear, Slack, Notion, and more directly from chat",
         "scope": "cloud"
       },
       {
@@ -15145,8 +15143,8 @@
         "outcome": "stated",
         "sourceUrl": "https://github.com/Wan-Video/Wan2.2",
         "sourceKind": "repo",
-        "checkedAt": "2026-08-15",
-        "quote": "Text-to-Video (T2V) · Image-to-Video (I2V) · Speech-to-Video (S2V) · Character Animation and Replacement (Animate)",
+        "checkedAt": "2026-12-08",
+        "quote": "Text-to-Video MoE model, supports 480P & 720P […] Image-to-Video MoE model, supports 480P & 720P […] Speech-to-Video model, supports 480P & 720P […] Character animation and replacement",
         "scope": "local"
       },
       {
@@ -17412,7 +17410,7 @@
         "lookedFor": "Si el audio gratuito lleva marca. Ni la página de precios ni las condiciones la mencionan."
       },
       {
-        "checkedAt": "2026-10-24",
+        "checkedAt": "2026-12-08",
         "scope": "web",
         "field": "freePlan.commercialUse",
         "outcome": "stated",
@@ -18288,8 +18286,8 @@
         "sourceUrl": "https://github.com/browser-use/browser-use",
         "sourceKind": "repo",
         "scope": "local",
-        "checkedAt": "2026-09-24",
-        "quote": "Agents that use the browser."
+        "checkedAt": "2026-12-08",
+        "quote": "The open-source browser agent. Give it a task and the model does it in a real browser by writing Python […] The Python library is free and MIT-licensed. Model inference and hosted browsers are separate"
       }
     ],
     "id": "tool_browser-use",

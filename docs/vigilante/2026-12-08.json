@@ -1,0 +1,1234 @@
+{
+  "resumen": {
+    "fecha": "2026-12-08",
+    "citas": 116,
+    "paginas": 59,
+    "intactas": 104,
+    "parciales": 5,
+    "desaparecidas": 3,
+    "noLeidas": 4
+  },
+  "resultados": [
+    {
+      "slug": "cartesia",
+      "nombre": "Cartesia",
+      "campo": "freePlan.limits",
+      "url": "https://cartesia.ai/pricing",
+      "comprobada": "2026-11-22",
+      "cita": "Free · $0 /mo · 20K credits / month · $1 prepaid agents / month · Text to Speech · Speech to Text · […] [Tabla: Free · Pro · Startup · Scale · Enterprise] Minutes included monthly: ~27 · ~133 · ~1,667 · ~10,667 · Custom · Concurrent requests: 2 · 3 · 5 · 15 · Custom · Concurrent calls: 8 · 12 · 20 · 60 · Custom",
+      "estado": "intacta",
+      "faltan": [],
+      "final": "https://www.cartesia.ai/pricing"
+    },
+    {
+      "slug": "cartesia",
+      "nombre": "Cartesia",
+      "campo": "capabilities",
+      "url": "https://cartesia.ai/pricing",
+      "comprobada": "2026-12-08",
+      "cita": "Free · $0 · /mo · Start free · 20K credits / month · $1 prepaid agents / month · Text to Speech · Speech to Text […] Instant voice cloning […] Pro voice cloning […] Voice Agents",
+      "estado": "intacta",
+      "faltan": [],
+      "final": "https://www.cartesia.ai/pricing"
+    },
+    {
+      "slug": "cartesia",
+      "nombre": "Cartesia",
+      "campo": "freePlan.commercialUse",
+      "url": "https://cartesia.ai/legal/terms",
+      "comprobada": "2026-11-22",
+      "cita": "We hereby permit you to use the Services for your personal, non-commercial use only (unless commercial use is expressly permitted by your subscription tier)",
+      "estado": "intacta",
+      "faltan": [],
+      "final": "https://www.cartesia.ai/legal/terms"
+    },
+    {
+      "slug": "cartesia",
+      "nombre": "Cartesia",
+      "campo": "freePlan.excludedCapabilities",
+      "url": "https://cartesia.ai/pricing",
+      "comprobada": "2026-11-22",
+      "cita": "Free · $0 /mo · 20K credits / month · $1 prepaid agents / month · Text to Speech · Speech to Text · Pro · $5 /mo · 100K credits / month · Everything in Free, plus · Commercial use license · Instant voice cloning",
+      "estado": "intacta",
+      "faltan": [],
+      "final": "https://www.cartesia.ai/pricing"
+    },
+    {
+      "slug": "cartesia",
+      "nombre": "Cartesia",
+      "campo": "incluida: text-to-speech",
+      "url": "https://cartesia.ai/pricing",
+      "comprobada": "2026-11-22",
+      "cita": "Free · $0 /mo · 20K credits / month · $1 prepaid agents / month · Text to Speech · Speech to Text · Pro · $5 /mo · 100K credits / month · Everything in Free, plus · Commercial use license · Instant voice cloning",
+      "estado": "intacta",
+      "faltan": [],
+      "final": "https://www.cartesia.ai/pricing"
+    },
+    {
+      "slug": "cartesia",
+      "nombre": "Cartesia",
+      "campo": "incluida: transcription",
+      "url": "https://cartesia.ai/pricing",
+      "comprobada": "2026-11-22",
+      "cita": "Free · $0 /mo · 20K credits / month · $1 prepaid agents / month · Text to Speech · Speech to Text · Pro · $5 /mo · 100K credits / month · Everything in Free, plus · Commercial use license · Instant voice cloning",
+      "estado": "intacta",
+      "faltan": [],
+      "final": "https://www.cartesia.ai/pricing"
+    },
+    {
+      "slug": "chatgpt",
+      "nombre": "ChatGPT",
+      "campo": "freePlan.limits",
+      "url": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
+      "comprobada": "2026-12-05",
+      "cita": "On the Free tier, you can send unlimited everyday text messages, subject to safeguards against abuse. Tools such as image creation have separate limits. When you reach a limit, ChatGPT shows when you can try again.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "chatgpt",
+      "nombre": "ChatGPT",
+      "campo": "capabilities",
+      "url": "https://chatgpt.com/pricing",
+      "comprobada": "2026-11-20",
+      "cita": "Free · Intelligence for everyday tasks · Unlimited text chats with GPT-6 · Limited messages with uploads · Limited image creation · Limited voice chats · Limited deep research · Limited memory and context · Limited Codex access · Unlimited text chats subject to abuse guardrails",
+      "estado": "intacta",
+      "faltan": [],
+      "final": "https://chatgpt.com/pricing/"
+    },
+    {
+      "slug": "chatgpt",
+      "nombre": "ChatGPT",
+      "campo": "freePlan.commercialUse",
+      "url": "https://openai.com/policies/eu-terms-of-use/",
+      "comprobada": "2026-11-20",
+      "cita": "Commercial and business use. If you use our Services for commercial or business use, the following terms apply.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "chatgpt",
+      "nombre": "ChatGPT",
+      "campo": "incluida: text-generation",
+      "url": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
+      "comprobada": "2026-12-05",
+      "cita": "On the Free tier, you can send unlimited everyday text messages, subject to safeguards against abuse.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "chatgpt",
+      "nombre": "ChatGPT",
+      "campo": "incluida: text-to-image",
+      "url": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
+      "comprobada": "2026-12-05",
+      "cita": "Tools such as image creation have separate limits. · Create images in ChatGPT",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "chatgpt",
+      "nombre": "ChatGPT",
+      "campo": "incluida: audio-input",
+      "url": "https://chatgpt.com/pricing",
+      "comprobada": "2026-12-05",
+      "cita": "Intelligence for everyday tasks · […] Limited voice chats",
+      "estado": "intacta",
+      "faltan": [],
+      "final": "https://chatgpt.com/pricing/"
+    },
+    {
+      "slug": "chatgpt",
+      "nombre": "ChatGPT",
+      "campo": "incluida: research",
+      "url": "https://chatgpt.com/pricing",
+      "comprobada": "2026-11-20",
+      "cita": "Free · Intelligence for everyday tasks · […] Limited deep research · Limited memory and context · Limited Codex access",
+      "estado": "intacta",
+      "faltan": [],
+      "final": "https://chatgpt.com/pricing/"
+    },
+    {
+      "slug": "chatgpt",
+      "nombre": "ChatGPT",
+      "campo": "incluida: memory",
+      "url": "https://chatgpt.com/pricing",
+      "comprobada": "2026-11-20",
+      "cita": "Free · Intelligence for everyday tasks · […] Limited deep research · Limited memory and context · Limited Codex access",
+      "estado": "intacta",
+      "faltan": [],
+      "final": "https://chatgpt.com/pricing/"
+    },
+    {
+      "slug": "chatgpt",
+      "nombre": "ChatGPT",
+      "campo": "incluida: code-generation",
+      "url": "https://chatgpt.com/pricing",
+      "comprobada": "2026-11-20",
+      "cita": "Free · Intelligence for everyday tasks · […] Limited deep research · Limited memory and context · Limited Codex access",
+      "estado": "intacta",
+      "faltan": [],
+      "final": "https://chatgpt.com/pricing/"
+    },
+    {
+      "slug": "chatgpt",
+      "nombre": "ChatGPT",
+      "campo": "procedencia: c2pa",
+      "url": "https://help.openai.com/en/articles/8912793-provenance-signals-in-openai-generated-content",
+      "comprobada": "2026-11-20",
+      "cita": "Images · Content Credentials and SynthID watermarks · Images generated with ChatGPT or the OpenAI API include both signals.",
+      "estado": "no-leida",
+      "motivo": "HTTP 403",
+      "faltan": []
+    },
+    {
+      "slug": "chatgpt",
+      "nombre": "ChatGPT",
+      "campo": "procedencia: synthid",
+      "url": "https://help.openai.com/en/articles/8912793-provenance-signals-in-openai-generated-content",
+      "comprobada": "2026-11-20",
+      "cita": "Images · Content Credentials and SynthID watermarks · Images generated with ChatGPT or the OpenAI API include both signals.",
+      "estado": "no-leida",
+      "motivo": "HTTP 403",
+      "faltan": []
+    },
+    {
+      "slug": "chatgpt",
+      "nombre": "ChatGPT",
+      "campo": "procedencia: audio-watermark",
+      "url": "https://help.openai.com/en/articles/8912793-provenance-signals-in-openai-generated-content",
+      "comprobada": "2026-11-20",
+      "cita": "Audio generated by ChatGPT or the OpenAI API includes an inaudible watermark embedded in the audio itself.",
+      "estado": "no-leida",
+      "motivo": "HTTP 403",
+      "faltan": []
+    },
+    {
+      "slug": "chatgpt",
+      "nombre": "ChatGPT",
+      "campo": "procedencia: text-watermark",
+      "url": "https://help.openai.com/en/articles/8912793-provenance-signals-in-openai-generated-content",
+      "comprobada": "2026-11-20",
+      "cita": "In the EU, ChatGPT-generated text includes an invisible change to the randomness used in the model’s word choices to comply with the EU AI Act.",
+      "estado": "no-leida",
+      "motivo": "HTTP 403",
+      "faltan": []
+    },
+    {
+      "slug": "claude-code",
+      "nombre": "Claude Code",
+      "campo": "freePlan.limits",
+      "url": "https://claude.com/pricing",
+      "comprobada": "2026-11-19",
+      "cita": "Pro · For everyday work · €15 · Per month with annual subscription discount (€180 billed up front). €18 if billed monthly. · Everything in Free, plus: · Claude Code · Max · For all-day work · €90 · Per month · 5x Pro usage every 5 hours and every week* · Ultra · For your longest tasks · €180 · Per month · 10x Pro usage every week* [El plan Free enumera chat, búsqueda, archivos, memoria y Artifacts, y no menciona Claude Code.]",
+      "estado": "parcial",
+      "faltan": [
+        "per month with annual subscription discount (€180 billed up front). €18 if billed monthly"
+      ]
+    },
+    {
+      "slug": "claude-code",
+      "nombre": "Claude Code",
+      "campo": "capabilities",
+      "url": "https://claude.com/product/claude-code",
+      "comprobada": "2026-11-19",
+      "cita": "Claude Code works with GitHub, GitLab, and your command line tools to read issues, write code, run tests, and open pull requests. · Describe what you want and it plans, writes code, runs tests, and opens pull requests. It can work on several tasks at once, and surface decisions you need to make for it to keep going.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "comfy-cloud",
+      "nombre": "Comfy Cloud",
+      "campo": "freePlan.limits",
+      "url": "https://www.comfy.org/pricing",
+      "comprobada": "2026-11-22",
+      "cita": "FREE · $0 · For new users: · 5 free runs on Comfy Cloud Standard plan · Free Comfy Agent credits · After your 5 free runs, you’ll need a paid plan to keep using Comfy Cloud. · You can still add credits for Partner Nodes. · STANDARD · $16 · $20 · $192 billed yearly",
+      "estado": "parcial",
+      "faltan": [
+        "you can still add credits for partner nodes"
+      ],
+      "final": "https://comfy.org/pricing"
+    },
+    {
+      "slug": "comfy-cloud",
+      "nombre": "Comfy Cloud",
+      "campo": "capabilities",
+      "url": "https://www.comfy.org/",
+      "comprobada": "2026-08-12",
+      "cita": "SEE CLOUD FEATURES Comfy API Turn workflows into production endpoints · View Model Features Try Workflows Open Weights Partner Nodes HOW WORKS Connect models, processing steps, a",
+      "estado": "desaparecida",
+      "faltan": [
+        "see cloud features comfy api turn workflows into production endpoints",
+        "view model features try workflows open weights partner nodes how works connect models, processing steps, a"
+      ],
+      "final": "https://comfy.org/"
+    },
+    {
+      "slug": "comfyui",
+      "nombre": "ComfyUI",
+      "campo": "capabilities",
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "comprobada": "2026-11-09",
+      "cita": "Image generation: Stable Diffusion 1.5, SDXL, SD3.5, Flux.1, Flux.2, Qwen Image · Image editing: Flux Kontext, Flux.2 Klein, Qwen Image Edit · Built-in tools for inpainting, outpainting, reference conditioning, masks and compositing, model merging, upscaling · Reusable subgraphs, workflow templates, App Mode, and a local API for integrating workflows into applications.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "comfyui",
+      "nombre": "ComfyUI",
+      "campo": "freePlan.limits",
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "comprobada": "2026-12-08",
+      "cita": "It is available on Windows, Linux, and macOS, locally with our desktop application, our portable install or on our cloud. […] Runs fully offline: core does not download anything unless you request it. […] the optional paid Comfy API nodes […] docs/installation.md has the full detail: PyTorch commands for NVIDIA, AMD ROCm on Linux and Windows, Intel Arc, Apple Silicon, Huawei Ascend NPU […] Windows Portable for a self-contained build you can unzip and run.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "comfyui",
+      "nombre": "ComfyUI",
+      "campo": "freePlan.commercialUse",
+      "url": "https://raw.githubusercontent.com/Comfy-Org/ComfyUI/master/LICENSE",
+      "comprobada": "2026-11-02",
+      "cita": "This License explicitly affirms your unlimited permission to run the unmodified Program. […] You may charge any price or no price for each copy that you convey, and you may offer support or warranty protection for a fee.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "comfyui",
+      "nombre": "ComfyUI",
+      "campo": "incluida: text-to-image",
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "comprobada": "2026-11-02",
+      "cita": "Its powerful and modular node graph interface empowers creatives to generate images, videos, 3D models, audio, and more",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "elevenlabs",
+      "nombre": "ElevenLabs",
+      "campo": "freePlan.limits",
+      "url": "https://elevenlabs.io/pricing",
+      "comprobada": "2026-11-22",
+      "cita": "10k credits per month",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "elevenlabs",
+      "nombre": "ElevenLabs",
+      "campo": "freePlan.creditReset",
+      "url": "https://elevenlabs.io/pricing",
+      "comprobada": "2026-12-05",
+      "cita": "Credits reset each billing cycle, starting the day you subscribed. On paid plans, unused credits roll over for up to two months, up to 2x your quota (balance capped at 3x). Rollover ends if you downgrade or cancel and does not apply to Free.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "elevenlabs",
+      "nombre": "ElevenLabs",
+      "campo": "freePlan.commercialUse",
+      "url": "https://elevenlabs.io/terms-of-use",
+      "comprobada": "2026-11-22",
+      "cita": "if you access or use our Services free of charge (such a user, a “Free User”), you may only use the Services for non-commercial purposes",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "elevenlabs",
+      "nombre": "ElevenLabs",
+      "campo": "freePlan.requiresCreditCard",
+      "url": "https://elevenlabs.io/v4",
+      "comprobada": "2026-11-22",
+      "cita": "Free plan comes with: · 10,000 credits each month · Personal use · No credit card required",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "elevenlabs",
+      "nombre": "ElevenLabs",
+      "campo": "freePlan.excludedCapabilities",
+      "url": "https://elevenlabs.io/pricing",
+      "comprobada": "2026-11-22",
+      "cita": "Starter … Everything in free, plus · Commercial License · Instant Voice Cloning · 20 Projects in Studio · Music commercial use · Dubbing Studio · Image & Video",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "elevenlabs",
+      "nombre": "ElevenLabs",
+      "campo": "incluida: text-to-speech",
+      "url": "https://elevenlabs.io/pricing",
+      "comprobada": "2026-12-08",
+      "cita": "Free · $0 · /mo · Build for free · Text to Speech · Speech to Text · Sound Effects · Voice Design · Music · Productions · Image · 3 Projects in Studio · 10k credits · per month",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "elevenlabs",
+      "nombre": "ElevenLabs",
+      "campo": "incluida: transcription",
+      "url": "https://elevenlabs.io/pricing",
+      "comprobada": "2026-12-08",
+      "cita": "Free · $0 · /mo · Build for free · Text to Speech · Speech to Text · Sound Effects · Voice Design · Music · Productions · Image · 3 Projects in Studio · 10k credits · per month",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "elevenlabs",
+      "nombre": "ElevenLabs",
+      "campo": "incluida: sound-effects",
+      "url": "https://elevenlabs.io/pricing",
+      "comprobada": "2026-12-08",
+      "cita": "Free · $0 · /mo · Build for free · Text to Speech · Speech to Text · Sound Effects · Voice Design · Music · Productions · Image · 3 Projects in Studio · 10k credits · per month",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "elevenlabs",
+      "nombre": "ElevenLabs",
+      "campo": "incluida: text-to-music",
+      "url": "https://elevenlabs.io/pricing",
+      "comprobada": "2026-12-08",
+      "cita": "Free · $0 · /mo · Build for free · Text to Speech · Speech to Text · Sound Effects · Voice Design · Music · Productions · Image · 3 Projects in Studio · 10k credits · per month",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "elevenlabs",
+      "nombre": "ElevenLabs",
+      "campo": "incluida: dubbing",
+      "url": "https://elevenlabs.io/docs/help-center/product/dubbing/on-which-plans-can-i-use-dubbing",
+      "comprobada": "2026-11-22",
+      "cita": "Dubbing is available on all our plans, including the free plan. Dubs generated on free plans are automatically watermarked, with no option to remove this.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "elevenlabs",
+      "nombre": "ElevenLabs",
+      "campo": "procedencia: audio-watermark",
+      "url": "https://elevenlabs.io/docs/help-center/legal/audio-detector/can-i-hear-the-watermark",
+      "comprobada": "2026-11-22",
+      "cita": "No. The watermark is completely inaudible. It hides a pattern of sound at frequencies that are masked by the existing audio, making it imperceptible to the human ear.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "genspark",
+      "nombre": "Genspark",
+      "campo": "capabilities",
+      "url": "https://www.genspark.ai/helpcenter/super-agent",
+      "comprobada": "2026-12-05",
+      "cita": "It breaks the request into steps, picks tools for each one, and keeps the working files between steps. · It plans the steps, runs them on a cloud computer, and hands back files you can open",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "genspark",
+      "nombre": "Genspark",
+      "campo": "freePlan.limits",
+      "url": "https://www.genspark.ai/helpcenter/credits-guide",
+      "comprobada": "2026-11-22",
+      "cita": "Free 100 credits/day. Free accounts have a lifetime allowance of free credits. Once your account has used its lifetime allowance, the daily free refill stops — your current balance stays and keeps working until it runs out. · Each day's credits expire 24 hours after they're granted.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "google-gemini",
+      "nombre": "Google Gemini",
+      "campo": "capabilities",
+      "url": "https://support.google.com/gemini/answer/15719111",
+      "comprobada": "2026-11-20",
+      "cita": "You can conduct in-depth and real-time research on almost any subject with Deep Research in Gemini Apps. [Crea un plan de investigación y genera un informe. Los usuarios sin plan de pago pueden generar informes con el modelo Thinking; «Google AI Pro and Google AI Ultra users can generate reports using Pro for even higher quality».]",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "google-gemini",
+      "nombre": "Google Gemini",
+      "campo": "freePlan.limits",
+      "url": "https://gemini.google/subscriptions/",
+      "comprobada": "2026-11-20",
+      "cita": "Sin coste · Recibe ayuda en tu día a día de la IA de Google con tus tareas del trabajo, los estudios o la casa. · €0  EUR/mes con una cuenta de Google · Aplicación Gemini · Auto model selection · Generación y edición de imágenes · Deep Research · Gemini Live · Canvas · Skills",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "google-gemini",
+      "nombre": "Google Gemini",
+      "campo": "freePlan.hasWatermark",
+      "url": "https://support.google.com/gemini/answer/17405358",
+      "comprobada": "2026-11-20",
+      "cita": "You can manage whether visible watermarks appear on AI-generated content in Gemini Apps. This setting controls visible watermarks across all visual media you create with Gemini, including images, videos, and music.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "google-gemini",
+      "nombre": "Google Gemini",
+      "campo": "incluida: text-to-image",
+      "url": "https://gemini.google/overview/image-generation/",
+      "comprobada": "2026-12-08",
+      "cita": "Dales vida a tus ideas más atrevidas con la velocidad y la calidad que necesitas con Nano Banana. Disponible sin coste económico. Cambia a un plan superior de IA de Google para acceder a Nano Banana 2.1, nuestro modelo de imagen más avanzado con calidad, razonamiento y diseño visual mejorados.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "google-gemini",
+      "nombre": "Google Gemini",
+      "campo": "incluida: text-generation",
+      "url": "https://gemini.google/subscriptions/",
+      "comprobada": "2026-11-20",
+      "cita": "Sin coste · Recibe ayuda en tu día a día de la IA de Google con tus tareas del trabajo, los estudios o la casa. · €0  EUR/mes con una cuenta de Google · Aplicación Gemini · Auto model selection · Generación y edición de imágenes · Deep Research · Gemini Live · Canvas · Skills",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "google-gemini",
+      "nombre": "Google Gemini",
+      "campo": "incluida: image-editing",
+      "url": "https://gemini.google/subscriptions/",
+      "comprobada": "2026-11-20",
+      "cita": "Sin coste · Recibe ayuda en tu día a día de la IA de Google con tus tareas del trabajo, los estudios o la casa. · €0  EUR/mes con una cuenta de Google · Aplicación Gemini · Auto model selection · Generación y edición de imágenes · Deep Research · Gemini Live · Canvas · Skills",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "google-gemini",
+      "nombre": "Google Gemini",
+      "campo": "incluida: research",
+      "url": "https://gemini.google/subscriptions/",
+      "comprobada": "2026-11-20",
+      "cita": "Sin coste · Recibe ayuda en tu día a día de la IA de Google con tus tareas del trabajo, los estudios o la casa. · €0  EUR/mes con una cuenta de Google · Aplicación Gemini · Auto model selection · Generación y edición de imágenes · Deep Research · Gemini Live · Canvas · Skills",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "google-gemini",
+      "nombre": "Google Gemini",
+      "campo": "procedencia: synthid",
+      "url": "https://support.google.com/gemini/answer/17405358",
+      "comprobada": "2026-11-20",
+      "cita": "SynthID: All AI-generated media created or edited with Gemini Apps includes an invisible SynthID watermark.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "google-gemini",
+      "nombre": "Google Gemini",
+      "campo": "procedencia: c2pa",
+      "url": "https://support.google.com/gemini/answer/17405358",
+      "comprobada": "2026-11-20",
+      "cita": "Content Credentials (C2PA) provenance signals: Gemini Apps include Content Credentials (C2PA) metadata to provide information about the content's origin.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "gpt-5-6",
+      "nombre": "GPT-6",
+      "campo": "capabilities",
+      "url": "https://developers.openai.com/api/docs/models",
+      "comprobada": "2026-12-08",
+      "cita": "GPT-6.2 Astra · Our most capable model for your hardest projects, from start to finish. […] GPT-6.2 Sol · Our go-to model for everyday work, from coding to powering agents at scale. […] GPT-6 Luna · Our most efficient model for focused, high-volume tasks.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "gpt-5-6",
+      "nombre": "GPT-6",
+      "campo": "freePlan.limits",
+      "url": "https://developers.openai.com/api/docs/pricing?latest-pricing-expanded=true",
+      "comprobada": "2026-12-05",
+      "cita": "gpt-6.2-astra $8.00 $40.00 · gpt-6.2-sol $2.00 $10.00 · gpt-6-astra $10.00 $50.00 · gpt-6.1-sol $2.00 $10.00 · gpt-6.1-terra $1.00 $5.00 · gpt-6-luna $0.10 $0.50 [Modelo · entrada · salida, por millón de tokens, contexto corto, tarifa estándar.]",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "gpt-researcher",
+      "nombre": "GPT Researcher",
+      "campo": "capabilities",
+      "url": "https://github.com/assafelovic/gpt-researcher",
+      "comprobada": "2026-11-22",
+      "cita": "The first open deep research agent designed for both web and local research on any given task. [...] The planner generates research questions, while the execution agents gather relevant information [...] The publisher then aggregates all findings into a comprehensive report. Aggregate over 20 sources for objective conclusions.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "gpt-researcher",
+      "nombre": "GPT Researcher",
+      "campo": "freePlan.limits",
+      "url": "https://github.com/assafelovic/gpt-researcher/blob/master/LICENSE",
+      "comprobada": "2026-11-22",
+      "cita": "assafelovic/gpt-researcher is licensed under the Apache License 2.0",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "gpt-researcher",
+      "nombre": "GPT Researcher",
+      "campo": "incluida: research",
+      "url": "https://github.com/assafelovic/gpt-researcher",
+      "comprobada": "2026-12-05",
+      "cita": "GPT Researcher is the first open deep research agent designed for both web and local research on any given task.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "heygen",
+      "nombre": "HeyGen",
+      "campo": "freePlan.limits",
+      "url": "https://www.heygen.com/pricing",
+      "comprobada": "2026-11-20",
+      "cita": "Free · $0/mo · For trying it out · […] 3 videos a month, watermarked · Videos up to 1 minute each · Access to Avatar 6 and Video Agent · One Custom Video Avatar, plus 500+ ready-made presenters · 30+ languages · Creator · $29 / mo · […] 600 credits",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "heygen",
+      "nombre": "HeyGen",
+      "campo": "capabilities",
+      "url": "https://www.heygen.com/pricing",
+      "comprobada": "2026-12-08",
+      "cita": "Avatar Lipsync, our proven AI Avatar engine […] Video Translation & Languages […] limited trial access to premium features like Avatar 6, Video Agent, and lip-sync translation",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "heygen",
+      "nombre": "HeyGen",
+      "campo": "freePlan.requiresCreditCard",
+      "url": "https://www.heygen.com/pricing",
+      "comprobada": "2026-12-05",
+      "cita": "You can try HeyGen's AI video generator for free, no credit card required.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "heygen",
+      "nombre": "HeyGen",
+      "campo": "freePlan.commercialUse",
+      "url": "https://www.heygen.com/terms",
+      "comprobada": "2026-11-20",
+      "cita": "As between HeyGen and you, you own all rights in your User Input or User Output, and does not restrict your ability to use User Output for your own purposes (including for commercial purposes)",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "heygen",
+      "nombre": "HeyGen",
+      "campo": "freePlan.hasWatermark",
+      "url": "https://help.heygen.com/en/articles/11057301-how-to-remove-the-heygen-watermark",
+      "comprobada": "2026-11-20",
+      "cita": "Free user videos automatically include the HeyGen watermark without the option for removal.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "heygen",
+      "nombre": "HeyGen",
+      "campo": "incluida: avatar-video",
+      "url": "https://www.heygen.com/pricing",
+      "comprobada": "2026-11-20",
+      "cita": "Free · $0/mo · […] 3 videos a month, watermarked · Videos up to 1 minute each · Access to Avatar 6 and Video Agent",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "klingai",
+      "nombre": "Kling AI",
+      "campo": "freePlan.limits",
+      "url": "https://kling.ai/app/membership/membership-plan",
+      "comprobada": "2026-11-19",
+      "cita": "Basic $ 0 Free · Element Creation Quantity 30 50 150 150 500 · Generated content is for commercial use -",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "klingai",
+      "nombre": "Kling AI",
+      "campo": "capabilities",
+      "url": "https://app.klingai.com/global/membership/membership-plan",
+      "comprobada": "2026-08-15",
+      "cita": "Premium Features — 1080p Video Generation · Video Extension for multiple times, up to a maximum of 3 minutes · Image upscaling · Brand watermark removal",
+      "estado": "parcial",
+      "faltan": [
+        "premium features",
+        "1080p video generation",
+        "video extension for multiple times, up to a maximum of 3 minutes"
+      ],
+      "final": "https://kling.ai/app/membership/membership-plan"
+    },
+    {
+      "slug": "klingai",
+      "nombre": "Kling AI",
+      "campo": "freePlan.hasWatermark",
+      "url": "https://kling.ai/docs/user-policy",
+      "comprobada": "2026-11-19",
+      "cita": "You acknowledge that, without our written permission, when you use, distribute or disseminate the AI function to generate content, you shall label the Output interface with the brand and logo involved (including but not limited to \"Kling AI\", […])",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "klingai",
+      "nombre": "Kling AI",
+      "campo": "freePlan.commercialUse",
+      "url": "https://kling.ai/docs/user-policy",
+      "comprobada": "2026-11-19",
+      "cita": "Specifically, without our written permission, you may not use, reproduce, distribute, and create derivative works of, and make modifications to, the Output for any commercial purposes.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "klingai",
+      "nombre": "Kling AI",
+      "campo": "freePlan.creditReset",
+      "url": "https://kling.ai/app/membership/membership-plan",
+      "comprobada": "2026-12-08",
+      "cita": "Monthly Free Credits for Non-Subscribers: Claimed upon login each month and valid for 31 days. [Respuesta a «How long are Credits valid?», en las preguntas frecuentes de la página, que hay que desplegar.]",
+      "estado": "parcial",
+      "faltan": [
+        "monthly free credits for non-subscribers",
+        "claimed upon login each month and valid for 31 days"
+      ]
+    },
+    {
+      "slug": "langgraph",
+      "nombre": "LangGraph",
+      "campo": "capabilities",
+      "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+      "comprobada": "2026-12-05",
+      "cita": "LangGraph is the orchestration runtime: durable execution, streaming, human-in-the-loop, and persistence. · Memory: Short-term thread state and longer-term memory across sessions.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "langgraph",
+      "nombre": "LangGraph",
+      "campo": "freePlan.commercialUse",
+      "url": "https://raw.githubusercontent.com/langchain-ai/langgraph/main/LICENSE",
+      "comprobada": "2026-11-22",
+      "cita": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "luma-dream-machine",
+      "nombre": "Luma",
+      "campo": "freePlan.limits",
+      "url": "https://lumalabs.ai/pricing",
+      "comprobada": "2026-11-20",
+      "cita": "Plans & Pricing · Individual plans · Plus · $30/month · Start Now · 10,000 credits · Luma and third-party image and video models · Edit access for guest collaborators · Commercial use [Ningún plan gratuito ni prueba en la página]",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "luma-dream-machine",
+      "nombre": "Luma",
+      "campo": "capabilities",
+      "url": "https://lumalabs.ai/",
+      "comprobada": "2026-08-15",
+      "cita": "Luma FAQs — Can I edit existing images or videos? · Can I create videos from images? · Can I add voiceovers and audio? · Does Luma Agents support lip sync?",
+      "estado": "desaparecida",
+      "faltan": [
+        "luma faqs",
+        "can i edit existing images or videos",
+        "can i create videos from images",
+        "can i add voiceovers and audio",
+        "does luma agents support lip sync"
+      ]
+    },
+    {
+      "slug": "mistral-large",
+      "nombre": "Mistral Large 3",
+      "campo": "freePlan.limits",
+      "url": "https://mistral.ai/pricing",
+      "comprobada": "2026-11-22",
+      "cita": "Does Mistral have a free plan? Yes, Mistral’s Free plan provides limited access to Vibe, including our latest models, chat, search, creation, and Vibe for code for agentic coding in your terminal. On the Free plan, you also get access to Mistral Studio.",
+      "estado": "intacta",
+      "faltan": [],
+      "final": "https://mistral.ai/pricing/"
+    },
+    {
+      "slug": "mistral-large",
+      "nombre": "Mistral Large 3",
+      "campo": "capabilities",
+      "url": "https://docs.mistral.ai/getting-started/models/models_overview/",
+      "comprobada": "2026-08-20",
+      "cita": "Mistral Large 3 (Apache 2.0) — General multimodal",
+      "estado": "desaparecida",
+      "faltan": [
+        "mistral large 3 (apache 2.0",
+        "general multimodal"
+      ],
+      "final": "https://docs.mistral.ai/models"
+    },
+    {
+      "slug": "mistral-large",
+      "nombre": "Mistral Large 3",
+      "campo": "freePlan.commercialUse",
+      "url": "https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512",
+      "comprobada": "2026-11-22",
+      "cita": "Apache 2.0 License: Open-source license allowing usage and modification for both commercial and non-commercial purposes.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "mistral-small",
+      "nombre": "Mistral Small 4",
+      "campo": "capabilities",
+      "url": "https://docs.mistral.ai/getting-started/models/models_overview/",
+      "comprobada": "2026-12-08",
+      "cita": "Mistral Small 4 · Mistral Small 4 · v26.03 · Hybrid model unifying instruct, reasoning, and coding in a single efficient model.",
+      "estado": "intacta",
+      "faltan": [],
+      "final": "https://docs.mistral.ai/models"
+    },
+    {
+      "slug": "mistral-small",
+      "nombre": "Mistral Small 4",
+      "campo": "freePlan.commercialUse",
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603",
+      "comprobada": "2026-11-22",
+      "cita": "Apache 2.0 License: Open-source license for both commercial and non-commercial use.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "mistral-small",
+      "nombre": "Mistral Small 4",
+      "campo": "incluida: text-generation",
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603",
+      "comprobada": "2026-11-22",
+      "cita": "Mistral Small 4 is a powerful hybrid model capable of acting as both a general instruction model and a reasoning model.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "mistral-small",
+      "nombre": "Mistral Small 4",
+      "campo": "incluida: reasoning",
+      "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603",
+      "comprobada": "2026-11-22",
+      "cita": "Mistral Small 4 is a powerful hybrid model capable of acting as both a general instruction model and a reasoning model.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "perplexity-ai",
+      "nombre": "Perplexity AI",
+      "campo": "freePlan.limits",
+      "url": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you.html",
+      "comprobada": "2026-11-20",
+      "cita": "What do I get with the Free (Standard) plan? Search history access · Practically unlimited basic searches · Very limited amount of Pro Searches · Basic file uploads (limited) · No access to advanced AI models, image generation, or premium support.",
+      "estado": "intacta",
+      "faltan": [],
+      "final": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you"
+    },
+    {
+      "slug": "perplexity-ai",
+      "nombre": "Perplexity AI",
+      "campo": "freePlan.commercialUse",
+      "url": "https://www.perplexity.ai/hub/legal/terms-of-service-prior-2026-01-23",
+      "comprobada": "2026-12-05",
+      "cita": "We hereby permit you to use the Services for your personal, non-commercial use only",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "perplexity-ai",
+      "nombre": "Perplexity AI",
+      "campo": "capabilities",
+      "url": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you",
+      "comprobada": "2026-11-20",
+      "cita": "Practically unlimited basic searches · Very limited amount of Pro Searches · Basic file uploads (limited)",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "perplexity-ai",
+      "nombre": "Perplexity AI",
+      "campo": "incluida: web-browsing",
+      "url": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you.html",
+      "comprobada": "2026-12-08",
+      "cita": "What do I get with the Free (Standard) plan? · Search history access · Practically unlimited basic searches · Very limited amount of Pro Searches · Perplexity picks the best model for your query · Basic file uploads (limited) · No access to advanced AI models, image generation, or premium support.",
+      "estado": "intacta",
+      "faltan": [],
+      "final": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you"
+    },
+    {
+      "slug": "perplexity-ai",
+      "nombre": "Perplexity AI",
+      "campo": "incluida: text-generation",
+      "url": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you.html",
+      "comprobada": "2026-12-08",
+      "cita": "What do I get with the Free (Standard) plan? · Search history access · Practically unlimited basic searches · Very limited amount of Pro Searches · Perplexity picks the best model for your query · Basic file uploads (limited) · No access to advanced AI models, image generation, or premium support.",
+      "estado": "intacta",
+      "faltan": [],
+      "final": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you"
+    },
+    {
+      "slug": "playground-ai",
+      "nombre": "Playground",
+      "campo": "capabilities",
+      "url": "https://playground.com/",
+      "comprobada": "2026-12-08",
+      "cita": "Image Tools · Background Removal · Upscale · AI Resize · Logo Generator · Mockup Generator · File Converter",
+      "estado": "intacta",
+      "faltan": [],
+      "final": "https://playgroundai.com/"
+    },
+    {
+      "slug": "playground-ai",
+      "nombre": "Playground",
+      "campo": "freePlan.limits",
+      "url": "https://playgroundai.com/design/pricing",
+      "comprobada": "2026-11-22",
+      "cita": "Free · For exploring and casual creation · Create up to 5 images every 3 hours · Limited model access · 6 monthly credits · Commercial use · World-wide, royalty free license · Slower generation during peak hours. Waiting period after limits are reached.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "playground-ai",
+      "nombre": "Playground",
+      "campo": "freePlan.commercialUse",
+      "url": "https://playgroundai.com/design/pricing",
+      "comprobada": "2026-11-22",
+      "cita": "Commercial use — World-wide, royalty free license",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "playground-ai",
+      "nombre": "Playground",
+      "campo": "freePlan.creditReset",
+      "url": "https://playgroundai.com/design/pricing",
+      "comprobada": "2026-11-22",
+      "cita": "Limited image generation · Create up to 5 images every 3 hours",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "playground-ai",
+      "nombre": "Playground",
+      "campo": "freePlan.requiresCreditCard",
+      "url": "https://playground.com/",
+      "comprobada": "2026-11-22",
+      "cita": "Phone wallpaper · Card · Nano Banana Pro · Free to start · No credit card · Print-ready in days",
+      "estado": "intacta",
+      "faltan": [],
+      "final": "https://playgroundai.com/"
+    },
+    {
+      "slug": "playground-ai",
+      "nombre": "Playground",
+      "campo": "incluida: text-to-image",
+      "url": "https://playground.com/pricing",
+      "comprobada": "2026-11-22",
+      "cita": "Free · For exploring and casual creation · Limited image generation · Create up to 5 images every 3 hours",
+      "estado": "intacta",
+      "faltan": [],
+      "final": "https://playgroundai.com/design/pricing"
+    },
+    {
+      "slug": "qwen3-27b",
+      "nombre": "Qwen3.8 27B",
+      "campo": "freePlan.limits",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+      "comprobada": "2026-11-22",
+      "cita": "License: apache-2.0",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "qwen3-27b",
+      "nombre": "Qwen3.8 27B",
+      "campo": "capabilities",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+      "comprobada": "2026-12-08",
+      "cita": "a native vision-language model that understands images and videos, with flexible thinking control […] Context Length: 262,144 natively and extensible up to 1,000,000 tokens. […] Thinking mode is on by default and can be disabled per request; reasoning depth can be tuned with reasoning_effort",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "qwen3-27b",
+      "nombre": "Qwen3.8 27B",
+      "campo": "incluida: text-generation",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+      "comprobada": "2026-11-22",
+      "cita": "Qwen3.8 delivers substantial gains across coding, professional work, research, and long-horizon agentic tasks.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "qwen3-27b",
+      "nombre": "Qwen3.8 27B",
+      "campo": "incluida: code-generation",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+      "comprobada": "2026-11-22",
+      "cita": "Qwen3.8 delivers substantial gains across coding, professional work, research, and long-horizon agentic tasks.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "replit-agent",
+      "nombre": "Replit Agent",
+      "campo": "freePlan.limits",
+      "url": "https://docs.replit.com/billing/plans",
+      "comprobada": "2026-12-05",
+      "cita": "As of November 2026, the Starter plan is no longer available to new builders. If you’re eligible, you can try Replit with a 3-day free trial of Replit Core after signup.",
+      "estado": "intacta",
+      "faltan": [],
+      "final": "https://docs.replit.com/billing/plans/starter-plan"
+    },
+    {
+      "slug": "replit-agent",
+      "nombre": "Replit Agent",
+      "campo": "capabilities",
+      "url": "https://docs.replit.com/replitai/agent",
+      "comprobada": "2026-12-08",
+      "cita": "Unlike a chatbot that only answers questions, Replit takes action: it sets up your project, creates applications, checks its work, and fixes problems along the way. […] Replit writes code, sets up infrastructure, and tests the result. […] pull data from BigQuery, Linear, Slack, Notion, and more directly from chat",
+      "estado": "intacta",
+      "faltan": [],
+      "final": "https://docs.replit.com/features/agent/overview"
+    },
+    {
+      "slug": "wan-2-2",
+      "nombre": "Wan 2.2",
+      "campo": "freePlan.limits",
+      "url": "https://github.com/Wan-Video/Wan2.2",
+      "comprobada": "2026-11-22",
+      "cita": "The models in this repository are licensed under the Apache 2.0 License […] This command can run on a GPU with at least 24GB VRAM (e.g, RTX 4090 GPU) […] This command can run on a GPU with at least 80GB VRAM",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "wan-2-2",
+      "nombre": "Wan 2.2",
+      "campo": "capabilities",
+      "url": "https://github.com/Wan-Video/Wan2.2",
+      "comprobada": "2026-12-08",
+      "cita": "Text-to-Video MoE model, supports 480P & 720P […] Image-to-Video MoE model, supports 480P & 720P […] Speech-to-Video model, supports 480P & 720P […] Character animation and replacement",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "wan-2-2",
+      "nombre": "Wan 2.2",
+      "campo": "incluida: text-to-video",
+      "url": "https://github.com/Wan-Video/Wan2.2",
+      "comprobada": "2026-11-22",
+      "cita": "This model supports both text-to-video and image-to-video generation at 720P resolution with 24fps",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "wan-2-2",
+      "nombre": "Wan 2.2",
+      "campo": "incluida: image-to-video",
+      "url": "https://github.com/Wan-Video/Wan2.2",
+      "comprobada": "2026-11-22",
+      "cita": "This model supports both text-to-video and image-to-video generation at 720P resolution with 24fps",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "bing-image-creator",
+      "nombre": "Bing Image Creator",
+      "campo": "freePlan.limits",
+      "url": "https://www.bing.com/images/create/help",
+      "comprobada": "2026-09-24",
+      "cita": "Every day, you'll get a total of 15 free fast image creations with Bing Image Creator's fastest speed. If you use up your 15 fast free image creations, they'll replenish the next day! You can keep enjoying the Bing Image Creator's fast creation experience by using Microsoft Rewards points or you can continue creating for free at our standard speed if you don't mind waiting.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "bing-image-creator",
+      "nombre": "Bing Image Creator",
+      "campo": "freePlan.requiresSignup",
+      "url": "https://www.bing.com/images/create/help",
+      "comprobada": "2026-09-24",
+      "cita": "Bing Image Creator is a fantastic tool that's free for everyone with a Microsoft Account (MSA)! Sign up for a new Microsoft Account or sign into your existing Microsoft Account, then you're ready to start creating amazing images.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "bing-image-creator",
+      "nombre": "Bing Image Creator",
+      "campo": "freePlan.creditReset",
+      "url": "https://www.bing.com/images/create/help",
+      "comprobada": "2026-09-24",
+      "cita": "If you use up your 15 fast free image creations, they'll replenish the next day!",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "bing-image-creator",
+      "nombre": "Bing Image Creator",
+      "campo": "freePlan.hasWatermark",
+      "url": "https://www.bing.com/images/create/ai-image-generator/faq",
+      "comprobada": "2026-12-05",
+      "cita": "After signing in, you can turn the watermark on or off in Settings for images you create",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "bing-image-creator",
+      "nombre": "Bing Image Creator",
+      "campo": "privacy.trainsOnUserData",
+      "url": "https://www.bing.com/images/create/help",
+      "comprobada": "2026-09-24",
+      "cita": "We may use images uploaded to generally improve our image processing services, but we will not use them to train models or personalize your Bing Image Creator experience.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "bing-image-creator",
+      "nombre": "Bing Image Creator",
+      "campo": "capabilities",
+      "url": "https://www.bing.com/images/create/help",
+      "comprobada": "2026-09-24",
+      "cita": "Bing Image Creator is a cutting-edge, AI-powered tool that transforms your words and uploaded images into stunning visuals. Whether you're looking to create realistic images or artistic masterpieces, this free feature is perfect for quick and easy image creation or image editing.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "bing-image-creator",
+      "nombre": "Bing Image Creator",
+      "campo": "incluida: text-to-image",
+      "url": "https://www.bing.com/images/create/help",
+      "comprobada": "2026-10-11",
+      "cita": "Every day, you'll get a total of 15 free fast image creations with Bing Image Creator's fastest speed.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "murf-ai",
+      "nombre": "Murf AI",
+      "campo": "freePlan.limits",
+      "url": "https://murf.ai/pricing",
+      "comprobada": "2026-10-11",
+      "cita": "Free Trial · Get access to all API endpoints. Explore, build, and test without barriers · Get Started · No credit card required · $10 FREE for API calls · 150+ voices in 35+ languages and styles · 5 concurrent requests",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "murf-ai",
+      "nombre": "Murf AI",
+      "campo": "freePlan.requiresCreditCard",
+      "url": "https://murf.ai/pricing",
+      "comprobada": "2026-09-24",
+      "cita": "No credit card required",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "murf-ai",
+      "nombre": "Murf AI",
+      "campo": "freePlan.commercialUse",
+      "url": "https://murf.ai/pricing",
+      "comprobada": "2026-12-08",
+      "cita": "Free · Get started. No Credit Card required · $0 / month · 10 Projects · 10 minutes of Voice Generation · 1 Editor · Try Business Plan for free · 10 mins of Voice Generation · Everything in Business Plan (No Downloads) · No Commercial Rights [pestaña «Studio» de la página de precios]",
+      "estado": "parcial",
+      "faltan": [
+        "$0 / month",
+        "10 projects",
+        "10 minutes of voice generation",
+        "1 editor",
+        "try business plan for free",
+        "10 mins of voice generation",
+        "everything in business plan (no downloads",
+        "no commercial rights"
+      ]
+    },
+    {
+      "slug": "murf-ai",
+      "nombre": "Murf AI",
+      "campo": "incluida: text-to-speech",
+      "url": "https://murf.ai/pricing",
+      "comprobada": "2026-10-11",
+      "cita": "Free Trial · Get access to all API endpoints. Explore, build, and test without barriers · Get Started · No credit card required · $10 FREE for API calls · 150+ voices in 35+ languages and styles · 5 concurrent requests",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "zed",
+      "nombre": "Zed",
+      "campo": "freePlan.limits",
+      "url": "https://zed.dev/pricing",
+      "comprobada": "2026-10-17",
+      "cita": "PERSONAL · $0 · forever · The next-generation code editor. Free forever. · Unlimited use with your API keys or external agents like Claude Agent, Codex CLI, and more · PRO · $10 · per month · Unlimited edit predictions",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "zed",
+      "nombre": "Zed",
+      "campo": "openSource",
+      "url": "https://raw.githubusercontent.com/zed-industries/zed/main/LICENSE-GPL",
+      "comprobada": "2026-09-24",
+      "cita": "The GNU General Public License is a free, copyleft license for software and other kinds of works.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "zed",
+      "nombre": "Zed",
+      "campo": "freePlan.commercialUse",
+      "url": "https://zed.dev/terms",
+      "comprobada": "2026-12-05",
+      "cita": "Customer may access and use each Product Customer uses only for Customer's internal business purposes or for individuals, for personal non-commercial purposes",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "zed",
+      "nombre": "Zed",
+      "campo": "incluida: code-generation",
+      "url": "https://zed.dev/pricing",
+      "comprobada": "2026-10-17",
+      "cita": "PERSONAL · $0 · forever · The next-generation code editor. Free forever. · Unlimited use with your API keys or external agents like Claude Agent, Codex CLI, and more · PRO · $10 · per month · Unlimited edit predictions",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "browser-use",
+      "nombre": "Browser Use",
+      "campo": "freePlan.commercialUse",
+      "url": "https://raw.githubusercontent.com/browser-use/browser-use/main/LICENSE",
+      "comprobada": "2026-09-24",
+      "cita": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "browser-use",
+      "nombre": "Browser Use",
+      "campo": "openSource",
+      "url": "https://raw.githubusercontent.com/browser-use/browser-use/main/LICENSE",
+      "comprobada": "2026-09-24",
+      "cita": "MIT License",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "browser-use",
+      "nombre": "Browser Use",
+      "campo": "capabilities",
+      "url": "https://github.com/browser-use/browser-use",
+      "comprobada": "2026-12-08",
+      "cita": "The open-source browser agent. Give it a task and the model does it in a real browser by writing Python […] The Python library is free and MIT-licensed. Model inference and hosted browsers are separate",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "browser-use",
+      "nombre": "Browser Use",
+      "campo": "incluida: web-browsing",
+      "url": "https://github.com/browser-use/browser-use",
+      "comprobada": "2026-10-12",
+      "cita": "Navigate the web like a human does.",
+      "estado": "intacta",
+      "faltan": []
+    }
+  ]
+}
