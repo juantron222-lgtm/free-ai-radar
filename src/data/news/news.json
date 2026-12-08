@@ -1,5 +1,152 @@
 [
   {
+    "id": "news-2026-12-07-cohere-transcribe-2",
+    "slug": "cohere-transcribe-2-apache-2-y-nano",
+    "title": "Cohere publica Transcribe 2 y Transcribe 2 Nano con Apache 2.0: transcripción que incluye el español y se puede bajar y correr en casa",
+    "author": "Redacción de Free AI Radar",
+    "summary": "Cohere publicó el 7 de diciembre dos modelos de transcripción de pesos abiertos, Transcribe 2 y Transcribe 2 Nano, bajo licencia Apache 2.0. Lo que eso permite está escrito en el anuncio: correrlos en el propio equipo, en la nube de cada uno o a través de Cohere. El pequeño tiene 450 millones de parámetros y está pensado para el borde. Entre los idiomas entrenados está el español, junto al inglés, francés, alemán, italiano, portugués, griego, neerlandés y polaco.",
+    "impact": "Traen tres cosas que se piden siempre y no siempre están: marcas de tiempo por palabra, detección automática de idioma y transcripción literal o limpia, a elegir. Se puede probar con audio propio en su espacio de Hugging Face sin instalar nada, o bajarse los pesos; y ya funcionan dentro de aplicaciones de dictado de terceros, sin montar nada. Las comparaciones son suyas y están sin contrastar: dicen tener la menor tasa de error por palabra de cualquier modelo abierto, con un 4,39 % en inglés sobre siete conjuntos públicos.",
+    "category": "audio",
+    "eventType": "lanzamiento",
+    "availability": "available",
+    "publishedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
+    "officialUrl": "https://cohere.com/blog/transcribe-2",
+    "sources": [
+      {
+        "url": "https://cohere.com/blog/transcribe-2",
+        "kind": "official",
+        "label": "Introducing Transcribe 2 — the new frontier for open-weight speech recognition",
+        "checkedAt": "2026-12-08",
+        "publisher": "cohere.com"
+      }
+    ],
+    "relatedTools": [],
+    "affectsFreePlan": "unverified",
+    "verification": "verified",
+    "status": "published",
+    "unconfirmed": [],
+    "frontPage": true,
+    "image": {
+      "file": "cohere-transcribe-2-apache-2-y-nano.webp",
+      "alt": "Ondas concéntricas doradas se extienden por un agua oscura desde la izquierda y, a la derecha, se convierten en una fila ordenada de piedras lisas y pálidas.",
+      "kind": "ilustracion-ia",
+      "generator": "ChatGPT (OpenAI)"
+    }
+  },
+  {
+    "id": "news-2026-12-07-suno-monetizacion-y-autoria",
+    "slug": "suno-notas-de-autoria-e-insignia-humana",
+    "title": "Suno responde a la desmonetización de la música hecha con IA: notas de autoría privadas y una insignia para lo que lleve trabajo humano",
+    "author": "Redacción de Free AI Radar",
+    "summary": "Mikey Shulman, cofundador y consejero delegado de Suno, publicó el 7 de diciembre la postura de la empresa ante algo que ya está en marcha fuera: YouTube y otras plataformas de streaming anunciaron planes para dejar fuera de la monetización las canciones hechas enteramente con IA. Suno dice estar de acuerdo con el espíritu de esa decisión, pero marca el matiz que le interesa: que lo monetizable lo decida el esfuerzo y la intención de la persona, no la herramienta que haya usado.",
+    "impact": "Promete dos cosas concretas. Unas notas de autoría privadas y de sólo lectura que enseñan cuánto trabajo humano llevó la canción, que el autor puede compartir con quien quiera, y una insignia para las canciones que superen «un mínimo verificable de creatividad humana». La frase que conviene leer antes de contar con ello es la que las introduce: «en las próximas semanas». Hoy no hay nada de esto. Tampoco explican cómo se mide ese mínimo, ni qué plataformas aceptarán las notas, que es justo de lo que depende que sirvan para cobrar.",
+    "category": "audio",
+    "eventType": "anuncio",
+    "availability": "announced",
+    "publishedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
+    "officialUrl": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+    "sources": [
+      {
+        "url": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+        "kind": "official",
+        "label": "Promoting Human Artistry and a Healthy Music Ecosystem",
+        "checkedAt": "2026-12-08",
+        "publisher": "suno.com"
+      }
+    ],
+    "relatedTools": [],
+    "affectsFreePlan": "unverified",
+    "verification": "verified",
+    "status": "published",
+    "unconfirmed": [],
+    "frontPage": true,
+    "image": {
+      "file": "suno-notas-de-autoria-e-insignia-humana.webp",
+      "alt": "Un disco plano sobre fondo oscuro, con la mitad izquierda tallada en madera de nogal con marcas de herramienta y la derecha de aluminio pulido y uniforme.",
+      "kind": "ilustracion-ia",
+      "generator": "ChatGPT (OpenAI)"
+    }
+  },
+  {
+    "id": "news-2026-12-05-declaracion-conjunta-criptografia",
+    "slug": "anthropic-y-openai-debilidades-en-la-criptografia",
+    "title": "Anthropic y OpenAI firman una declaración conjunta: probando modelos sin lanzar encontraron debilidades en la criptografía que protege internet",
+    "author": "Redacción de Free AI Radar",
+    "summary": "Las dos empresas publicaron el 5 de diciembre el mismo texto en sus webs. Cuentan que, en los últimos meses y probando modelos todavía sin lanzar, sus investigadores encontraron por separado debilidades en parte de la criptografía que protege internet. Precisan dos cosas en la misma frase: que las debilidades están en las matemáticas de debajo y han existido siempre, y que no afectan a las normas poscuánticas del NIST ni son una amenaza inmediata para el público.",
+    "impact": "Avisaron al gobierno de Estados Unidos, que se refirió a los hallazgos en su anuncio del 2 de diciembre, y apoyan acelerar el paso a la criptografía poscuántica, cuyas normas se apoyan en principios matemáticos distintos. Con sus propios sistemas hacen lo que recomiendan: adelantan la migración de varios años vista a la primera mitad de 2027. Lo que no van a contar también está escrito: han restringido el acceso a los hallazgos y no publican ni sus métodos ni las fechas exactas. Todo lo anterior es su versión; no hay forma de comprobarla desde fuera.",
+    "category": "privacidad-licencias",
+    "eventType": "anuncio",
+    "availability": "announced",
+    "publishedAt": "2026-12-05",
+    "checkedAt": "2026-12-08",
+    "officialUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "sources": [
+      {
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "kind": "official",
+        "label": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "checkedAt": "2026-12-08",
+        "publisher": "anthropic.com"
+      },
+      {
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "kind": "official",
+        "label": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "checkedAt": "2026-12-08",
+        "publisher": "openai.com"
+      }
+    ],
+    "relatedTools": [],
+    "affectsFreePlan": "unverified",
+    "verification": "verified",
+    "status": "published",
+    "unconfirmed": [],
+    "frontPage": true,
+    "image": {
+      "file": "anthropic-y-openai-debilidades-en-la-criptografia.webp",
+      "alt": "Primer plano de una trama metálica azul, tensa y cerrada en casi todo el encuadre, con unos pocos hilos sueltos que se levantan en una esquina.",
+      "kind": "ilustracion-ia",
+      "generator": "ChatGPT (OpenAI)"
+    }
+  },
+  {
+    "id": "news-2026-12-04-comfy-agent-escritorio",
+    "slug": "comfy-agent-en-el-escritorio-local",
+    "title": "El agente de ComfyUI baja al escritorio: lee tu GPU y escribe los nodos que faltan; ejecutar es gratis, hablar con él gasta créditos",
+    "author": "Redacción de Free AI Radar",
+    "summary": "Comfy anunció el 4 de diciembre que su agente ya funciona en el ComfyUI Desktop local, con la GPU, los modelos y los nodos de cada uno: es el mismo que había en la nube. Se le describe lo que se quiere, monta el flujo en el lienzo, lo ejecuta y sigue trabajando mientras uno edita. Y hace algo que antes había que hacer a mano: si falta un nodo, lo escribe, lo instala y lo conecta al grafo.",
+    "impact": "Lo que lo hace útil en un equipo modesto es que lee la máquina —la GPU, la VRAM, los modelos instalados y los nodos en uso— y monta flujos que quepan ahí. Y la cuenta está clara en el anuncio: ejecutar flujos en el propio ordenador es gratis, pero hablar con el agente gasta créditos de Comfy, porque su modelo de lenguaje corre en línea; dicen que el soporte de modelos locales está en camino, y en la nube reparten créditos gratuitos para probarlo. Antes de ejecutar enseña una estimación. El modo rápido y el selector de modelo todavía no están en el escritorio.",
+    "category": "agentes",
+    "eventType": "actualizacion",
+    "availability": "available",
+    "publishedAt": "2026-12-04",
+    "checkedAt": "2026-12-08",
+    "officialUrl": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+    "sources": [
+      {
+        "url": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+        "kind": "official",
+        "label": "Comfy Agent is now available in Desktop",
+        "checkedAt": "2026-12-08",
+        "publisher": "blog.comfy.org"
+      }
+    ],
+    "relatedTools": [],
+    "affectsFreePlan": "unverified",
+    "verification": "verified",
+    "status": "published",
+    "unconfirmed": [],
+    "frontPage": true,
+    "image": {
+      "file": "comfy-agent-en-el-escritorio-local.webp",
+      "alt": "Cadena de eslabones de latón sobre un banco oscuro; el del centro está recién fabricado y brilla más que los demás, que están envejecidos.",
+      "kind": "ilustracion-ia",
+      "generator": "ChatGPT (OpenAI)"
+    }
+  },
+  {
     "id": "news-2026-12-04-qwen4-35b-a3b",
     "slug": "qwen4-35b-a3b-apache-2-y-cuantizados",
     "title": "Qwen 4 sale con Apache 2.0, un millón de tokens de contexto y tres versiones cuantizadas para correrlo en casa",
