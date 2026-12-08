@@ -178,8 +178,10 @@ describe('la verificación de agentes', () => {
   it('Claude Code no tiene plan gratuito', () => {
     const tool = bySlug.get('claude-code')!;
     expect(tool.freeModel).toBe('paid_only');
-    // Precio de Pro en la moneda que Anthropic publica para quien entra desde España (2 nov 2026).
-    expect(tool.freePlan.summary).toMatch(/18 € al mes/);
+    // Precio de Pro en la moneda que Anthropic publica para quien entra desde España.
+    // Desde el 8 de diciembre de 2026 la página lo da con el 21 % de IVA: 18 € × 1,21.
+    expect(tool.freePlan.summary).toMatch(/21,78 € al mes/);
+    expect(tool.freePlan.summary).toMatch(/IVA incluido/);
   });
 
   it('Codex sí está incluido en el plan gratuito de ChatGPT', () => {

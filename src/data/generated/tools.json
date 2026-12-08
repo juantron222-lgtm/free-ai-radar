@@ -2247,20 +2247,20 @@
     "freeModel": "paid_only",
     "tagline": "Sin plan gratuito: empieza en Pro, 20 $ al mes.",
     "descriptionShort": "Agente de programación que trabaja en la terminal, en el IDE y en la web: edita varios ficheros a la vez, ejecuta órdenes y pruebas, y reparte trabajo entre subagentes. No está incluido en el plan gratuito de Claude.",
-    "verdict": "Potente y, para lo que busca quien llega a Free AI Radar, con una respuesta corta: aquí no hay nada gratis. La entrada es Pro, 18 € al mes (15 € pagando el año).",
+    "verdict": "Potente y, para lo que busca quien llega a Free AI Radar, con una respuesta corta: aquí no hay nada gratis. La entrada es Pro, 21,78 € al mes con IVA (217,80 € pagando el año).",
     "freePlan": {
-      "summary": "No hay plan gratuito. La página de precios lista Claude Code a partir de Pro: 18 € al mes, o 15 € al mes pagando el año, en el precio que enseña desde España. El plan Free incluye el chat, pero no Claude Code.",
+      "summary": "No hay plan gratuito. La página de precios lista Claude Code a partir de Pro: 21,78 € al mes, o 217,80 € al año pagando por adelantado, con el 21 % de IVA incluido, en el precio que enseña desde España. El plan Free incluye el chat, pero no Claude Code.",
       "limits": [
-        "No incluido en el plan gratuito de Claude",
-        "Entra en Pro: 18 € al mes, o 15 € al mes pagando el año (180 €); es el precio que la página enseña desde España",
-        "Max, 90 € al mes, da 5 veces el uso de Pro; Ultra, 180 € al mes, 10 veces el semanal"
+        "No incluido en el plan gratuito de Claude: «Claude Code is included in all paid plans»",
+        "Entra en Pro: 21,78 € al mes, o 217,80 € al año pagando por adelantado (la página lo presenta como «€19» al mes); IVA del 21 % incluido, en el precio que la página enseña desde España",
+        "Max, 108,90 € al mes, da 5 veces el uso de Pro; Ultra, 217,80 € al mes, 10 veces el semanal"
       ],
       "requiresSignup": "yes",
       "requiresCreditCard": "unverified",
       "hasWatermark": "no",
       "commercialUse": "unverified",
       "creditReset": "none",
-      "verifiedAt": "2026-11-19"
+      "verifiedAt": "2026-12-08"
     },
     "capabilities": [
       "terminal",
@@ -2296,13 +2296,13 @@
     ],
     "evidence": [
       {
-        "checkedAt": "2026-11-19",
+        "checkedAt": "2026-12-08",
         "field": "freePlan.limits",
         "outcome": "stated",
         "scope": "product",
         "sourceUrl": "https://claude.com/pricing",
         "sourceKind": "pricing",
-        "quote": "Pro · For everyday work · €15 · Per month with annual subscription discount (€180 billed up front). €18 if billed monthly. · Everything in Free, plus: · Claude Code · Max · For all-day work · €90 · Per month · 5x Pro usage every 5 hours and every week* · Ultra · For your longest tasks · €180 · Per month · 10x Pro usage every week* [El plan Free enumera chat, búsqueda, archivos, memoria y Artifacts, y no menciona Claude Code.]"
+        "quote": "Pro · For everyday work · €19 · Per month with annual subscription discount (€217.80 billed up front). €21.78 if billed monthly. · Everything in Free, plus: […] Claude Code […] Max · For all-day work · €108.90 · Per month · 5x Pro usage every 5 hours and every week* […] Ultra · For your longest tasks · €217.80 · Per month […] 10x Pro usage every week* […] Prices include 21% VAT […] Claude Code is included in all paid plans. [El plan Free enumera chat, búsqueda, archivos, memoria y Artifacts, y no menciona Claude Code.]"
       },
       {
         "field": "capabilities",
@@ -2314,9 +2314,9 @@
         "scope": "cloud"
       }
     ],
-    "auditNotes": "Ficha de la casa: Free AI Radar se construye con Claude Code. No cambia el criterio — `paid_only` es lo que dice su página de precios, y así se publica.",
+    "auditNotes": "Ficha de la casa: Free AI Radar se construye con Claude Code. No cambia el criterio — `paid_only` es lo que dice su página de precios, y así se publica. Revisada el 8 de diciembre de 2026: la página de precios pasa a mostrar los precios con el 21 % de IVA incluido («Prices include 21% VAT»). Las cifras nuevas son las de antes por 1,21 (180 € → 217,80 €; 18 € → 21,78 €; 90 € → 108,90 €), así que no se registra como cambio de precio.",
     "nextReviewAt": "2027-01-18",
-    "lastVerifiedAt": "2026-11-19",
+    "lastVerifiedAt": "2026-12-08",
     "updatedAt": "2026-11-19",
     "access": {},
     "productType": "cli"
@@ -3598,6 +3598,12 @@
         "kind": "other",
         "summary": "La página de precios deja de decir «no credit card required» y añade créditos gratis para Comfy Agent a las cinco ejecuciones de los usuarios nuevos. Comfy no publica la fecha del cambio: el 12 de octubre de 2026 aún lo decía y el 15 ya no.",
         "sourceUrl": "https://www.comfy.org/pricing"
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "free_plan_reduced",
+        "sourceUrl": "https://www.comfy.org/pricing",
+        "summary": "Las cinco ejecuciones gratis pasan a ser sólo para los usuarios nuevos que se registran con Google, y cada una queda limitada a 10 minutos. Lo vimos el 8 de diciembre; Comfy no publica desde cuándo."
       }
     ],
     "affiliation": {
@@ -3608,7 +3614,7 @@
     },
     "status": "published",
     "detectedAt": "2026-08-12",
-    "lastVerifiedAt": "2026-11-22",
+    "lastVerifiedAt": "2026-12-08",
     "updatedAt": "2026-11-22",
     "slug": "comfy-cloud",
     "name": "Comfy Cloud",
@@ -3618,21 +3624,23 @@
     "pricingUrl": "https://www.comfy.org/pricing",
     "freeModel": "credits",
     "freePlan": {
-      "summary": "Cinco ejecuciones gratuitas en el plan Standard de Comfy Cloud y créditos gratis para Comfy Agent, sólo para usuarios nuevos. Se dan una vez: después de las cinco, hace falta un plan de pago. La página no dice si pide tarjeta.",
+      "summary": "Cinco ejecuciones gratuitas en el plan Standard de Comfy Cloud, con un máximo de 10 minutos por flujo, y créditos gratis para Comfy Agent, sólo para usuarios nuevos que se registran con Google. Se dan una vez: después de las cinco, hace falta un plan de pago. La página no dice si pide tarjeta.",
       "limits": [
-        "5 ejecuciones gratis en GPU, sólo para usuarios nuevos y una sola vez",
-        "Créditos gratis para Comfy Agent, sólo para usuarios nuevos",
+        "Sólo para usuarios nuevos que se registran con Google",
+        "5 ejecuciones gratis en GPU, una sola vez",
+        "Cada ejecución, 10 minutos como máximo",
+        "Créditos gratis para Comfy Agent",
         "Después de las 5 ejecuciones, hace falta un plan de pago",
         "La página de precios no dice si pide tarjeta",
         "Plan de pago más barato: Standard, 20 $/mes o 16 $/mes en anual (192 $/año)"
       ],
-      "requiresSignup": "unverified",
+      "requiresSignup": "yes",
       "requiresCreditCard": "unverified",
       "hasWatermark": "unverified",
       "commercialUse": "unverified",
       "creditReset": "one_off",
       "creditsAmount": "5 ejecuciones",
-      "verifiedAt": "2026-11-22"
+      "verifiedAt": "2026-12-08"
     },
     "scores": {
       "freeReal": 6,
@@ -3648,13 +3656,13 @@
         "outcome": "stated",
         "sourceUrl": "https://www.comfy.org/pricing",
         "sourceKind": "pricing",
-        "checkedAt": "2026-11-22",
-        "quote": "FREE · $0 · For new users: · 5 free runs on Comfy Cloud Standard plan · Free Comfy Agent credits · After your 5 free runs, you’ll need a paid plan to keep using Comfy Cloud. · You can still add credits for Partner Nodes. · STANDARD · $16 · $20 · $192 billed yearly",
+        "checkedAt": "2026-12-08",
+        "quote": "FREE · $0 · /month · TRY FREE · For new users who sign up with Google: · Included: · 5 free runs on Comfy Cloud Standard plan · Included: · 10-minute max runtime per workflow · Included: · Free Comfy Agent credits · After your 5 free runs, you’ll need a paid plan to keep using Comfy Cloud. · STANDARD · $16 · $20 · /month · $192 billed yearly",
         "scope": "cloud",
         "basis": "La propia página dice que, tras las cinco ejecuciones, hace falta un plan de pago: es una asignación única."
       },
       {
-        "checkedAt": "2026-11-22",
+        "checkedAt": "2026-12-08",
         "scope": "product",
         "field": "freePlan.requiresCreditCard",
         "outcome": "not_published",
@@ -3679,6 +3687,15 @@
         "sourceUrl": "https://comfy.org/terms-of-service",
         "sourceKind": "terms",
         "lookedFor": "Si se puede usar comercialmente lo generado. Los términos dicen que el cliente «retains all right, title, and interest» en lo que genera («Output»), pero no hablan de uso comercial."
+      },
+      {
+        "field": "freePlan.requiresSignup",
+        "outcome": "stated",
+        "sourceUrl": "https://www.comfy.org/pricing",
+        "sourceKind": "pricing",
+        "scope": "cloud",
+        "checkedAt": "2026-12-08",
+        "quote": "For new users who sign up with Google:"
       }
     ],
     "descriptionLong": "",
@@ -3689,7 +3706,8 @@
     ],
     "startEffortReason": "Requiere cuenta y un flujo de trabajo antes de producir nada.",
     "licences": {},
-    "access": {}
+    "access": {},
+    "auditNotes": "Revisada el 8 de diciembre de 2026, cambio aprobado por Juan: registro con Google obligatorio para las ejecuciones gratis y límite de 10 minutos por flujo."
   },
   {
     "id": "tool_comfyui",
@@ -13694,7 +13712,9 @@
     "cons": [],
     "bestFor": [],
     "notFor": [],
-    "alternatives": [],
+    "alternatives": [
+      "mistral-large-4"
+    ],
     "alternativeNames": [],
     "changelog": [
       {
@@ -13821,10 +13841,10 @@
       {
         "field": "capabilities",
         "outcome": "stated",
-        "sourceUrl": "https://docs.mistral.ai/getting-started/models/models_overview/",
-        "sourceKind": "docs",
-        "checkedAt": "2026-08-20",
-        "quote": "Mistral Large 3 (Apache 2.0) — General multimodal",
+        "sourceUrl": "https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512",
+        "sourceKind": "repo",
+        "checkedAt": "2026-12-08",
+        "quote": "Mistral Large 3 is a state-of-the-art general-purpose Multimodal granular Mixture-of-Experts model with 41B active parameters and 675B total parameters […] Vision: Enables the model to analyze images and provide insights based on visual content, in addition to text.",
         "scope": "product"
       },
       {
@@ -13851,7 +13871,190 @@
     "nextReviewAt": "2027-02-20",
     "lastVerifiedAt": "2026-11-22",
     "updatedAt": "2026-11-22",
-    "auditNotes": "Uso comercial comprobado el 11 de octubre de 2026 para los pesos de Mistral Large 3 (675B, versión 2512) en su ficha de Hugging Face. La página de precios de Mistral dice en sus preguntas frecuentes, sin nombrar este modelo, que los modelos abiertos son Apache 2.0 «for research/individual use» y que los despliegues comerciales requieren una licencia de Mistral: contradice la licencia y la ficha del modelo, y la ficha lo cuenta en vez de elegir. El uso por API se rige por las condiciones de la plataforma, no por la licencia de los pesos."
+    "auditNotes": "Uso comercial comprobado el 11 de octubre de 2026 para los pesos de Mistral Large 3 (675B, versión 2512) en su ficha de Hugging Face. La página de precios de Mistral dice en sus preguntas frecuentes, sin nombrar este modelo, que los modelos abiertos son Apache 2.0 «for research/individual use» y que los despliegues comerciales requieren una licencia de Mistral: contradice la licencia y la ficha del modelo, y la ficha lo cuenta en vez de elegir. El uso por API se rige por las condiciones de la plataforma, no por la licencia de los pesos. Revisada el 8 de diciembre de 2026: la tabla de retiradas confirma desuso el 31 de octubre de 2026 y retirada el 30 de abril de 2027, con Mistral Large 4 como alternativa, que ahora tiene ficha propia."
+  },
+  {
+    "skillLevel": "beginner",
+    "secondaryCategories": [],
+    "tags": [],
+    "useCases": [],
+    "languages": [
+      "en"
+    ],
+    "privacy": {},
+    "descriptionLong": "",
+    "pros": [],
+    "cons": [],
+    "bestFor": [],
+    "notFor": [],
+    "alternatives": [
+      "mistral-large",
+      "mistral-small",
+      "glm-5"
+    ],
+    "alternativeNames": [],
+    "changelog": [
+      {
+        "date": "2026-11-05",
+        "kind": "launch",
+        "sourceUrl": "https://docs.mistral.ai/models/mistral-large-4",
+        "summary": "Mistral publica Mistral Large 4 con pesos abiertos bajo la Mistral Ecosystem Open Weight License, en lugar de la Apache 2.0 de Large 3, y lo propone como sustituto de Large 3 en su API."
+      }
+    ],
+    "affiliation": {
+      "isAffiliate": false
+    },
+    "sponsorship": {
+      "isSponsored": false
+    },
+    "status": "published",
+    "detectedAt": "2026-12-08",
+    "kind": "model",
+    "categorySlug": "modelos",
+    "licences": {
+      "weights": "Mistral Ecosystem Open-Weight License (MIT modificada; ofrecer el modelo como servicio exige licencia aparte)"
+    },
+    "name": "Mistral Large 4",
+    "verification": "partially_verified",
+    "officialUrl": "https://docs.mistral.ai/models/mistral-large-4-0",
+    "pricingUrl": "https://mistral.ai/pricing",
+    "hosting": "hybrid",
+    "openSource": "weights",
+    "licence": "Mistral Ecosystem Open-Weight License (MIT modificada; ofrecer el modelo como servicio exige licencia aparte)",
+    "platforms": [
+      "linux",
+      "api",
+      "web"
+    ],
+    "freeModel": "open_source",
+    "tagline": "El modelo grande de Mistral, con pesos abiertos y uso comercial permitido salvo para revenderlo como servicio.",
+    "descriptionShort": "El modelo más grande de Mistral: un billón de parámetros, 52.000 millones activos, un millón de tokens de contexto y entrada de texto e imagen. Une instrucciones, razonamiento, programación y agentes en un solo modelo. Sustituye a Mistral Large 3 en la API, que se retira el 30 de abril de 2027.",
+    "verdict": "Los pesos se descargan y se pueden usar para trabajar, también con fines comerciales; la única excepción es montar un negocio que venda el propio modelo como servicio, que exige otra licencia. Ya no es Apache 2.0 como Large 3. Con un billón de parámetros, ejecutarlo en casa no es realista: lo práctico es la API (0,70 $ y 2,10 $ por millón de tokens) o el plan gratuito de Vibe, que Mistral describe como acceso limitado sin decir a qué modelos.",
+    "freePlan": {
+      "requiresSignup": "unverified",
+      "requiresCreditCard": "unverified",
+      "hasWatermark": "unverified",
+      "commercialUse": "partial",
+      "creditReset": "unknown",
+      "verifiedAt": "2026-12-08",
+      "summary": "Pesos abiertos con la Mistral Ecosystem Open-Weight License: uso comercial y no comercial permitido, salvo operar un negocio de modelo como servicio, que pide una licencia comercial aparte. Por API cuesta 0,70 $ por millón de tokens de entrada y 2,10 $ de salida. El plan gratuito de Mistral da acceso limitado a Vibe, sin decir qué modelos.",
+      "limits": [
+        "Pesos: Mistral Ecosystem Open-Weight License, una MIT modificada",
+        "Ofrecer el modelo como servicio exige una licencia comercial aparte con Mistral",
+        "Un billón de parámetros, 52.000 millones activos: no cabe en un equipo doméstico",
+        "Contexto de 1M de tokens; entrada de texto e imagen, salida de texto",
+        "API: 0,70 $/M de entrada · 0,07 $/M en caché · 2,10 $/M de salida",
+        "Plan gratuito de Mistral: acceso limitado a Vibe «including our latest models», sin decir cuáles"
+      ]
+    },
+    "access": {
+      "chat": "unverified",
+      "chatFree": "unverified",
+      "api": "yes",
+      "apiFree": "unverified",
+      "weights": "yes"
+    },
+    "capabilities": [
+      "text-generation",
+      "vision",
+      "reasoning",
+      "code-generation",
+      "tool-use",
+      "model-download",
+      "api"
+    ],
+    "startEffort": "signup",
+    "startEffortReason": "Por API, con una cuenta de Mistral; los pesos pesan un billón de parámetros y piden un clúster de GPU.",
+    "scores": {
+      "freeReal": 8,
+      "usefulness": 9,
+      "ease": 5,
+      "transparency": 8,
+      "creatorValue": 9
+    },
+    "sources": [
+      {
+        "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B",
+        "label": "Ficha oficial del modelo en Hugging Face",
+        "kind": "repo",
+        "publisher": "huggingface.co",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "url": "https://docs.mistral.ai/models/mistral-large-4-0",
+        "label": "Mistral Large 4 en la documentación de Mistral",
+        "kind": "docs",
+        "publisher": "docs.mistral.ai",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/",
+        "label": "Documentación oficial de modelos",
+        "kind": "docs",
+        "publisher": "mistral.ai",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "url": "https://mistral.ai/pricing",
+        "label": "Precios oficiales",
+        "kind": "pricing",
+        "publisher": "mistral.ai",
+        "checkedAt": "2026-12-08"
+      }
+    ],
+    "evidence": [
+      {
+        "checkedAt": "2026-12-08",
+        "scope": "weights",
+        "field": "capabilities",
+        "outcome": "stated",
+        "sourceUrl": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B",
+        "sourceKind": "repo",
+        "quote": "Mistral Large 4 is our largest and most capable model to date: a 1 trillion-parameter natively multimodal Mixture-of-Experts model with 49 billion active parameters per token (52 billion including embeddings and output layers) […] Mistral Large 4 unifies instruction following, reasoning, coding, and agentic workflows in a single set of weights. […] Multimodal input: accepts text and image input, with text output. […] Agentic: native function calling, JSON output, and strict JSON schema enforcement."
+      },
+      {
+        "checkedAt": "2026-12-08",
+        "scope": "weights",
+        "field": "freePlan.commercialUse",
+        "outcome": "stated",
+        "sourceUrl": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B",
+        "sourceKind": "repo",
+        "quote": "We release this model under the Mistral Ecosystem Open-Weight License: a modified version of the MIT license, for both commercial and non-commercial use — operating a Model-as-a-Service business requires a separate commercial license with Mistral."
+      },
+      {
+        "checkedAt": "2026-12-08",
+        "scope": "weights",
+        "field": "openSource",
+        "outcome": "stated",
+        "sourceUrl": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B",
+        "sourceKind": "repo",
+        "quote": "We release this model under the Mistral Ecosystem Open-Weight License: a modified version of the MIT license, for both commercial and non-commercial use — operating a Model-as-a-Service business requires a separate commercial license with Mistral."
+      },
+      {
+        "checkedAt": "2026-12-08",
+        "scope": "api",
+        "field": "freePlan.limits",
+        "outcome": "stated",
+        "sourceUrl": "https://docs.mistral.ai/models/mistral-large-4-0",
+        "sourceKind": "docs",
+        "quote": "Input (/M Tokens)$0.7 · Cached input (/M Tokens)$0.07 · Output (/M Tokens)$2.1 [Precio estándar en dólares de la ficha del modelo.]"
+      },
+      {
+        "checkedAt": "2026-12-08",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://mistral.ai/pricing",
+        "sourceKind": "pricing",
+        "lookedFor": "Si el plan gratuito o la API piden tarjeta. La página de precios no lo dice."
+      }
+    ],
+    "slug": "mistral-large-4",
+    "id": "tool_mistral-large-4",
+    "nextReviewAt": "2027-03-08",
+    "lastVerifiedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "auditNotes": "Ficha creada el 8 de diciembre de 2026, aprobada por Juan. Uso comercial «partial»: la licencia lo permite salvo para operar un negocio de modelo como servicio, que necesita licencia comercial aparte. No consta qué modelos incluye el plan gratuito de Vibe, así que el acceso gratuito por chat queda sin confirmar."
   },
   {
     "skillLevel": "beginner",

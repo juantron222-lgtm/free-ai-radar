@@ -1470,5 +1470,19 @@
     "luminancia": 222,
     "cobertura": 1,
     "placa": "ninguna"
+  },
+  "mistral-large-4": {
+    "ruta": "/logos/mistral-large.png",
+    "sourceUrl": "https://docs.mistral.ai/favicons/apple-touch-icon.png",
+    "sourceKind": "favicon",
+    "formatoOriginal": "png",
+    "descubiertoEn": "https://docs.mistral.ai/getting-started/models/models_overview/",
+    "ancho": 128,
+    "alto": 128,
+    "bytes": 943,
+    "obtenidoEl": "2026-09-16",
+    "luminancia": 200,
+    "cobertura": 1,
+    "placa": "ninguna"
   }
 }
