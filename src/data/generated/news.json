@@ -1,5 +1,117 @@
 [
   {
+    "id": "news-2026-12-08-ssh-poscuantico-hub",
+    "slug": "hugging-face-rota-las-claves-ssh-del-hub",
+    "title": "Hugging Face rota las claves SSH del Hub y añade firmas poscuánticas",
+    "author": "Redacción de Free AI Radar",
+    "summary": "Si subes modelos al Hub con un remoto git@hf.co, tu próximo pull o push va a pararse con un aviso de que la identidad del servidor ha cambiado. Hugging Face anunció el cambio de las claves de hf.co, ssh.hf.space y ssh.hf.jobs para el 9 de diciembre a las 09:00 UTC, y cada juego nuevo trae además una clave poscuántica. De paso dejan de aceptar firmas RSA con SHA-1 y claves DSA. Quien se conecta por HTTPS o con un token no tiene que hacer nada.",
+    "impact": "Lo que hay que hacer: borrar las tres entradas viejas de known_hosts y copiar las nuevas desde la página oficial, que publica las huellas para poder comprobarlas. Tus claves Ed25519, ECDSA y RSA siguen sirviendo. Y un detalle que corrigieron el mismo 9 de diciembre: con OpenSSH anterior a 10.6 no hay que añadir las líneas ssh-mldsa44-ed25519, porque dejan el fichero inservible. Las claves poscuánticas en tu cuenta son opcionales y piden OpenSSH 10.6 o posterior.",
+    "category": "programacion",
+    "eventType": "actualizacion",
+    "availability": "available",
+    "publishedAt": "2026-12-08",
+    "checkedAt": "2026-12-09",
+    "officialUrl": "https://huggingface.co/blog/ssh-post-quantum",
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/ssh-post-quantum",
+        "kind": "official",
+        "label": "Post-quantum SSH on the Hub",
+        "checkedAt": "2026-12-09",
+        "publisher": "huggingface.co/blog"
+      }
+    ],
+    "relatedTools": [],
+    "affectsFreePlan": "unverified",
+    "verification": "verified",
+    "status": "published",
+    "unconfirmed": [],
+    "frontPage": true,
+    "image": {
+      "file": "hugging-face-rota-las-claves-ssh-del-hub.webp",
+      "alt": "Una llave dorada con el cuerpo trenzado de latón y cristal tallado, sobre pizarra oscura, con dos llaves viejas y oxidadas al fondo.",
+      "kind": "ilustracion-ia",
+      "generator": "ChatGPT (OpenAI)"
+    }
+  },
+  {
+    "id": "news-2026-12-08-nano-banana-3",
+    "slug": "nano-banana-3-capas-y-fondo-transparente",
+    "title": "Nano Banana 3 llega a Gemini: separa la imagen en capas y hace transparente el fondo",
+    "author": "Redacción de Free AI Radar",
+    "summary": "Google ha lanzado Nano Banana 3, su nuevo modelo de imagen, y lo que cambia no es tanto la calidad como el control. Señalas un objeto con un toque, un garabato o describiéndolo, y lo editas sin que se mueva el resto de la escena. Una imagen plana se puede partir en capas —fondo, objetos y texto—, y el modelo rellena lo que estaba oculto detrás de cada pieza. También hace fondos transparentes para pegatinas e iconos, recolorea con códigos hexadecimales y cambia una tipografía por su nombre. Sale en 1K y 2K, ampliable a 4K y 8K.",
+    "impact": "Para quien no paga, Google dice que «todos los usuarios de Gemini mayores de 18 años tienen acceso», con límites que dependen de la suscripción: cuatro imágenes a la vez, diez con AI Pro o Ultra. No dice cuántas imágenes al día entran sin pagar, ni qué funciones faltan en cada sitio, y avisa de que «la disponibilidad y las funciones concretas variarán según el producto». Todo lo que genera lleva marca de agua SynthID y credenciales C2PA, así que se puede comprobar de dónde salió una imagen.",
+    "category": "imagen",
+    "eventType": "lanzamiento",
+    "availability": "available",
+    "publishedAt": "2026-12-08",
+    "checkedAt": "2026-12-09",
+    "officialUrl": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "sources": [
+      {
+        "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+        "kind": "official",
+        "label": "Nano Banana 3 brings precise creative control to your images",
+        "checkedAt": "2026-12-09",
+        "publisher": "deepmind.google"
+      },
+      {
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+        "kind": "official",
+        "label": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+        "checkedAt": "2026-12-09",
+        "publisher": "blog.google"
+      }
+    ],
+    "relatedTools": [],
+    "affectsFreePlan": "yes",
+    "verification": "verified",
+    "status": "published",
+    "unconfirmed": [],
+    "frontPage": true,
+    "image": {
+      "file": "nano-banana-3-capas-y-fondo-transparente.webp",
+      "alt": "Un jarrón de cerámica con una flor, separado en tres láminas de cristal que flotan a distinta profundidad bajo una luz cálida.",
+      "kind": "ilustracion-ia",
+      "generator": "ChatGPT (OpenAI)"
+    }
+  },
+  {
+    "id": "news-2026-12-08-nemesiis-net",
+    "slug": "nemesiis-fallo-en-net-encontrado-con-ia",
+    "title": "NemesIIS: un fallo en .NET encontrado con IA, y Microsoft ya tiene parche",
+    "author": "Redacción de Free AI Radar",
+    "summary": "Un investigador de Searchlight Cyber encontró con Codex y los modelos Daybreak de OpenAI una cadena de errores de lógica en código de .NET que comparten Microsoft Exchange Server y SharePoint Server. En el Exchange que probaron, un atacante podía ejecutar código sin identificarse; en el SharePoint hacía falta una cuenta con permiso para editar contenido. Lo comunicaron a Microsoft junto con la empresa y avisaron a la agencia estadounidense CISA.",
+    "impact": "Microsoft ya ha publicado la actualización de seguridad, y según OpenAI indica que el fallo «va más allá de Exchange y SharePoint»: si administras equipos Windows, toca mirar dónde hay versiones afectadas de .NET Framework y parchear. Lo que esto cuenta del año que viene lo dice OpenAI sin rodeos: esperan que estos hallazgos sean cada vez más frecuentes porque la IA permite repasar décadas de código, y «los atacantes tendrán cada vez más acceso a estas capacidades».",
+    "category": "privacidad-licencias",
+    "eventType": "anuncio",
+    "availability": "announced",
+    "publishedAt": "2026-12-08",
+    "checkedAt": "2026-12-09",
+    "officialUrl": "https://openai.com/index/vulnerability-response-with-ai",
+    "sources": [
+      {
+        "url": "https://openai.com/index/vulnerability-response-with-ai",
+        "kind": "official",
+        "label": "Scaling a coordinated response to critical vulnerabilities",
+        "checkedAt": "2026-12-09",
+        "publisher": "openai.com"
+      }
+    ],
+    "relatedTools": [],
+    "affectsFreePlan": "unverified",
+    "verification": "verified",
+    "status": "published",
+    "unconfirmed": [],
+    "frontPage": true,
+    "image": {
+      "file": "nemesiis-fallo-en-net-encontrado-con-ia.webp",
+      "alt": "Dos edificios de piedra sobre un mismo basamento, con una grieta que recorre la base y sube por las dos fachadas, abierta en una y fina en la otra.",
+      "kind": "ilustracion-ia",
+      "generator": "ChatGPT (OpenAI)"
+    }
+  },
+  {
     "id": "news-2026-12-07-cohere-transcribe-2",
     "slug": "cohere-transcribe-2-apache-2-y-nano",
     "title": "Cohere publica Transcribe 2 y Transcribe 2 Nano con Apache 2.0: transcripción que incluye el español y se puede bajar y correr en casa",
@@ -212,6 +324,48 @@
     "image": {
       "file": "flux-3-1-image-edicion-con-mascara.webp",
       "alt": "Una única pincelada ancha de cobre fundido, brillante y con textura, barre en horizontal una superficie azul oscuro mate que queda intacta alrededor.",
+      "kind": "ilustracion-ia",
+      "generator": "ChatGPT (OpenAI)"
+    }
+  },
+  {
+    "id": "news-2026-12-03-molmo-3",
+    "slug": "molmo-3-pesos-datos-y-codigo-abiertos",
+    "title": "Molmo 3: pesos, datos y código abiertos, con letra pequeña en la licencia",
+    "author": "Redacción de Free AI Radar",
+    "summary": "Ai2 ha publicado Molmo 3, una familia de modelos de visión y lenguaje en dos tamaños, 4B y 8B, con los pesos, los datos de entrenamiento y el código. Lo que persigue es algo que a los modelos de imagen se les da mal: entender el espacio. Estima a qué distancia está un objeto, hacia dónde mira una superficie y reconoce el mismo punto visto desde otra cámara, incluso cuando queda tapado. Con fotos de una tetera señala por dónde agarrarla y hacia dónde moverla.",
+    "impact": "Para quien quiera usarlo conviene leer la ficha del modelo, no solo el anuncio: la licencia es Apache 2.0, pero Ai2 añade que está pensado «para uso de investigación y educación» y que se entrenó «con conjuntos de datos de terceros limitados a investigación académica y no comercial», y remite a revisar esas fuentes. Las comparaciones con Gemini 4 Argon y GPT-6 Astra son las de Ai2, en pruebas de profundidad y orientación que ellos mismos eligieron.",
+    "category": "local-open-source",
+    "eventType": "lanzamiento",
+    "availability": "available",
+    "publishedAt": "2026-12-03",
+    "checkedAt": "2026-12-09",
+    "officialUrl": "https://huggingface.co/blog/allenai/molmo3",
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/allenai/molmo3",
+        "kind": "official",
+        "label": "Molmo 3",
+        "checkedAt": "2026-12-09",
+        "publisher": "huggingface.co/blog"
+      },
+      {
+        "url": "https://huggingface.co/allenai/Molmo3-8B",
+        "kind": "model-card",
+        "label": "allenai/Molmo3-8B",
+        "checkedAt": "2026-12-09",
+        "publisher": "huggingface.co/allenai"
+      }
+    ],
+    "relatedTools": [],
+    "affectsFreePlan": "unverified",
+    "verification": "verified",
+    "status": "published",
+    "unconfirmed": [],
+    "frontPage": true,
+    "image": {
+      "file": "molmo-3-pesos-datos-y-codigo-abiertos.webp",
+      "alt": "Una tetera de cerámica sobre una mesa de madera, recorrida por una red de luz que marca su volumen, con dos teteras fantasma detrás vistas desde otros ángulos.",
       "kind": "ilustracion-ia",
       "generator": "ChatGPT (OpenAI)"
     }
