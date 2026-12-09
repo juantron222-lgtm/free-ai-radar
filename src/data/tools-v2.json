@@ -6377,14 +6377,14 @@
       "includedCapabilities": [
         {
           "capability": "text-to-image",
-          "condition": "con Nano Banana; Nano Banana 2.1 es de pago",
+          "condition": "con límites; el modelo de imagen depende del plan y Google no dice cuál usa el gratuito",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-12-08",
+            "checkedAt": "2026-12-09",
             "scope": "product",
-            "sourceUrl": "https://gemini.google/overview/image-generation/",
-            "sourceKind": "official",
-            "quote": "Dales vida a tus ideas más atrevidas con la velocidad y la calidad que necesitas con Nano Banana. Disponible sin coste económico. Cambia a un plan superior de IA de Google para acceder a Nano Banana 2.1, nuestro modelo de imagen más avanzado con calidad, razonamiento y diseño visual mejorados."
+            "sourceUrl": "https://gemini.google/subscriptions/",
+            "sourceKind": "pricing",
+            "quote": "Sin coste · Recibe ayuda en tu día a día de la IA de Google con tus tareas del trabajo, los estudios o la casa. · €0  EUR/mes con una cuenta de Google · Empezar · Aplicación Gemini · Tu asistente de IA personal, proactivo y avanzado · Auto model selection · Generación y edición de imágenes"
           }
         },
         {
@@ -6574,7 +6574,7 @@
     "detectedAt": "2023-12-06",
     "lastVerifiedAt": "2026-11-20",
     "updatedAt": "2026-11-20",
-    "auditNotes": "Entra en /agentes por `secondaryCategories`, no por su `kind`: es un asistente con un modo de investigación documentado, no un agente de propósito general. La cifra del límite diario no se publica; la cadencia sí. Plataformas ampliadas el 13 de septiembre de 2026 con fuentes oficiales: aplicación de escritorio para Windows y macOS (gemini.google/desktop) y aplicación móvil para Android e iOS (ayuda de Google). Sólo la de Windows es posterior a la verificación anterior (10 de septiembre de 2026); no se anota en el changelog porque el del catálogo está congelado por decisión de producto, y el lanzamiento consta en la noticia gemini-app-windows, enlazada a esta ficha. La de macOS ya figura en las notas de versión del 29 de julio, y las fuentes consultadas no fechan las móviles. «extension» procede de los datos originales y ninguna fuente consultada la confirma ni la descarta: queda pendiente. Precio de Google AI Plus comprobado el 13 de septiembre, sin cambios: 4,99 €/mes.",
+    "auditNotes": "Entra en /agentes por `secondaryCategories`, no por su `kind`: es un asistente con un modo de investigación documentado, no un agente de propósito general. La cifra del límite diario no se publica; la cadencia sí. Plataformas ampliadas el 13 de septiembre de 2026 con fuentes oficiales: aplicación de escritorio para Windows y macOS (gemini.google/desktop) y aplicación móvil para Android e iOS (ayuda de Google). Sólo la de Windows es posterior a la verificación anterior (10 de septiembre de 2026); no se anota en el changelog porque el del catálogo está congelado por decisión de producto, y el lanzamiento consta en la noticia gemini-app-windows, enlazada a esta ficha. La de macOS ya figura en las notas de versión del 29 de julio, y las fuentes consultadas no fechan las móviles. «extension» procede de los datos originales y ninguna fuente consultada la confirma ni la descarta: queda pendiente. Precio de Google AI Plus comprobado el 13 de septiembre, sin cambios: 4,99 €/mes. Revisada el 9 de diciembre de 2026: la página de generación de imágenes presenta Nano Banana 3 y ya no dice qué modelo es gratis («El modelo de imagen y las funciones varían; puede que se necesite una suscripción»); la inclusión en el plan gratuito se cita ahora de la página de planes.",
     "startEffort": "signup",
     "capabilities": [
       "text-to-image",
@@ -7099,11 +7099,11 @@
         "checkedAt": "2026-08-13"
       },
       {
-        "url": "https://docs.x.ai/docs/overview",
+        "url": "https://docs.grok.com/overview",
         "label": "Documentación oficial de xAI",
         "kind": "docs",
-        "publisher": "x.ai",
-        "checkedAt": "2026-08-13"
+        "publisher": "docs.grok.com",
+        "checkedAt": "2026-12-09"
       },
       {
         "url": "https://x.ai/news/x-subscription",
@@ -7165,10 +7165,10 @@
       {
         "field": "capabilities",
         "outcome": "stated",
-        "sourceUrl": "https://docs.x.ai/docs/overview",
+        "sourceUrl": "https://docs.grok.com/overview",
         "sourceKind": "docs",
-        "checkedAt": "2026-08-12",
-        "quote": "Imagine Overview Image Generation Image Editing Multi-Image Editing Video Generation Image-to-Video Reference-to-Video",
+        "checkedAt": "2026-12-09",
+        "quote": "Image & Video · Overview · Image Generation · Image Editing · Multi-Image Editing · Image Prompting Guide · Video Generation · Video Overview · New · Image-to-Video · Reference-to-Video · Video Editing · Video Extension [Índice de la documentación; docs.x.ai redirige a docs.grok.com.]",
         "scope": "cloud"
       },
       {
@@ -8139,8 +8139,8 @@
         "outcome": "stated",
         "sourceUrl": "https://ideogram.ai/pricing",
         "sourceKind": "pricing",
-        "checkedAt": "2026-08-13",
-        "quote": "Editing — Canvas · Remix · Style · Style reference · Character reference · Magic Fill · Extend · Upscale · Background removal",
+        "checkedAt": "2026-12-09",
+        "quote": "AI image generator Create images from a text description. […] AI character generator Keep one character consistent across images. […] AI photo editor Edit a photo by describing the change. […] Precise Edit Change one area and keep the rest. […] Background remover Cut out a subject in one click. […] Upscaler Raise resolution and sharpen detail.",
         "scope": "cloud"
       },
       {
@@ -8180,13 +8180,13 @@
         "lookedFor": "Si el alta o el plan gratuito piden tarjeta. La página de alta describe el registro con Google, Apple, Microsoft o correo y el paso «Skip for now to stay on the free plan» sin mencionar tarjeta; la de precios y la de compra de créditos sólo la piden para pagar un plan o comprar créditos."
       },
       {
-        "checkedAt": "2026-11-19",
+        "checkedAt": "2026-12-09",
         "field": "freePlan.excludedCapabilities",
         "outcome": "stated",
         "sourceUrl": "https://docs.ideogram.ai/edit/upscale",
         "sourceKind": "docs",
         "scope": "product",
-        "quote": "[Tabla: Upscale app · Studio layer · Upscale & download] The Upscale app needs a paid plan or bought credits. The other two need a paid plan. Without a plan, buy credits and use the Upscale app."
+        "quote": "[Tabla: Upscale app · Studio layer · Upscale & download] The Upscale app accepts pay-as-you-go credits or a subscription. The other two options need a subscription. For pay-as-you-go access, buy credits and use the Upscale app."
       },
       {
         "checkedAt": "2026-12-05",
@@ -8653,7 +8653,6 @@
       "text-to-video",
       "image-to-video",
       "video-extend",
-      "video-upscaling",
       "text-to-image"
     ],
     "startEffort": "signup",
@@ -8692,6 +8691,13 @@
         "kind": "docs",
         "publisher": "kling.ai",
         "checkedAt": "2026-11-19"
+      },
+      {
+        "url": "https://kling.ai/dev/pricing",
+        "label": "Precios de la API de Kling",
+        "kind": "pricing",
+        "publisher": "kling.ai",
+        "checkedAt": "2026-12-09"
       }
     ],
     "evidence": [
@@ -8707,11 +8713,11 @@
       {
         "field": "capabilities",
         "outcome": "stated",
-        "sourceUrl": "https://app.klingai.com/global/membership/membership-plan",
+        "sourceUrl": "https://kling.ai/dev/pricing",
         "sourceKind": "pricing",
-        "checkedAt": "2026-08-15",
-        "quote": "Premium Features — 1080p Video Generation · Video Extension for multiple times, up to a maximum of 3 minutes · Image upscaling · Brand watermark removal",
-        "scope": "cloud"
+        "checkedAt": "2026-12-09",
+        "quote": "Flexible Prepaid Packages — Full Video Capabilities Included · Supports Text-to-Video, Image-to-Video, Multi-image-to-Video, Multi-element Video Editing, Video Extension, Avatar, Lip Sync, Video Effects, Text-to-Audio, and Video-to-Audio [Página de precios de la API; la de herramientas de la app pide iniciar sesión.]",
+        "scope": "api"
       },
       {
         "checkedAt": "2026-11-19",
@@ -8752,7 +8758,7 @@
         "quote": "Monthly Free Credits for Non-Subscribers: Claimed upon login each month and valid for 31 days. [Respuesta a «How long are Credits valid?», en las preguntas frecuentes de la página, que hay que desplegar.]"
       }
     ],
-    "auditNotes": "`hasWatermark` queda sin confirmar a propósito: que «Brand watermark removal» figure entre las características de pago sugiere que el gratuito la lleva, pero la tabla no lo afirma del plan Basic y sugerir no es afirmar. `commercialUse: no` sí es explícito.",
+    "auditNotes": "`hasWatermark` queda sin confirmar a propósito: que «Brand watermark removal» figure entre las características de pago sugiere que el gratuito la lleva, pero la tabla no lo afirma del plan Basic y sugerir no es afirmar. `commercialUse: no` sí es explícito. Revisada el 9 de diciembre de 2026: se quita «escalado de vídeo», que nunca tuvo respaldo (la cita antigua decía «Image upscaling», que es de imagen). Las capacidades de vídeo se citan ahora de la página de precios de la API.",
     "nextReviewAt": "2027-01-18",
     "lastVerifiedAt": "2026-11-19",
     "updatedAt": "2026-11-19",
@@ -9262,6 +9268,7 @@
         "Creaciones públicas: la generación privada es de pago",
         "Ajustes de calidad básicos",
         "1 colección personal",
+        "Lo que generas con los tokens gratis es de Leonardo, que te da una licencia perpetua para usarlo, también con fines comerciales; con tokens de pago es tuyo",
         "Plan de pago más barato: Essential, 12 $/mes"
       ],
       "requiresSignup": "yes",
@@ -9277,11 +9284,11 @@
           "condition": "150 Fast Tokens al día",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-11-22",
+            "checkedAt": "2026-12-09",
             "scope": "cloud",
-            "sourceUrl": "https://intercom.help/leonardo-ai/en/articles/8044018-commercial-usage",
-            "sourceKind": "help",
-            "quote": "As a free plan user, Jason wants to create a design for his T-shirt business. Jason can use free tools such as the AI Generations tool to create new concepts. […] Jason can click on another image on the public feed for his concept and Remix, Upscale, Create Video or Use as Guide to create more imagery."
+            "sourceUrl": "https://leonardo.ai/pricing/",
+            "sourceKind": "pricing",
+            "quote": "FREE · ESSENTIAL · PREMIUM · ULTIMATE · Image Generation · ✓ · ✓ · Unlimited relaxed* · Unlimited relaxed* · Video Generation · ✓ · ✓ · ✓ · Unlimited relaxed* [Columnas: Free · Essential · Premium · Ultimate.]"
           }
         },
         {
@@ -9289,11 +9296,11 @@
           "condition": "150 Fast Tokens al día",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-11-22",
+            "checkedAt": "2026-12-09",
             "scope": "cloud",
-            "sourceUrl": "https://intercom.help/leonardo-ai/en/articles/8044018-commercial-usage",
-            "sourceKind": "help",
-            "quote": "As a free plan user, Jason wants to create a design for his T-shirt business. Jason can use free tools such as the AI Generations tool to create new concepts. […] Jason can click on another image on the public feed for his concept and Remix, Upscale, Create Video or Use as Guide to create more imagery."
+            "sourceUrl": "https://leonardo.ai/pricing/",
+            "sourceKind": "pricing",
+            "quote": "FREE · ESSENTIAL · PREMIUM · ULTIMATE · Image Generation · ✓ · ✓ · Unlimited relaxed* · Unlimited relaxed* · Video Generation · ✓ · ✓ · ✓ · Unlimited relaxed* […] Image Guidance Reference Limit · Limited · 6 · 6 · 6 [Columnas: Free · Essential · Premium · Ultimate.]"
           }
         },
         {
@@ -9313,11 +9320,11 @@
           "condition": "150 Fast Tokens al día",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-11-22",
+            "checkedAt": "2026-12-09",
             "scope": "cloud",
-            "sourceUrl": "https://intercom.help/leonardo-ai/en/articles/8044018-commercial-usage",
-            "sourceKind": "help",
-            "quote": "As a free plan user, Jason wants to create a design for his T-shirt business. Jason can use free tools such as the AI Generations tool to create new concepts. […] Jason can click on another image on the public feed for his concept and Remix, Upscale, Create Video or Use as Guide to create more imagery."
+            "sourceUrl": "https://leonardo.ai/pricing/",
+            "sourceKind": "pricing",
+            "quote": "FREE · ESSENTIAL · PREMIUM · ULTIMATE · Image Generation · ✓ · ✓ · Unlimited relaxed* · Unlimited relaxed* · Video Generation · ✓ · ✓ · ✓ · Unlimited relaxed* [Columnas: Free · Essential · Premium · Ultimate.]"
           }
         }
       ]
@@ -9352,11 +9359,11 @@
         "checkedAt": "2026-11-22"
       },
       {
-        "url": "https://intercom.help/leonardo-ai/en/articles/8044018-commercial-usage",
+        "url": "https://intercom.help/leonardo-ai/en/articles/8044018-commercial-use-and-ownership",
         "label": "Uso comercial (centro de ayuda oficial)",
         "kind": "docs",
         "publisher": "intercom.help",
-        "checkedAt": "2026-11-22"
+        "checkedAt": "2026-12-09"
       },
       {
         "url": "https://intercom.help/leonardo-ai/en/articles/8093145-how-to-use-canvas-editor-tool",
@@ -9420,7 +9427,7 @@
     "detectedAt": "2023-06-15",
     "lastVerifiedAt": "2026-11-22",
     "updatedAt": "2026-11-22",
-    "auditNotes": "El uso comercial es yes para todos los planes, pero en el gratuito las creaciones son públicas y remezclables: la diferencia está en los límites, no en el permiso. Marca de agua y tarjeta siguen sin constar en ninguna página oficial.",
+    "auditNotes": "El uso comercial es yes para todos los planes, pero en el gratuito las creaciones son públicas y remezclables: la diferencia está en los límites, no en el permiso. Marca de agua y tarjeta siguen sin constar en ninguna página oficial. Revisada el 9 de diciembre de 2026: el centro de ayuda reescribió el artículo de uso comercial. Sigue permitido en el plan gratuito, y ahora aclara que Leonardo es dueña de lo generado con tokens gratis y te da licencia.",
     "startEffort": "signup",
     "capabilities": [
       "text-to-image",
@@ -9434,13 +9441,13 @@
     ],
     "evidence": [
       {
-        "checkedAt": "2026-11-22",
+        "checkedAt": "2026-12-09",
         "scope": "cloud",
         "field": "freePlan.commercialUse",
         "outcome": "stated",
-        "sourceUrl": "https://intercom.help/leonardo-ai/en/articles/8044018-commercial-usage",
+        "sourceUrl": "https://intercom.help/leonardo-ai/en/articles/8044018-commercial-use-and-ownership",
         "sourceKind": "help",
-        "quote": "As a free plan user, Jason wants to create a design for his T-shirt business. […] In both examples, Jason and Jane can download their own generations for commercial usage. However, Jason might also have his designs used by others too, due to his images being public."
+        "quote": "Can I use my generations commercially? · Yes, on every plan, including Free. […] Free Generations. A generation is free if you make it using only free daily tokens, without an active paid subscription. As between you and Leonardo.Ai, Leonardo.Ai owns Free Generations. You get a perpetual, worldwide, royalty-free licence to use, reproduce, modify and distribute them for any lawful purpose, including commercial purposes."
       },
       {
         "field": "capabilities",
@@ -10327,7 +10334,7 @@
     ],
     "evidence": [
       {
-        "checkedAt": "2026-11-20",
+        "checkedAt": "2026-12-09",
         "scope": "product",
         "field": "freePlan.limits",
         "outcome": "stated",
@@ -10338,10 +10345,10 @@
       {
         "field": "capabilities",
         "outcome": "stated",
-        "sourceUrl": "https://lumalabs.ai/",
-        "sourceKind": "official",
-        "checkedAt": "2026-08-15",
-        "quote": "Luma FAQs — Can I edit existing images or videos? · Can I create videos from images? · Can I add voiceovers and audio? · Does Luma Agents support lip sync?",
+        "sourceUrl": "https://lumalabs.ai/pricing",
+        "sourceKind": "pricing",
+        "checkedAt": "2026-12-09",
+        "quote": "Cost Per Video Generation · Model · Action · Resolution · Audio · Cost · Ray3.2 […] Text-to-Video · Image-to-Video · 360p · - · 20 credits/5 sec […] Video-to-Video · 360p · - · 36 credits/sec […] Modify · 720p · - · 39 credits/sec […] Sync Lipsync 3 · Lip Sync · - · - · 45 credits/sec",
         "scope": "cloud"
       }
     ],
@@ -15592,11 +15599,11 @@
           "condition": "100 tareas al mes, Zaps de dos pasos",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-12-05",
+            "checkedAt": "2026-12-09",
             "scope": "product",
             "sourceUrl": "https://zapier.com/pricing",
             "sourceKind": "pricing",
-            "quote": "Free · Free forever · $0 · /month · 100 tasks · Free features: ·  · Next Gen ZapsBETA  · Zapier MCP  · Zapier SDKBETA  · Two-step Zaps"
+            "quote": "Free · Free forever · $0 · /month · 100 tasks · Free features: · Next Gen ZapsBETA · Zapier MCP · Zapier SDKBETA · Two-step Zaps"
           }
         }
       ]
@@ -15640,13 +15647,13 @@
     ],
     "evidence": [
       {
-        "checkedAt": "2026-12-05",
+        "checkedAt": "2026-12-09",
         "scope": "product",
         "field": "freePlan.limits",
         "outcome": "stated",
         "sourceUrl": "https://zapier.com/pricing",
         "sourceKind": "pricing",
-        "quote": "Free · Free forever · $0 · /month · 100 tasks · Free features: ·  · Next Gen ZapsBETA  · Zapier MCP  · Zapier SDKBETA  · Two-step Zaps […] Teach, talk to, and direct AI-powered bots. Equip your Agents with company knowledge and have them do work across 10,000+ apps. All plans include basic access, with premium add-ons available for purchase. [Tabla «AI products», fila «Zapier Agents»: marca de incluido en Free, Professional, Team y Enterprise; comprobado el 5-12-2026.]"
+        "quote": "Free · Free forever · $0 · /month · 100 tasks · Free features: · Next Gen ZapsBETA · Zapier MCP · Zapier SDKBETA · Two-step Zaps […] Teach, talk to, and direct AI-powered bots. Equip your Agents with company knowledge and have them do work across 10,000+ apps. All plans include basic access, with premium add-ons available for purchase. [Tabla «AI products», fila «Zapier Agents»: marca de incluido en Free, Professional, Team y Enterprise; comprobado el 5-12-2026.]"
       },
       {
         "field": "capabilities",
@@ -16128,11 +16135,11 @@
       "commercialUse": "yes",
       "creditReset": "unknown",
       "verifiedAt": "2026-12-05",
-      "summary": "Plan Free a 0 € para una persona: editor, más de 1,6 millones de plantillas, 5 GB de almacenamiento y una cuota limitada de IA «para probar» sus herramientas, sin cifra ni periodo publicados. Pro cuesta 110 € al año.",
+      "summary": "Plan Free a 0 € para una persona: editor, más de 1,6 millones de plantillas y 4,7 millones de elementos, y una cuota limitada de IA «para probar» sus herramientas, sin cifra ni periodo publicados. Pro cuesta 110 € al año.",
       "limits": [
         "Cuota limitada de IA «para probar» sus herramientas; Canva no publica cuántos usos son ni cada cuánto se renueva",
         "Quitar fondos, Edición Mágica, Expansión Mágica y Captura Mágica: no incluidos en Gratis",
-        "1,6 millones de plantillas gratuitas y 5 GB de almacenamiento",
+        "1,6 millones de plantillas y 4,7 millones de elementos",
         "1 kit de marca, sólo 3 colores",
         "Plan de pago más barato: Pro, 110 € al año"
       ],
@@ -16194,13 +16201,13 @@
     ],
     "evidence": [
       {
-        "checkedAt": "2026-11-02",
+        "checkedAt": "2026-12-09",
         "field": "freePlan.limits",
         "outcome": "stated",
         "scope": "product",
         "sourceUrl": "https://www.canva.com/pricing/",
         "sourceKind": "pricing",
-        "quote": "Free · € · 0 · /year for one person · 1.6M+ templates to start fast · 1 Brand Kit (3 colors only) · 5GB of cloud storage · AI usage · Limited access to Standard and Premium AI^"
+        "quote": "Free · Design anything and bring your ideas to life. No cost, just creativity. · € · 0 · /month for one person · Get started · Includes: · 1.6M+ templates and 4.7M+ elements to start fast · Easy-to-use editor with 1000+ design types · 1 Brand Kit (maximum of 3 colors only) · Limited AI allowance^"
       },
       {
         "field": "freePlan.commercialUse",
@@ -16252,7 +16259,7 @@
     "nextReviewAt": "2026-12-23",
     "lastVerifiedAt": "2026-12-05",
     "updatedAt": "2026-11-02",
-    "auditNotes": "Cambio del 5 de diciembre de 2026, aprobado por Juan: la renovación pasa de «mensual» a «sin comprobar», porque la página de precios ya no atribuye un periodo a la cuota del plan gratuito."
+    "auditNotes": "Cambio del 5 de diciembre de 2026, aprobado por Juan: la renovación pasa de «mensual» a «sin comprobar», porque la página de precios ya no atribuye un periodo a la cuota del plan gratuito. Revisada el 9 de diciembre de 2026: la lista del plan gratuito ya no menciona los 5 GB de almacenamiento, así que la ficha deja de darlos."
   },
   {
     "secondaryCategories": [],
