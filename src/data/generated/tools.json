@@ -776,33 +776,33 @@
     ],
     "freeModel": "freemium",
     "freePlan": {
-      "summary": "Plan gratuito «free forever», sin tarjeta: un millón de tokens al mes con un tope de 300.000 tokens al día. Las webs que publicas llevan la marca de Bolt. El plan de pago más barato es Pro, 25 $ al mes con facturación mensual (18 $ con pago anual).",
+      "summary": "Plan gratuito con un millón de tokens al mes y un tope de 300.000 tokens al día, que Bolt calcula en unas tres peticiones. Incluye proyectos públicos y privados, hasta 3 colaboradores, bases de datos y alojamiento web con capacidad limitada, sin dominio propio ni marca personalizada. La página ya no dice si pide tarjeta. El plan de pago más barato es Pro, 25 $ al mes con facturación mensual (18 $ con pago anual).",
       "limits": [
         "1 millón de tokens al mes",
-        "Tope diario de 300.000 tokens",
-        "Proyectos públicos y privados",
-        "Las webs que publicas llevan la marca de Bolt",
-        "Alojamiento web y bases de datos ilimitadas",
+        "Tope diario de 300.000 tokens (unas 3 peticiones, según Bolt)",
+        "Proyectos públicos y privados, hasta 3 colaboradores",
+        "Alojamiento web con capacidad limitada y bases de datos ilimitadas; sin dominio propio ni marca personalizada",
+        "La página ya no dice si pide tarjeta",
         "Plan de pago más barato: Pro, 25 $/mes (18 $/mes con pago anual)"
       ],
       "requiresSignup": "yes",
-      "requiresCreditCard": "no",
+      "requiresCreditCard": "unverified",
       "hasWatermark": "unverified",
       "commercialUse": "yes",
       "creditsAmount": "1M tokens/mes",
       "creditReset": "daily",
-      "verifiedAt": "2026-11-22",
+      "verifiedAt": "2026-12-09",
       "includedCapabilities": [
         {
           "capability": "code-generation",
-          "condition": "1 millón de tokens al mes, con límites diarios sin cifra publicada",
+          "condition": "1 millón de tokens al mes, con un tope de 300.000 al día (unas 3 peticiones)",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-11-22",
+            "checkedAt": "2026-12-09",
             "scope": "product",
             "sourceUrl": "https://bolt.new/pricing",
             "sourceKind": "pricing",
-            "quote": "Free · $0 · /month · Free forever, no card required · Try Bolt with daily limits. No credit card. · 300K tokens daily limit · 1M tokens per month · Public and private projects · Bolt branding on websites · Unlimited databases · Website hosting"
+            "quote": "Free · $0 · / month · Build for free with usage and hosting limits. · Start free · 1M tokens/month · 300K daily token limit (~3 prompts) · Public and private projects · Up to 3 collaborators · Unlimited databases · Website hosting · Not included: · Custom domains · Not included: · Limited hosting capacity · Not included: · Custom branding"
           }
         }
       ]
@@ -874,6 +874,12 @@
         "kind": "other",
         "summary": "La página de precios deja de dar la cifra del límite diario («300K tokens daily limit»; ahora sólo dice «daily limits») y de listar el límite de subida de 10 MB y las 333.000 peticiones web. Mantiene el millón de tokens al mes y ahora dice «Free forever, no card required». Bolt no publica la fecha del cambio: el 17 de octubre de 2026 aún figuraba la cifra diaria.",
         "sourceUrl": "https://bolt.new/pricing"
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "other",
+        "sourceUrl": "https://bolt.new/pricing",
+        "summary": "La página de precios deja de decir que el plan gratuito es «free forever» y que no pide tarjeta. Ahora cifra el tope diario en unas 3 peticiones y limita el plan gratuito a 3 colaboradores. Lo vimos el 9 de diciembre de 2026."
       }
     ],
     "affiliation": {
@@ -885,7 +891,7 @@
     },
     "status": "published",
     "detectedAt": "2024-06-01",
-    "lastVerifiedAt": "2026-11-22",
+    "lastVerifiedAt": "2026-12-09",
     "updatedAt": "2026-11-22",
     "startEffort": "signup",
     "capabilities": [
@@ -893,22 +899,22 @@
     ],
     "evidence": [
       {
-        "checkedAt": "2026-11-22",
+        "checkedAt": "2026-12-09",
         "scope": "product",
         "field": "freePlan.limits",
         "outcome": "stated",
         "sourceUrl": "https://bolt.new/pricing",
         "sourceKind": "pricing",
-        "quote": "Free · $0 · /month · Free forever, no card required · Try Bolt with daily limits. No credit card. · 300K tokens daily limit · 1M tokens per month · Public and private projects · Bolt branding on websites · Unlimited databases · Website hosting"
+        "quote": "Free · $0 · / month · Build for free with usage and hosting limits. · Start free · 1M tokens/month · 300K daily token limit (~3 prompts) · Public and private projects · Up to 3 collaborators · Unlimited databases · Website hosting · Not included: · Custom domains · Not included: · Limited hosting capacity · Not included: · Custom branding"
       },
       {
-        "checkedAt": "2026-11-22",
-        "scope": "product",
         "field": "freePlan.requiresCreditCard",
-        "outcome": "stated",
+        "outcome": "not_published",
         "sourceUrl": "https://bolt.new/pricing",
         "sourceKind": "pricing",
-        "quote": "Free forever, no card required · Try Bolt with daily limits. No credit card."
+        "scope": "product",
+        "checkedAt": "2026-12-09",
+        "lookedFor": "Si el plan gratuito pide tarjeta. Hasta el 8 de diciembre de 2026 la página decía «Free forever, no card required»; el 9 ya no lo dice ni en el plan gratuito ni en el resto de la página."
       },
       {
         "checkedAt": "2026-11-22",
@@ -923,7 +929,8 @@
     "startEffortReason": "Se describe lo que quieres en el navegador; no hace falta instalar nada.",
     "licences": {},
     "access": {},
-    "productType": "app-builder"
+    "productType": "app-builder",
+    "auditNotes": "Cambio del 9 de diciembre de 2026, aprobado por Juan: la tarjeta pasa a «sin comprobar» porque la página ya no dice «no card required»."
   },
   {
     "secondaryCategories": [],
@@ -3604,6 +3611,12 @@
         "kind": "free_plan_reduced",
         "sourceUrl": "https://www.comfy.org/pricing",
         "summary": "Las cinco ejecuciones gratis pasan a ser sólo para los usuarios nuevos que se registran con Google, y cada una queda limitada a 10 minutos. Lo vimos el 8 de diciembre; Comfy no publica desde cuándo."
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "free_plan_reduced",
+        "sourceUrl": "https://www.comfy.org/pricing",
+        "summary": "La página del plan gratuito deja de mencionar los créditos gratis para Comfy Agent; quedan las cinco ejecuciones de prueba. Lo vimos el 9 de diciembre de 2026."
       }
     ],
     "affiliation": {
@@ -3624,12 +3637,11 @@
     "pricingUrl": "https://www.comfy.org/pricing",
     "freeModel": "credits",
     "freePlan": {
-      "summary": "Cinco ejecuciones gratuitas en el plan Standard de Comfy Cloud, con un máximo de 10 minutos por flujo, y créditos gratis para Comfy Agent, sólo para usuarios nuevos que se registran con Google. Se dan una vez: después de las cinco, hace falta un plan de pago. La página no dice si pide tarjeta.",
+      "summary": "Una prueba gratuita de cinco ejecuciones en Comfy Cloud, con un máximo de 10 minutos por flujo, sólo para usuarios nuevos que se registran con Google. Se dan una vez: después de las cinco, hace falta un plan de pago. La página no dice si pide tarjeta.",
       "limits": [
         "Sólo para usuarios nuevos que se registran con Google",
         "5 ejecuciones gratis en GPU, una sola vez",
         "Cada ejecución, 10 minutos como máximo",
-        "Créditos gratis para Comfy Agent",
         "Después de las 5 ejecuciones, hace falta un plan de pago",
         "La página de precios no dice si pide tarjeta",
         "Plan de pago más barato: Standard, 20 $/mes o 16 $/mes en anual (192 $/año)"
@@ -3640,7 +3652,7 @@
       "commercialUse": "unverified",
       "creditReset": "one_off",
       "creditsAmount": "5 ejecuciones",
-      "verifiedAt": "2026-12-08"
+      "verifiedAt": "2026-12-09"
     },
     "scores": {
       "freeReal": 6,
@@ -3656,8 +3668,8 @@
         "outcome": "stated",
         "sourceUrl": "https://www.comfy.org/pricing",
         "sourceKind": "pricing",
-        "checkedAt": "2026-12-08",
-        "quote": "FREE · $0 · /month · TRY FREE · For new users who sign up with Google: · Included: · 5 free runs on Comfy Cloud Standard plan · Included: · 10-minute max runtime per workflow · Included: · Free Comfy Agent credits · After your 5 free runs, you’ll need a paid plan to keep using Comfy Cloud. · STANDARD · $16 · $20 · /month · $192 billed yearly",
+        "checkedAt": "2026-12-09",
+        "quote": "FREE · Free trial for new users who sign up with Google. · $0 · TRY FREE · Comfy Cloud · Included: · Access to latest image, video, and audio models · Not included: · Official managed versions of ComfyUI with the latest models and updates · Included: · 10-minute max runtime per workflow · Included: · Add more credits anytime · Included: · 5 free runs on Comfy Cloud · After your 5 free runs, you’ll need a paid plan to keep using Comfy Cloud.",
         "scope": "cloud",
         "basis": "La propia página dice que, tras las cinco ejecuciones, hace falta un plan de pago: es una asignación única."
       },
@@ -3675,8 +3687,8 @@
         "outcome": "stated",
         "sourceUrl": "https://www.comfy.org/",
         "sourceKind": "official",
-        "checkedAt": "2026-08-12",
-        "quote": "SEE CLOUD FEATURES Comfy API Turn workflows into production endpoints · View Model Features Try Workflows Open Weights Partner Nodes HOW WORKS Connect models, processing steps, a",
+        "checkedAt": "2026-12-09",
+        "quote": "Create, edit, and run workflows in your browser with your team’s custom nodes and models. Comfy Cloud manages the GPU infrastructure […] One API for frontier media models. · Integrate frontier image, video, 3D and audio models once. […] Qwen-Image 2.1: Text to Image · Open Weights · Text to Image",
         "scope": "cloud"
       },
       {
@@ -3694,8 +3706,8 @@
         "sourceUrl": "https://www.comfy.org/pricing",
         "sourceKind": "pricing",
         "scope": "cloud",
-        "checkedAt": "2026-12-08",
-        "quote": "For new users who sign up with Google:"
+        "checkedAt": "2026-12-09",
+        "quote": "Free trial for new users who sign up with Google."
       }
     ],
     "descriptionLong": "",
@@ -3707,7 +3719,7 @@
     "startEffortReason": "Requiere cuenta y un flujo de trabajo antes de producir nada.",
     "licences": {},
     "access": {},
-    "auditNotes": "Revisada el 8 de diciembre de 2026, cambio aprobado por Juan: registro con Google obligatorio para las ejecuciones gratis y límite de 10 minutos por flujo."
+    "auditNotes": "Revisada el 8 de diciembre de 2026, cambio aprobado por Juan: registro con Google obligatorio para las ejecuciones gratis y límite de 10 minutos por flujo. Cambio del 9 de diciembre de 2026, aprobado por Juan: fuera los créditos de Comfy Agent, que la página ya no menciona."
   },
   {
     "id": "tool_comfyui",
@@ -9803,7 +9815,9 @@
     "cons": [],
     "bestFor": [],
     "notFor": [],
-    "alternatives": [],
+    "alternatives": [
+      "ideogram-4-6-dev"
+    ],
     "alternativeNames": [],
     "changelog": [
       {
@@ -10021,6 +10035,194 @@
     "updatedAt": "2026-11-19",
     "licences": {},
     "access": {}
+  },
+  {
+    "skillLevel": "advanced",
+    "secondaryCategories": [],
+    "tags": [],
+    "useCases": [],
+    "languages": [
+      "en"
+    ],
+    "privacy": {},
+    "descriptionLong": "",
+    "pros": [],
+    "cons": [],
+    "bestFor": [],
+    "notFor": [],
+    "alternativeNames": [],
+    "changelog": [],
+    "affiliation": {
+      "isAffiliate": false
+    },
+    "sponsorship": {
+      "isSponsored": false
+    },
+    "status": "published",
+    "detectedAt": "2026-12-09",
+    "licences": {
+      "weights": "Ideogram 4.6 Non-Commercial",
+      "code": "Apache-2.0"
+    },
+    "slug": "ideogram-4-6-dev",
+    "id": "tool_ideogram-4-6-dev",
+    "nextReviewAt": "2027-03-09",
+    "lastVerifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "kind": "model",
+    "categorySlug": "imagen",
+    "name": "Ideogram 4.6 Dev",
+    "verification": "partially_verified",
+    "officialUrl": "https://ideogram.ai/models/4.6-dev/",
+    "repoUrl": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+    "hosting": "local",
+    "openSource": "weights",
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "freeModel": "open_source",
+    "licence": "Apache-2.0 (código) · Ideogram 4.6 Non-Commercial (pesos; no OSI, uso comercial sólo por debajo de 1 M$ de ingresos anuales)",
+    "hardwareRequirements": "Una GPU de 24 GB con los pesos cuantizados (fp8, 21 GB, o nf4, 14 GB, que pide tarjeta NVIDIA o AMD); los pesos completos ocupan 38 GB.",
+    "tagline": "El modelo de imagen de Ideogram, con pesos abiertos para tu GPU: gratis para uso personal y para empresas de menos de 1 M$.",
+    "descriptionShort": "La versión de pesos abiertos del modelo de imagen de Ideogram: edita una imagen a partir de una frase y conserva el resto, y también genera imágenes desde texto. 9.300 millones de parámetros, cabe en una GPU de 24 GB con los pesos cuantizados y funciona en tu equipo.",
+    "verdict": "Ahora que Ideogram ya no da créditos gratis a las cuentas nuevas, esta es la forma de usar su modelo sin pagar: en tu propia GPU de 24 GB. Su licencia no es abierta: permite el uso no comercial y el comercial sólo si tu empresa factura menos de un millón de dólares al año, y regula también qué puedes hacer con las imágenes, así que conviene leerla antes de trabajar con él.",
+    "freePlan": {
+      "requiresSignup": "yes",
+      "requiresCreditCard": "unverified",
+      "hasWatermark": "unverified",
+      "commercialUse": "partial",
+      "creditReset": "none",
+      "verifiedAt": "2026-12-09",
+      "summary": "Los pesos se descargan gratis de Hugging Face, con una cuenta y aceptando la licencia, y se ejecutan en tu equipo sin pagar por imagen. La licencia Ideogram 4.6 Non-Commercial permite el uso no comercial y el comercial sólo si tus ingresos anuales, con los de tus filiales, no llegan a un millón de dólares; ofrecerlo como API o servicio exige otro acuerdo.",
+      "limits": [
+        "Pesos abiertos para ejecutar en tu equipo, sin pago por imagen",
+        "Descarga desde Hugging Face con cuenta y aceptando la licencia",
+        "Una GPU de 24 GB con los pesos cuantizados (21 GB en fp8, 14 GB en nf4); los completos ocupan 38 GB",
+        "Imágenes de hasta 4096 × 4096 píxeles",
+        "Uso comercial sólo por debajo de 1 M$ de ingresos anuales; ofrecerlo como API o servicio, nunca sin acuerdo con Ideogram",
+        "La licencia también regula lo que puedes hacer con las imágenes generadas"
+      ],
+      "includedCapabilities": [
+        {
+          "capability": "image-editing",
+          "condition": "pesos descargables, en tu equipo; uso comercial sólo por debajo de 1 M$ de ingresos anuales",
+          "evidence": {
+            "outcome": "stated",
+            "checkedAt": "2026-12-09",
+            "scope": "weights",
+            "sourceUrl": "https://ideogram.ai/models/4.6-dev/",
+            "sourceKind": "official",
+            "quote": "Ideogram 4.6 Dev is the open model for precise image editing. · Download the weights and run them on your own GPU. You describe a change in one sentence, and the model makes that change and keeps the rest of the image as it was."
+          }
+        },
+        {
+          "capability": "text-to-image",
+          "condition": "pesos descargables, en tu equipo; uso comercial sólo por debajo de 1 M$ de ingresos anuales",
+          "evidence": {
+            "outcome": "stated",
+            "checkedAt": "2026-12-09",
+            "scope": "weights",
+            "sourceUrl": "https://ideogram.ai/models/4.6-dev/",
+            "sourceKind": "official",
+            "quote": "Ideogram 4.6 Dev is the open model for precise image editing. · Download the weights and run them on your own GPU. You describe a change in one sentence, and the model makes that change and keeps the rest of the image as it was. […] It makes images from text, too."
+          }
+        }
+      ]
+    },
+    "access": {},
+    "capabilities": [
+      "image-editing",
+      "text-to-image",
+      "model-download"
+    ],
+    "startEffort": "technical",
+    "startEffortReason": "Hay que aceptar la licencia en Hugging Face, descargar entre 14 y 38 GB y ejecutarlo con Python en una GPU de 24 GB.",
+    "scores": {
+      "freeReal": 8,
+      "usefulness": 8,
+      "ease": 3,
+      "transparency": 9,
+      "creatorValue": 8
+    },
+    "alternatives": [
+      "flux-1-schnell",
+      "qwen-image-2-1",
+      "ideogram"
+    ],
+    "sources": [
+      {
+        "url": "https://ideogram.ai/models/4.6-dev/",
+        "label": "Página oficial de Ideogram 4.6 Dev",
+        "kind": "official",
+        "publisher": "ideogram.ai",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+        "label": "Pesos y licencia en Hugging Face",
+        "kind": "repo",
+        "publisher": "huggingface.co",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "evidence": [
+      {
+        "checkedAt": "2026-12-09",
+        "scope": "weights",
+        "field": "capabilities",
+        "outcome": "stated",
+        "sourceUrl": "https://ideogram.ai/models/4.6-dev/",
+        "sourceKind": "official",
+        "quote": "Ideogram 4.6 Dev is the open model for precise image editing. · Download the weights and run them on your own GPU. You describe a change in one sentence, and the model makes that change and keeps the rest of the image as it was. […] It makes images from text, too."
+      },
+      {
+        "checkedAt": "2026-12-09",
+        "scope": "weights",
+        "field": "openSource",
+        "outcome": "stated",
+        "sourceUrl": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+        "sourceKind": "repo",
+        "quote": "Model weights (all three repos in the Model Zoo): Ideogram 4.6 Non-Commercial. It allows non-commercial use, and commercial use if your total annual revenue (including affiliates) is under US$1M. Offering the model to others as an API or hosting service is not covered and needs a separate agreement with Ideogram."
+      },
+      {
+        "checkedAt": "2026-12-09",
+        "scope": "weights",
+        "field": "freePlan.commercialUse",
+        "outcome": "stated",
+        "sourceUrl": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+        "sourceKind": "repo",
+        "quote": "Model weights (all three repos in the Model Zoo): Ideogram 4.6 Non-Commercial. It allows non-commercial use, and commercial use if your total annual revenue (including affiliates) is under US$1M. Offering the model to others as an API or hosting service is not covered and needs a separate agreement with Ideogram. […] The license also covers what you may do with generated images, so read it before you build on the model."
+      },
+      {
+        "checkedAt": "2026-12-09",
+        "scope": "weights",
+        "field": "freePlan.requiresSignup",
+        "outcome": "stated",
+        "sourceUrl": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+        "sourceKind": "repo",
+        "quote": "You need to agree to share your Hugging Face information to access this model"
+      },
+      {
+        "checkedAt": "2026-12-09",
+        "scope": "local",
+        "field": "hosting",
+        "outcome": "stated",
+        "sourceUrl": "https://ideogram.ai/models/4.6-dev/",
+        "sourceKind": "official",
+        "quote": "The quantized weights fit the whole model on a single 24 GB GPU. Your images and prompts stay on your machine."
+      },
+      {
+        "checkedAt": "2026-12-09",
+        "scope": "weights",
+        "field": "freePlan.limits",
+        "outcome": "stated",
+        "sourceUrl": "https://ideogram.ai/models/4.6-dev/",
+        "sourceKind": "official",
+        "quote": "9.3B parameters · Fits on one 24 GB GPU · Free for businesses under $1M a year […] The quantized weights fit the whole model on a single 24 GB GPU. Your images and prompts stay on your machine. […] The smallest download. It fits on a single 24 GB GPU and needs an NVIDIA or AMD card. […] Resolution · Up to 4096 × 4096 pixels, sides from 256 to 8,192"
+      }
+    ],
+    "auditNotes": "Ficha creada el 9 de diciembre de 2026, aprobada por Juan. Uso comercial «partial»: la licencia lo permite sólo por debajo de 1 M$ de ingresos anuales, y prohíbe ofrecer el modelo como API o servicio sin otro acuerdo. Dice además que regula el uso de las imágenes generadas; esas condiciones no se han leído en el texto de la licencia, así que la ficha no las resume."
   },
   {
     "id": "tool_invokeai",
@@ -11697,18 +11899,6 @@
           }
         },
         {
-          "capability": "upscaling",
-          "condition": "150 Fast Tokens al día",
-          "evidence": {
-            "outcome": "stated",
-            "checkedAt": "2026-11-22",
-            "scope": "cloud",
-            "sourceUrl": "https://intercom.help/leonardo-ai/en/articles/8044018-commercial-usage",
-            "sourceKind": "help",
-            "quote": "As a free plan user, Jason wants to create a design for his T-shirt business. Jason can use free tools such as the AI Generations tool to create new concepts. […] Jason can click on another image on the public feed for his concept and Remix, Upscale, Create Video or Use as Guide to create more imagery."
-          }
-        },
-        {
           "capability": "image-to-video",
           "condition": "150 Fast Tokens al día",
           "evidence": {
@@ -11820,7 +12010,7 @@
     "detectedAt": "2023-06-15",
     "lastVerifiedAt": "2026-11-22",
     "updatedAt": "2026-11-22",
-    "auditNotes": "El uso comercial es yes para todos los planes, pero en el gratuito las creaciones son públicas y remezclables: la diferencia está en los límites, no en el permiso. Marca de agua y tarjeta siguen sin constar en ninguna página oficial. Revisada el 9 de diciembre de 2026: el centro de ayuda reescribió el artículo de uso comercial. Sigue permitido en el plan gratuito, y ahora aclara que Leonardo es dueña de lo generado con tokens gratis y te da licencia.",
+    "auditNotes": "El uso comercial es yes para todos los planes, pero en el gratuito las creaciones son públicas y remezclables: la diferencia está en los límites, no en el permiso. Marca de agua y tarjeta siguen sin constar en ninguna página oficial. Revisada el 9 de diciembre de 2026: el centro de ayuda reescribió el artículo de uso comercial. Sigue permitido en el plan gratuito, y ahora aclara que Leonardo es dueña de lo generado con tokens gratis y te da licencia. Cambio del 9 de diciembre de 2026, aprobado por Juan: se quita el escalado de lo incluido gratis; la tabla de precios ya no lo nombra y el artículo que lo respaldaba se reescribió sin él. Contradicción sin resolver: la ayuda dice que un usuario Free puede activar el modo privado; la tabla de precios marca «Creations access: Public» y «Private Generations: -» para Free. La ficha sigue la tabla.",
     "startEffort": "signup",
     "capabilities": [
       "text-to-image",

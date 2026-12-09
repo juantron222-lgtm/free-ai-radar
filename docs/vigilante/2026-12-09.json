@@ -1,11 +1,11 @@
 {
   "resumen": {
     "fecha": "2026-12-09",
-    "citas": 485,
-    "paginas": 238,
-    "intactas": 435,
-    "parciales": 30,
-    "desaparecidas": 4,
+    "citas": 491,
+    "paginas": 239,
+    "intactas": 447,
+    "parciales": 27,
+    "desaparecidas": 1,
     "noLeidas": 16
   },
   "resultados": [
@@ -152,31 +152,10 @@
       "nombre": "Bolt.new",
       "campo": "freePlan.limits",
       "url": "https://bolt.new/pricing",
-      "comprobada": "2026-11-22",
-      "cita": "Free · $0 · /month · Free forever, no card required · Try Bolt with daily limits. No credit card. · 300K tokens daily limit · 1M tokens per month · Public and private projects · Bolt branding on websites · Unlimited databases · Website hosting",
-      "estado": "parcial",
-      "faltan": [
-        "free forever, no card required",
-        "try bolt with daily limits",
-        "no credit card",
-        "300k tokens daily limit",
-        "1m tokens per month",
-        "bolt branding on websites"
-      ]
-    },
-    {
-      "slug": "bolt-new",
-      "nombre": "Bolt.new",
-      "campo": "freePlan.requiresCreditCard",
-      "url": "https://bolt.new/pricing",
-      "comprobada": "2026-11-22",
-      "cita": "Free forever, no card required · Try Bolt with daily limits. No credit card.",
-      "estado": "desaparecida",
-      "faltan": [
-        "free forever, no card required",
-        "try bolt with daily limits",
-        "no credit card"
-      ]
+      "comprobada": "2026-12-09",
+      "cita": "Free · $0 · / month · Build for free with usage and hosting limits. · Start free · 1M tokens/month · 300K daily token limit (~3 prompts) · Public and private projects · Up to 3 collaborators · Unlimited databases · Website hosting · Not included: · Custom domains · Not included: · Limited hosting capacity · Not included: · Custom branding",
+      "estado": "intacta",
+      "faltan": []
     },
     {
       "slug": "bolt-new",
@@ -194,17 +173,10 @@
       "nombre": "Bolt.new",
       "campo": "incluida: code-generation",
       "url": "https://bolt.new/pricing",
-      "comprobada": "2026-11-22",
-      "cita": "Free · $0 · /month · Free forever, no card required · Try Bolt with daily limits. No credit card. · 300K tokens daily limit · 1M tokens per month · Public and private projects · Bolt branding on websites · Unlimited databases · Website hosting",
-      "estado": "parcial",
-      "faltan": [
-        "free forever, no card required",
-        "try bolt with daily limits",
-        "no credit card",
-        "300k tokens daily limit",
-        "1m tokens per month",
-        "bolt branding on websites"
-      ]
+      "comprobada": "2026-12-09",
+      "cita": "Free · $0 · / month · Build for free with usage and hosting limits. · Start free · 1M tokens/month · 300K daily token limit (~3 prompts) · Public and private projects · Up to 3 collaborators · Unlimited databases · Website hosting · Not included: · Custom domains · Not included: · Limited hosting capacity · Not included: · Custom branding",
+      "estado": "intacta",
+      "faltan": []
     },
     {
       "slug": "cartesia",
@@ -780,12 +752,10 @@
       "nombre": "Comfy Cloud",
       "campo": "freePlan.limits",
       "url": "https://www.comfy.org/pricing",
-      "comprobada": "2026-12-08",
-      "cita": "FREE · $0 · /month · TRY FREE · For new users who sign up with Google: · Included: · 5 free runs on Comfy Cloud Standard plan · Included: · 10-minute max runtime per workflow · Included: · Free Comfy Agent credits · After your 5 free runs, you’ll need a paid plan to keep using Comfy Cloud. · STANDARD · $16 · $20 · /month · $192 billed yearly",
-      "estado": "parcial",
-      "faltan": [
-        "5 free runs on comfy cloud standard plan"
-      ],
+      "comprobada": "2026-12-09",
+      "cita": "FREE · Free trial for new users who sign up with Google. · $0 · TRY FREE · Comfy Cloud · Included: · Access to latest image, video, and audio models · Not included: · Official managed versions of ComfyUI with the latest models and updates · Included: · 10-minute max runtime per workflow · Included: · Add more credits anytime · Included: · 5 free runs on Comfy Cloud · After your 5 free runs, you’ll need a paid plan to keep using Comfy Cloud.",
+      "estado": "intacta",
+      "faltan": [],
       "final": "https://comfy.org/pricing"
     },
     {
@@ -807,8 +777,8 @@
       "nombre": "Comfy Cloud",
       "campo": "freePlan.requiresSignup",
       "url": "https://www.comfy.org/pricing",
-      "comprobada": "2026-12-08",
-      "cita": "For new users who sign up with Google:",
+      "comprobada": "2026-12-09",
+      "cita": "Free trial for new users who sign up with Google.",
       "estado": "intacta",
       "faltan": [],
       "final": "https://comfy.org/pricing"
@@ -1732,14 +1702,11 @@
       "slug": "grok-imagine",
       "nombre": "Grok Imagine",
       "campo": "capabilities",
-      "url": "https://docs.x.ai/docs/overview",
-      "comprobada": "2026-08-12",
-      "cita": "Imagine Overview Image Generation Image Editing Multi-Image Editing Video Generation Image-to-Video Reference-to-Video",
-      "estado": "desaparecida",
-      "faltan": [
-        "imagine overview image generation image editing multi-image editing video generation image-to-video reference-to-video"
-      ],
-      "final": "https://docs.grok.com/overview"
+      "url": "https://docs.grok.com/overview",
+      "comprobada": "2026-12-09",
+      "cita": "Image & Video · Overview · Image Generation · Image Editing · Multi-Image Editing · Image Prompting Guide · Video Generation · Video Overview · New · Image-to-Video · Reference-to-Video · Video Editing · Video Extension [Índice de la documentación; docs.x.ai redirige a docs.grok.com.]",
+      "estado": "intacta",
+      "faltan": []
     },
     {
       "slug": "grok-imagine",
@@ -1961,6 +1928,86 @@
       "url": "https://docs.ideogram.ai/plans-and-billing/available-plans",
       "comprobada": "2026-12-05",
       "cita": "New accounts without a creator badge start with zero free credits, regardless of sign-in method.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "ideogram-4-6-dev",
+      "nombre": "Ideogram 4.6 Dev",
+      "campo": "capabilities",
+      "url": "https://ideogram.ai/models/4.6-dev/",
+      "comprobada": "2026-12-09",
+      "cita": "Ideogram 4.6 Dev is the open model for precise image editing. · Download the weights and run them on your own GPU. You describe a change in one sentence, and the model makes that change and keeps the rest of the image as it was. […] It makes images from text, too.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "ideogram-4-6-dev",
+      "nombre": "Ideogram 4.6 Dev",
+      "campo": "openSource",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "comprobada": "2026-12-09",
+      "cita": "Model weights (all three repos in the Model Zoo): Ideogram 4.6 Non-Commercial. It allows non-commercial use, and commercial use if your total annual revenue (including affiliates) is under US$1M. Offering the model to others as an API or hosting service is not covered and needs a separate agreement with Ideogram.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "ideogram-4-6-dev",
+      "nombre": "Ideogram 4.6 Dev",
+      "campo": "freePlan.commercialUse",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "comprobada": "2026-12-09",
+      "cita": "Model weights (all three repos in the Model Zoo): Ideogram 4.6 Non-Commercial. It allows non-commercial use, and commercial use if your total annual revenue (including affiliates) is under US$1M. Offering the model to others as an API or hosting service is not covered and needs a separate agreement with Ideogram. […] The license also covers what you may do with generated images, so read it before you build on the model.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "ideogram-4-6-dev",
+      "nombre": "Ideogram 4.6 Dev",
+      "campo": "freePlan.requiresSignup",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "comprobada": "2026-12-09",
+      "cita": "You need to agree to share your Hugging Face information to access this model",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "ideogram-4-6-dev",
+      "nombre": "Ideogram 4.6 Dev",
+      "campo": "hosting",
+      "url": "https://ideogram.ai/models/4.6-dev/",
+      "comprobada": "2026-12-09",
+      "cita": "The quantized weights fit the whole model on a single 24 GB GPU. Your images and prompts stay on your machine.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "ideogram-4-6-dev",
+      "nombre": "Ideogram 4.6 Dev",
+      "campo": "freePlan.limits",
+      "url": "https://ideogram.ai/models/4.6-dev/",
+      "comprobada": "2026-12-09",
+      "cita": "9.3B parameters · Fits on one 24 GB GPU · Free for businesses under $1M a year […] The quantized weights fit the whole model on a single 24 GB GPU. Your images and prompts stay on your machine. […] The smallest download. It fits on a single 24 GB GPU and needs an NVIDIA or AMD card. […] Resolution · Up to 4096 × 4096 pixels, sides from 256 to 8,192",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "ideogram-4-6-dev",
+      "nombre": "Ideogram 4.6 Dev",
+      "campo": "incluida: image-editing",
+      "url": "https://ideogram.ai/models/4.6-dev/",
+      "comprobada": "2026-12-09",
+      "cita": "Ideogram 4.6 Dev is the open model for precise image editing. · Download the weights and run them on your own GPU. You describe a change in one sentence, and the model makes that change and keeps the rest of the image as it was.",
+      "estado": "intacta",
+      "faltan": []
+    },
+    {
+      "slug": "ideogram-4-6-dev",
+      "nombre": "Ideogram 4.6 Dev",
+      "campo": "incluida: text-to-image",
+      "url": "https://ideogram.ai/models/4.6-dev/",
+      "comprobada": "2026-12-09",
+      "cita": "Ideogram 4.6 Dev is the open model for precise image editing. · Download the weights and run them on your own GPU. You describe a change in one sentence, and the model makes that change and keeps the rest of the image as it was. […] It makes images from text, too.",
       "estado": "intacta",
       "faltan": []
     },
@@ -2273,21 +2320,6 @@
       "estado": "intacta",
       "faltan": [],
       "final": "https://leonardo.ai/pricing"
-    },
-    {
-      "slug": "leonardo-ai",
-      "nombre": "Leonardo AI",
-      "campo": "incluida: upscaling",
-      "url": "https://intercom.help/leonardo-ai/en/articles/8044018-commercial-usage",
-      "comprobada": "2026-11-22",
-      "cita": "As a free plan user, Jason wants to create a design for his T-shirt business. Jason can use free tools such as the AI Generations tool to create new concepts. […] Jason can click on another image on the public feed for his concept and Remix, Upscale, Create Video or Use as Guide to create more imagery.",
-      "estado": "desaparecida",
-      "faltan": [
-        "as a free plan user, jason wants to create a design for his t-shirt business",
-        "jason can use free tools such as the ai generations tool to create new concepts",
-        "jason can click on another image on the public feed for his concept and remix, upscale, create video or use as guide to create more imagery"
-      ],
-      "final": "https://intercom.help/leonardo-ai/en/articles/8044018-commercial-use-and-ownership"
     },
     {
       "slug": "leonardo-ai",

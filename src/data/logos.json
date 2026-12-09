@@ -1484,5 +1484,18 @@
     "luminancia": 200,
     "cobertura": 1,
     "placa": "ninguna"
+  },
+  "ideogram-4-6-dev": {
+    "ruta": "/logos/ideogram.png",
+    "sourceUrl": "https://github.com/ideogram-ai.png",
+    "sourceKind": "repo",
+    "formatoOriginal": "jpeg",
+    "ancho": 128,
+    "alto": 128,
+    "bytes": 6683,
+    "obtenidoEl": "2026-08-25",
+    "luminancia": 74,
+    "cobertura": 1,
+    "placa": "ninguna"
   }
 }
