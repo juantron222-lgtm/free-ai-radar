@@ -1,5 +1,159 @@
 [
   {
+    "id": "news-2026-12-10-gemini-transcribe-1",
+    "slug": "gemini-transcribe-1-y-los-subtitulos-de-youtube",
+    "title": "Gemini Transcribe 1 pasa a los subtítulos automáticos de todo YouTube",
+    "author": "Redacción de Free AI Radar",
+    "summary": "Google estrena dos modelos de transcripción. Uno, Gemini Transcribe Live 1, es para voz en directo y llamadas de teléfono; el otro, Gemini Transcribe 1, para grabaciones de hasta ocho horas, con marca de tiempo en cada palabra y hasta ocho hablantes separados en grabaciones de menos de quince minutos. Admiten 88 y 93 idiomas, devuelven la etiqueta del idioma que oyen y aceptan hasta mil términos propios por petición para que escriban bien un medicamento o un número de cuenta.",
+    "impact": "Lo que cambia sin que hagas nada: Google dice que están «desde hoy en la aplicación de Gemini y en los subtítulos automáticos de todos los vídeos de YouTube, Shorts incluidos», y llegando a Chrome. Es decir, los subtítulos que lees a diario pasan a este modelo. Las cifras de precisión son las que cita Google —2,2 % de error de palabra en grabado, 19 de 25 idiomas por debajo del 5 % en FLEURS—, medidas por Artificial Analysis y FLEURS, no por nosotros.",
+    "category": "audio",
+    "eventType": "lanzamiento",
+    "availability": "available",
+    "publishedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
+    "officialUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "sources": [
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "kind": "official",
+        "label": "Accurate, robust transcription for real-world audio",
+        "checkedAt": "2026-12-11",
+        "publisher": "blog.google"
+      }
+    ],
+    "relatedTools": [],
+    "affectsFreePlan": "unverified",
+    "verification": "verified",
+    "status": "published",
+    "unconfirmed": [],
+    "frontPage": true,
+    "image": {
+      "file": "gemini-transcribe-1-y-los-subtitulos-de-youtube.webp",
+      "alt": "Una maraña de cuerdas de colores a la izquierda que se va peinando hacia la derecha hasta quedar en ocho cuerdas lisas y paralelas sobre un fondo verde azulado.",
+      "kind": "ilustracion-ia",
+      "generator": "ChatGPT (OpenAI)"
+    }
+  },
+  {
+    "id": "news-2026-12-10-phonon-quince-idiomas",
+    "slug": "phonon-tts-habla-quince-idiomas",
+    "title": "Phonon, la voz que cabe en un móvil, ya habla quince idiomas",
+    "author": "Redacción de Free AI Radar",
+    "summary": "Phonon es un modelo de voz pensado para correr en tu propio aparato: unos 40 millones de parámetros por idioma, suficiente para funcionar en un móvil, un portátil o una pestaña del navegador con la CPU sola. Acaba de sumar diez idiomas —árabe, neerlandés, finés, hindi, italiano, japonés, coreano, noruego, polaco y sueco— que, con el español, el inglés, el francés, el alemán y el portugués que ya tenía, hacen quince. Desde octubre lleva más de un millón de descargas.",
+    "impact": "Lo interesante para quien quiere una voz sin nube: funciona sin conexión y lo que se dice no sale del aparato; en un solo núcleo de un MacBook Pro va unas 35 veces más rápido que el tiempo real, con el primer sonido a los 5 milisegundos. La pega está en la licencia: los diez modelos nuevos son CC BY-NC 4.0, es decir, investigación y uso no comercial. Las comparaciones con otros modelos de dispositivo son pruebas a ciegas suyas.",
+    "category": "audio",
+    "eventType": "actualizacion",
+    "availability": "available",
+    "publishedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
+    "officialUrl": "https://huggingface.co/blog/phonon-15-languages",
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/phonon-15-languages",
+        "kind": "official",
+        "label": "Phonon TTS now speaks 15 languages",
+        "checkedAt": "2026-12-11",
+        "publisher": "huggingface.co/blog"
+      }
+    ],
+    "relatedTools": [],
+    "affectsFreePlan": "unverified",
+    "verification": "verified",
+    "status": "published",
+    "unconfirmed": [],
+    "frontPage": true,
+    "image": {
+      "file": "phonon-tts-habla-quince-idiomas.webp",
+      "alt": "Una cajita de música de madera tallada, abierta sobre el alféizar de piedra de una ventana, con anillos de luz cálida expandiéndose a su alrededor.",
+      "kind": "ilustracion-ia",
+      "generator": "ChatGPT (OpenAI)"
+    }
+  },
+  {
+    "id": "news-2026-12-10-synthid-detector-c2pa",
+    "slug": "synthid-detector-lee-credenciales-c2pa",
+    "title": "El comprobador de SynthID ya lee también credenciales C2PA",
+    "author": "Redacción de Free AI Radar",
+    "summary": "Si te llega una imagen y quieres saber si la hizo una máquina, el comprobador de Google ya mira dos cosas a la vez. Desde el 10 de diciembre, SynthID Detector revisa las imágenes, vídeos y audios que le subes buscando las credenciales de contenido C2PA además de las marcas de agua invisibles SynthID de Google y de sus socios, entre ellos OpenAI, NVIDIA, Kakao, Apple y el recién llegado HeyGen. El mismo día, Google Cloud pasa a disponibilidad general su API Verify AI para imágenes.",
+    "impact": "Lo que importa aquí es quién puede usarlo: la página de SynthID dice que, después de probarlo con periodistas y profesionales de los medios, «ampliamos el acceso a todo el mundo», y que cualquiera puede comprobar si un archivo lo hizo una IA de Google o de sus socios. Es la otra mitad de las marcas de agua de las que venimos hablando —las de Nano Banana 3, las de Mistral—: sirven de poco si no hay dónde leerlas.",
+    "category": "privacidad-licencias",
+    "eventType": "actualizacion",
+    "availability": "available",
+    "publishedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
+    "officialUrl": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "sources": [
+      {
+        "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+        "kind": "official",
+        "label": "New updates to SynthID Detector",
+        "checkedAt": "2026-12-11",
+        "publisher": "blog.google"
+      },
+      {
+        "url": "https://deepmind.google/models/synthid/",
+        "kind": "official",
+        "label": "SynthID",
+        "checkedAt": "2026-12-11",
+        "publisher": "deepmind.google"
+      }
+    ],
+    "relatedTools": [],
+    "affectsFreePlan": "unverified",
+    "verification": "verified",
+    "status": "published",
+    "unconfirmed": [],
+    "frontPage": true,
+    "image": {
+      "file": "synthid-detector-lee-credenciales-c2pa.webp",
+      "alt": "Una hoja de papel artesanal sostenida a contraluz junto a una ventana, con un motivo geométrico oculto que asoma entre sus fibras.",
+      "kind": "ilustracion-ia",
+      "generator": "ChatGPT (OpenAI)"
+    }
+  },
+  {
+    "id": "news-2026-12-09-flux-3-1-video",
+    "slug": "flux-3-1-video-multirreferencia-con-sonido",
+    "title": "FLUX 3.1 Video combina imágenes, clips y audio en una sola petición",
+    "author": "Redacción de Free AI Radar",
+    "summary": "Black Forest Labs ha lanzado FLUX 3.1 Video, que genera vídeo con sonido a partir de material que ya tienes: varias fotos, uno o más clips y una pista de audio en la misma petición, diciendo en la instrucción qué aporta cada referencia. Está pensado para que un personaje o un producto se reconozcan de una toma a otra, y también cambia el protagonista de un clip existente conservando su movimiento, o lo edita con una frase.",
+    "impact": "Dónde está el límite: de salida sólo se llega por la API de BFL, el anuncio no da precio —remite a la página de tarifas— y los pesos sólo se licencian a empresas. Las comparaciones son suyas: dicen debutar primeros en las dos listas de Design Arena y generar más de 2,4 veces más rápido que la media. Y reconocen qué se les resiste: los vídeos muy largos, las instrucciones con muchas referencias y las escenas de acción.",
+    "category": "video",
+    "eventType": "lanzamiento",
+    "availability": "available",
+    "publishedAt": "2026-12-09",
+    "checkedAt": "2026-12-11",
+    "officialUrl": "https://bfl.ai/blog/flux-3-1-video",
+    "sources": [
+      {
+        "url": "https://bfl.ai/blog/flux-3-1-video",
+        "kind": "official",
+        "label": "FLUX 3.1 Video: Ranked #1 for reference-to-video",
+        "checkedAt": "2026-12-11",
+        "publisher": "bfl.ai"
+      },
+      {
+        "url": "https://bfl.ai/blog",
+        "kind": "official",
+        "label": "Blog de Black Forest Labs",
+        "checkedAt": "2026-12-11",
+        "publisher": "bfl.ai"
+      }
+    ],
+    "relatedTools": [],
+    "affectsFreePlan": "unverified",
+    "verification": "verified",
+    "status": "published",
+    "unconfirmed": [],
+    "frontPage": true,
+    "image": {
+      "file": "flux-3-1-video-multirreferencia-con-sonido.webp",
+      "alt": "Tres cintas de distinto material —tela estampada, un paisaje nevado y agua— se trenzan en una sola cinta lisa que se despliega hacia la derecha sobre un cielo azul y ámbar.",
+      "kind": "ilustracion-ia",
+      "generator": "ChatGPT (OpenAI)"
+    }
+  },
+  {
     "id": "news-2026-12-08-ssh-poscuantico-hub",
     "slug": "hugging-face-rota-las-claves-ssh-del-hub",
     "title": "Hugging Face rota las claves SSH del Hub y añade firmas poscuánticas",
