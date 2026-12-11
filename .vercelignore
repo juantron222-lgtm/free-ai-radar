@@ -51,3 +51,15 @@ coverage/
 dist/
 .astro/
 .github/
+
+# --- Excepción: las imágenes de las noticias -----------------------------------
+#
+# El 10 de diciembre de 2026 la noticia «synthid-detector-lee-credenciales-c2pa»
+# trajo una imagen con «credenciales» en el nombre; `*credenciales*` la dejó
+# fuera y el build de producción se paró en NewsFigure. El nombre lo da el slug
+# de la noticia, así que la carpeta entera vuelve a entrar. Sólo imágenes: un
+# fichero de credenciales no se llama `.webp`.
+!src/assets/noticias/*.webp
+!src/assets/noticias/*.png
+!src/assets/noticias/*.jpg
+!src/assets/noticias/*.jpeg

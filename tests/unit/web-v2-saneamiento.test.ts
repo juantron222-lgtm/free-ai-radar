@@ -298,6 +298,8 @@ describe('el Preview sube lo que el build necesita, y nada más', () => {
     const SENSIBLE =
       /(^|\/)\.env|credenciales|credentials|\.bak|\.backup|\.pem$|\.key$|\.p12$|\.pfx$|(^|\/)\.data\/|(^|\/)\.claude\/|\.local(\.|$)|(^|\/)\.npmrc$|(^|\/)\.netrc$/i;
 
+    // Las imágenes de noticias llevan el slug en el nombre, y un slug puede decir «credenciales».
+    const IMAGEN_DE_NOTICIA = /^src\/assets\/noticias\/[^/]+\.(webp|png|jpe?g)$/;
     const subirian: string[] = [];
     const pila = [''];
     while (pila.length) {
@@ -306,12 +308,25 @@ describe('el Preview sube lo que el build necesita, y nada más', () => {
         const ruta = rel ? `${rel}/${entrada.name}` : entrada.name;
         if (entrada.isDirectory()) {
           if (!ig.ignores(`${ruta}/`)) pila.push(ruta);
-        } else if (!ig.ignores(ruta) && SENSIBLE.test(ruta) && ruta !== '.env.example') {
+        } else if (!ig.ignores(ruta) && SENSIBLE.test(ruta) && ruta !== '.env.example' && !IMAGEN_DE_NOTICIA.test(ruta)) {
           subirian.push(ruta);
         }
       }
     }
     expect(subirian).toEqual([]);
+  });
+
+  it('ninguna imagen de noticia se queda fuera de la subida', () => {
+    /*
+     * 10 de diciembre de 2026: «synthid-detector-lee-credenciales-c2pa.webp»
+     * cayó en `*credenciales*` y el build de producción se paró sin que ningún
+     * test local lo viera, porque en local el archivo sí está.
+     */
+    const ig = ignore().add(leer('.vercelignore'));
+    const fuera = readdirSync(join(ROOT, 'src/assets/noticias')).filter((f) =>
+      ig.ignores(`src/assets/noticias/${f}`)
+    );
+    expect(fuera).toEqual([]);
   });
 });
 
