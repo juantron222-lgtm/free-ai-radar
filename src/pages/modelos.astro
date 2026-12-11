@@ -14,8 +14,10 @@ import {
   conPesosAbiertos,
   enChatGratis,
   modelTools,
+  parSinHerencia,
   pequenosEnLocal,
   porApi,
+  respuestaCorta,
   withCapability,
 } from '@lib/data/modelos';
 import { faqSchema, itemListSchema } from '@lib/seo/structured-data';
@@ -35,6 +37,23 @@ const tools = modelTools();
 const chatGratis = enChatGratis(tools);
 const apiGratis = conApiGratis(tools);
 const pesos = conPesosAbiertos(tools);
+const corta = respuestaCorta(tools);
+const par = parSinHerencia(tools);
+
+const fechaLarga = (iso: string) =>
+  new Date(`${iso}T00:00:00Z`).toLocaleDateString('es-ES', {
+    day: 'numeric',
+    month: 'long',
+    year: 'numeric',
+    timeZone: 'UTC',
+  });
+
+/** «A, B y C» con el nombre de cada modelo. */
+const enumerar = (lista: readonly Tool[]) => {
+  const nombres = lista.map((t) => t.name);
+  return nombres.length <= 1 ? (nombres[0] ?? '') : `${nombres.slice(0, -1).join(', ')} y ${nombres.at(-1)}`;
+};
+const modelos = (n: number) => (n === 1 ? 'modelo' : 'modelos');
 
 const codigo = withCapability(tools, 'code-generation');
 const razonamiento = withCapability(tools, 'reasoning');
@@ -62,7 +81,7 @@ const hidden = decisions.filter((d) => !d.shown);
 const declarados = [
   {
     id: 'gratis',
-    titulo: 'Usar gratis ahora',
+    titulo: 'Gratis por API',
     lista: apiGratis,
     lede: 'Con capa gratuita de API documentada: la tabla de precios lo dice o no lo dice.',
     motivo: (tool: Tool) => `Capa gratuita de API${tool.access.weights === 'yes' ? ' y pesos descargables' : ''}.`,
@@ -105,7 +124,7 @@ const declarados = [
     id: 'api',
     titulo: 'Por API',
     lista: api,
-    lede: 'Los que se pueden consumir desde código. Que exista API no dice nada del precio: sólo tres de esta lista tienen capa gratuita documentada.',
+    lede: `Los que se pueden consumir desde código. Que exista API no dice nada del precio: ${apiGratis.length === 1 ? 'sólo uno' : `sólo ${apiGratis.length}`} de esta lista ${apiGratis.length === 1 ? 'tiene' : 'tienen'} capa gratuita documentada.`,
     motivo: (tool: Tool) =>
       tool.access.apiFree === 'yes' ? 'Por API, con capa gratuita.' : 'Por API, de pago desde el primer token.',
   },
@@ -141,7 +160,11 @@ const crumbs = migasDeVertical(ROUTES.models);
 const faqs = [
   {
     question: '¿Qué modelos de IA puedo usar gratis?',
-    answer: `Depende de por dónde entres, y son tres puertas distintas. ${apiGratis.length} tienen capa gratuita de API documentada por su fabricante. ${pesos.length} publican sus pesos y se pueden ejecutar en tu equipo. Y en aplicaciones de chat sólo hay ${chatGratis.length} ${chatGratis.length === 1 ? 'confirmado' : 'confirmados'}: las páginas de OpenAI, xAI y Perplexity devuelven 403 a toda lectura automática, así que no podemos comprobar qué modelo sirve su plan gratuito.`,
+    answer: `Depende de por dónde entres, y son tres puertas distintas. ${apiGratis.length} tienen capa gratuita de API documentada por su fabricante (${enumerar(apiGratis)}). ${pesos.length} publican sus pesos y se pueden ejecutar en tu equipo sin pagar. Y en el chat gratuito de su fabricante hay ${chatGratis.length} ${chatGratis.length === 1 ? 'confirmado' : 'confirmados'} (${enumerar(chatGratis)}): del resto, la página oficial no dice qué modelo sirve su plan gratuito, y no lo damos por hecho.`,
+  },
+  {
+    question: '¿Qué modelos de IA puedo descargar gratis?',
+    answer: `${pesos.length} de los ${tools.length} modelos revisados publican sus pesos, entre ellos ${enumerar(pesos.slice(0, 4))}. Descargarlos es gratis, pero la licencia decide qué puedes hacer con ellos: ${conPesosOsi.length} tienen licencia OSI y ${conLicenciaPropia.length} llevan licencia propia, con condiciones que cada ficha resume.`,
   },
   {
     question: '¿«Pesos abiertos» es lo mismo que «open source»?',
@@ -149,8 +172,7 @@ const faqs = [
   },
   {
     question: '¿Si la API de un fabricante tiene capa gratuita, la tienen todos sus modelos?',
-    answer:
-      'No. La tabla de precios de Google es el ejemplo más claro: Gemini 3.7 Flash aparece con «Free Tier: Available» y Gemini 3.1 Pro, dos filas más abajo, con «Free Tier: Not available». Por eso cada modelo responde por separado a si tiene chat, si ese chat es gratis, si tiene API, si esa API es gratis y si sus pesos se descargan.',
+    answer: `No.${par ? ` ${par[0].name} tiene capa gratuita de API y ${par[1].name}, en la misma tabla de precios de su fabricante, no.` : ''} Por eso cada modelo responde por separado a si tiene chat, si ese chat es gratis, si tiene API, si esa API es gratis y si sus pesos se descargan.`,
   },
   {
     question: '¿Hay una puntuación de inteligencia en esta página?',
@@ -161,8 +183,8 @@ const faqs = [
 ---
 
 <BaseLayout
-  title={`Modelos de IA: cuáles puedes usar gratis y por dónde (${tools.length} revisados)`}
-  description={`Modelos de lenguaje con sus tres puertas separadas: chat, API y pesos descargables. ${tools.length} revisados contra la documentación oficial de cada fabricante. Sin puntuaciones ni rankings.`}
+  title={`Modelos de IA gratis: cuáles usar sin pagar y cómo (${tools.length} revisados)`}
+  description={`Qué modelos de IA puedes usar gratis: ${corta.chat.length} en el chat de su fabricante, ${corta.api.length} con API gratuita y ${corta.pesos.length} para descargar en tu equipo. ${tools.length} revisados, cada dato con su fuente oficial.`}
   crumbs={crumbs}
   migasEnCabecera
   schemas={[itemListSchema(tools, 'Modelos de IA revisados'), faqSchema(faqs)]}
@@ -174,7 +196,7 @@ const faqs = [
     otro tamaño de titular y las migas sueltas encima—. Ahora es la banda
     común, con las migas dentro y los atajos a los bloques como pastillas.
   */}
-  <CabeceraPagina titulo="Modelos de IA" crumbs={crumbs}>
+  <CabeceraPagina titulo="Modelos de IA gratis" crumbs={crumbs}>
     <p class="vert-lede">
       Cuáles puedes usar sin pagar y por cuál de las tres puertas.{' '}
       <span class="vert-lede-method">
@@ -182,6 +204,46 @@ const faqs = [
         documentación del fabricante.
       </span>
     </p>
+    {/*
+      La respuesta corta, antes de cualquier tarjeta.
+
+      Quien llega buscando «modelos de IA gratis» quiere tres cifras y tenía
+      que bajar entre tarjetas para deducirlas. Cada línea sale de los datos y
+      enlaza a donde se ve el detalle; ninguna se escribe a mano, para que no
+      caduque cuando cambie un modelo. Una lista y no una tabla: en 375 px
+      tres frases ocupan menos que tres columnas.
+    */}
+    <ul class="corta" aria-label="La respuesta corta">
+      {corta.chat.length > 0 && (
+        <li>
+          <strong>{corta.chat.length} {modelos(corta.chat.length)}</strong> gratis en el chat de su fabricante:{' '}
+          {corta.chat.map((t, i) => (
+            <>{i > 0 && (i === corta.chat.length - 1 ? ' y ' : ', ')}<a href={ROUTES.tool(t.slug)}>{t.name}</a></>
+          ))}.
+        </li>
+      )}
+      <li>
+        <strong>{corta.api.length} {modelos(corta.api.length)}</strong> con API gratuita documentada.{' '}
+        <a href="#gratis">Ver cuáles</a>
+      </li>
+      <li>
+        <strong>{corta.pesos.length} {modelos(corta.pesos.length)}</strong> para descargar y usar en tu equipo.{' '}
+        <a href="#pesos">Ver cuáles</a>
+      </li>
+    </ul>
+    {(corta.revisadaEl || corta.recientes.length > 0) && (
+      <p class="corta-fecha">
+        {corta.revisadaEl && <>Última revisión: <time datetime={corta.revisadaEl}>{fechaLarga(corta.revisadaEl)}</time>.</>}
+        {corta.recientes.length > 0 && (
+          <>
+            {' '}Últimos añadidos:{' '}
+            {corta.recientes.map((t, i) => (
+              <>{i > 0 && (i === corta.recientes.length - 1 ? ' y ' : ', ')}<a href={ROUTES.tool(t.slug)}>{t.name}</a></>
+            ))}.
+          </>
+        )}
+      </p>
+    )}
     <nav class="vert-jump" aria-label="Ir a un bloque">
       <a href="#puertas">Las tres puertas</a>
       {bloques.map((b) => <a href={`#${b.id}`}>{b.titulo}</a>)}
@@ -245,9 +307,10 @@ const faqs = [
         <li>
           <h3>Por API</h3>
           <p>
-            Y por modelo, no por fabricante. Gemini 3.7 Flash aparece con «Free
-            Tier: Available»; Gemini 3.1 Pro, en la misma tabla, con
-            <strong> «Not available»</strong>.
+            Y por modelo, no por fabricante.{par && (
+              <> {par[0].name} tiene capa gratuita;{' '}
+              <strong>{par[1].name}, en la misma tabla de precios, no</strong>.</>
+            )}
           </p>
         </li>
         <li>
@@ -317,6 +380,23 @@ const faqs = [
       />
     </section>
 
+    <!-- ------------------------------------------------------------------ -->
+    {/* El mismo texto que el marcado FAQPage: antes iba sólo en el JSON-LD y
+        Google pide que lo marcado se vea en la página. */}
+    <section class="vert-block" id="preguntas" aria-labelledby="preguntas-h">
+      <div class="vert-block-head">
+        <h2 class="vert-h2" id="preguntas-h">Preguntas frecuentes</h2>
+      </div>
+      <dl class="faq">
+        {faqs.map((f) => (
+          <div>
+            <dt>{f.question}</dt>
+            <dd>{f.answer}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+
     <p class="vert-tail">
       ¿Falta alguno, o hay un dato que ya no es cierto?
       <a href={ROUTES.submit}>Cuéntanoslo</a> — cada ficha lleva la fecha en que se
@@ -326,6 +406,46 @@ const faqs = [
 </BaseLayout>
 
 <style>
+  /* La respuesta corta: tres frases con su cifra en negrita, sin caja. */
+  .corta {
+    display: grid;
+    gap: var(--space-3xs);
+    margin: var(--space-xs) 0 0;
+    padding: 0 0 0 1.1rem;
+    max-width: 62ch;
+    line-height: 1.5;
+    color: var(--ink);
+  }
+
+  .corta strong {
+    color: var(--ink-strong);
+  }
+
+  .corta-fecha {
+    margin: var(--space-2xs) 0 0;
+    max-width: 62ch;
+    font-size: 0.875rem;
+    color: var(--ink-muted);
+  }
+
+  .faq {
+    display: grid;
+    gap: var(--space-s);
+    margin: 0;
+    max-width: 70ch;
+  }
+
+  .faq dt {
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .faq dd {
+    margin: var(--space-3xs) 0 0;
+    color: var(--ink-muted);
+    line-height: 1.55;
+  }
+
   .vert-doors {
     display: grid;
     gap: var(--space-xs);

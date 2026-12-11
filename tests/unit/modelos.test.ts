@@ -13,7 +13,9 @@ import {
   modelCapabilityCount,
   modelTools,
   pequenosEnLocal,
+  parSinHerencia,
   porApi,
+  respuestaCorta,
   withCapability,
 } from '@lib/data/modelos';
 
@@ -325,5 +327,42 @@ describe('la verificación de modelos', () => {
       const limites = bySlug.get(slug)!.freePlan.limits.join(' ');
       expect(limites, slug).toMatch(/\$|\/M/);
     }
+  });
+});
+
+describe('la respuesta corta de /modelos', () => {
+  const tools = modelTools();
+  const corta = respuestaCorta(tools);
+
+  it('sus tres cifras son las de las tres puertas, sin escribir nada a mano', () => {
+    expect(corta.chat).toEqual(enChatGratis(tools));
+    expect(corta.api).toEqual(conApiGratis(tools));
+    expect(corta.pesos).toEqual(conPesosAbiertos(tools));
+  });
+
+  it('la fecha es la de la revisión más reciente, no la de hoy', () => {
+    const max = tools.map((t) => t.lastVerifiedAt).sort().at(-1);
+    expect(corta.revisadaEl).toBe(max);
+  });
+
+  it('los últimos añadidos van del más nuevo al más viejo', () => {
+    expect(corta.recientes).toHaveLength(3);
+    const fechas = corta.recientes.map((t) => t.detectedAt);
+    expect([...fechas].sort().reverse()).toEqual(fechas);
+  });
+
+  it('el ejemplo de «no se hereda» sale de dos modelos de la misma página con respuestas distintas', () => {
+    const par = parSinHerencia(tools);
+    expect(par).not.toBeNull();
+    const [libre, otro] = par!;
+    expect(libre.officialUrl).toBe(otro.officialUrl);
+    expect(libre.access.apiFree).toBe('yes');
+    expect(otro.access.apiFree).toBe('no');
+  });
+
+  it('la página ya no lleva versiones de modelo escritas a mano', () => {
+    const pagina = readFileSync('src/pages/modelos.astro', 'utf8');
+    expect(pagina).not.toMatch(/Gemini \d/);
+    expect(pagina).not.toMatch(/devuelven 403/);
   });
 });

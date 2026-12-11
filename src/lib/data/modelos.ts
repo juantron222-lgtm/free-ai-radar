@@ -144,3 +144,56 @@ export const CANDIDATE_FILTERS: readonly CategoryFilter[] = [
   capabilityFilter('herramientas', 'Usa herramientas', 'Llamada a herramientas documentada.', 'tool-use'),
   ...FACT_FILTERS,
 ];
+
+// ---------------------------------------------------------------------------
+// La respuesta corta
+// ---------------------------------------------------------------------------
+
+/**
+ * Lo que la portada de la vertical contesta antes de enseñar una sola tarjeta.
+ *
+ * Quien llega desde «modelos de IA gratis» quiere tres cifras, no la teoría:
+ * cuántos se usan gratis en su chat, cuántos por API y cuántos se descargan.
+ * Todo sale de los datos —nada escrito a mano que caduque cuando cambie un
+ * modelo— y la fecha es la de la revisión más reciente, no la de hoy.
+ */
+export interface RespuestaCorta {
+  chat: Tool[];
+  api: Tool[];
+  pesos: Tool[];
+  /** La `lastVerifiedAt` más reciente entre los modelos de la página. */
+  revisadaEl: string | null;
+  /** Los últimos que entraron en el catálogo, por `detectedAt`. */
+  recientes: Tool[];
+}
+
+export function respuestaCorta(tools: readonly Tool[], cuantosRecientes = 3): RespuestaCorta {
+  const fechas = tools.map((t) => t.lastVerifiedAt).filter(Boolean).sort();
+  return {
+    chat: enChatGratis(tools),
+    api: conApiGratis(tools),
+    pesos: conPesosAbiertos(tools),
+    revisadaEl: fechas.at(-1) ?? null,
+    recientes: [...tools]
+      .filter((t) => t.detectedAt)
+      .sort((a, b) => b.detectedAt.localeCompare(a.detectedAt) || a.name.localeCompare(b.name))
+      .slice(0, cuantosRecientes),
+  };
+}
+
+/**
+ * Dos modelos de la misma página oficial con respuestas distintas a «¿API gratis?».
+ *
+ * Es el ejemplo de que la puerta no se hereda del fabricante. Antes iba escrito
+ * a mano, con números de versión que el fabricante cambió por debajo; ahora se
+ * busca en los datos, y si no hay pareja la página no pone ejemplo.
+ */
+export function parSinHerencia(tools: readonly Tool[]): [Tool, Tool] | null {
+  for (const libre of tools.filter((t) => t.access.apiFree === 'yes')) {
+    const otro = tools.find(
+      (t) => t.slug !== libre.slug && t.officialUrl === libre.officialUrl && t.access.apiFree === 'no'
+    );
+    if (otro) return [libre, otro];
+  }
+  return null;
+}
