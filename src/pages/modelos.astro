@@ -184,7 +184,7 @@ const faqs = [
 
 <BaseLayout
   title={`Modelos de IA gratis: cuáles usar sin pagar y cómo (${tools.length} revisados)`}
-  description={`Qué modelos de IA puedes usar gratis: ${corta.chat.length} en el chat de su fabricante, ${corta.api.length} con API gratuita y ${corta.pesos.length} para descargar en tu equipo. ${tools.length} revisados, cada dato con su fuente oficial.`}
+  description={`Qué modelos de IA puedes usar gratis: ${corta.chat.length} en su chat, ${corta.api.length} con API gratuita y ${corta.pesos.length} para descargar. ${tools.length} revisados con fuente oficial.`}
   crumbs={crumbs}
   migasEnCabecera
   schemas={[itemListSchema(tools, 'Modelos de IA revisados'), faqSchema(faqs)]}
@@ -419,6 +419,18 @@ const faqs = [
 
   .corta strong {
     color: var(--ink-strong);
+  }
+
+  /* Enlaces dentro del texto: color y subrayado, nunca sólo color. */
+  .corta a,
+  .corta-fecha a {
+    color: var(--signal);
+    text-decoration: underline;
+  }
+
+  .corta a:hover,
+  .corta-fecha a:hover {
+    color: var(--signal-strong);
   }
 
   .corta-fecha {
