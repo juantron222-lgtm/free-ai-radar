@@ -1126,13 +1126,14 @@
       "hasWatermark": "unverified",
       "commercialUse": "yes",
       "creditReset": "unknown",
-      "verifiedAt": "2026-12-05",
-      "summary": "Plan Free a 0 € para una persona: editor, más de 1,6 millones de plantillas y 4,7 millones de elementos, y una cuota limitada de IA «para probar» sus herramientas, sin cifra ni periodo publicados. Pro cuesta 110 € al año.",
+      "verifiedAt": "2026-12-12",
+      "summary": "Plan Free a 0 € para una persona: editor, más de 1,6 millones de plantillas y 4,7 millones de fotos, vídeos y otros elementos, 5 GB de almacenamiento y una cuota limitada de IA «para probar» sus herramientas, sin cifra ni periodo publicados. Pro cuesta 110 € al año.",
       "limits": [
         "Cuota limitada de IA «para probar» sus herramientas; Canva no publica cuántos usos son ni cada cuánto se renueva",
         "Quitar fondos, Edición Mágica, Expansión Mágica y Captura Mágica: no incluidos en Gratis",
-        "1,6 millones de plantillas y 4,7 millones de elementos",
+        "1,6 millones de plantillas y 4,7 millones de fotos, vídeos, gráficos y audios",
         "1 kit de marca, sólo 3 colores",
+        "5 GB de almacenamiento en la nube",
         "Plan de pago más barato: Pro, 110 € al año"
       ],
       "creditsAmount": "Cuota de IA limitada, sin cifra ni periodo publicados",
@@ -1193,13 +1194,13 @@
     ],
     "evidence": [
       {
-        "checkedAt": "2026-12-09",
+        "checkedAt": "2026-12-12",
         "field": "freePlan.limits",
         "outcome": "stated",
         "scope": "product",
         "sourceUrl": "https://www.canva.com/pricing/",
         "sourceKind": "pricing",
-        "quote": "Free · Design anything and bring your ideas to life. No cost, just creativity. · € · 0 · /month for one person · Get started · Includes: · 1.6M+ templates and 4.7M+ elements to start fast · Easy-to-use editor with 1000+ design types · 1 Brand Kit (maximum of 3 colors only) · Limited AI allowance^"
+        "quote": "Free · Design anything and bring your ideas to life. No cost, just creativity. · € · 0 · /month for one person · Get started · With Free, get: · Easy drag-and-drop editor and 1,000+ design types · 1.6M+ templates to start fast · 4.7M+ photos, videos, graphics, and audio · 1 Brand Kit (3 colors only) · Ad insights and AI ad creation^ · Access to Affinity · 5GB of cloud storage · AI usage · Limited AI allowance^"
       },
       {
         "field": "freePlan.commercialUse",
@@ -1251,7 +1252,7 @@
     "nextReviewAt": "2026-12-23",
     "lastVerifiedAt": "2026-12-05",
     "updatedAt": "2026-11-02",
-    "auditNotes": "Cambio del 5 de diciembre de 2026, aprobado por Juan: la renovación pasa de «mensual» a «sin comprobar», porque la página de precios ya no atribuye un periodo a la cuota del plan gratuito. Revisada el 9 de diciembre de 2026: la lista del plan gratuito ya no menciona los 5 GB de almacenamiento, así que la ficha deja de darlos."
+    "auditNotes": "Cambio del 5 de diciembre de 2026, aprobado por Juan: la renovación pasa de «mensual» a «sin comprobar», porque la página de precios ya no atribuye un periodo a la cuota del plan gratuito. Revisada el 9 de diciembre de 2026: la lista del plan gratuito ya no menciona los 5 GB de almacenamiento, así que la ficha deja de darlos. Revisada el 12 de diciembre de 2026: la página de precios vuelve a dar «5GB of cloud storage» en el plan gratuito, y la ficha lo recupera."
   },
   {
     "skillLevel": "beginner",
@@ -5750,11 +5751,11 @@
           "condition": "8.000 créditos al mes, hasta 7 minutos",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-11-22",
+            "checkedAt": "2026-12-12",
             "scope": "product",
             "sourceUrl": "https://fish.audio/plan/",
             "sourceKind": "pricing",
-            "quote": "Free Tier · $0 /mo · No credit card needed · 8,000 credits monthly · Up to 7 minutes generation · Up to 500 characters per generation · 3 public voice slots · Standard generation speed · [tachado] Enhanced voice cloning · [tachado] Commercial use"
+            "quote": "8,000 · credits monthly · Up to 7 minutes of generation"
           }
         }
       ]
@@ -5791,21 +5792,21 @@
     ],
     "evidence": [
       {
-        "checkedAt": "2026-11-22",
+        "checkedAt": "2026-12-12",
         "scope": "product",
         "field": "freePlan.limits",
         "outcome": "stated",
         "sourceUrl": "https://fish.audio/plan/",
         "sourceKind": "pricing",
-        "quote": "Free Tier · $0 /mo · No credit card needed · 8,000 credits monthly · Up to 7 minutes generation · Up to 500 characters per generation · 3 public voice slots · Standard generation speed · [tachado] Enhanced voice cloning · [tachado] Commercial use"
+        "quote": "Free Tier · Experience realistic AI voice technology. · $ · 0 · / month · No credit card needed · Sign up for free · 8,000 · credits monthly · Up to 7 minutes of generation · Up to 500 characters per generation · 3 public voice slots · Standard generation speed · [tachado] Enhanced voice cloning · [tachado] Commercial use"
       },
       {
         "field": "capabilities",
         "outcome": "stated",
         "sourceUrl": "https://fish.audio/",
         "sourceKind": "official",
-        "checkedAt": "2026-08-18",
-        "quote": "text-to-speech, voice cloning, speech-to-text · Voice cloning in as little as 15 seconds · 30+ languages",
+        "checkedAt": "2026-12-12",
+        "quote": "Fish Audio Transcribe Stream 2: The Speech-to-Text Model Built for Voice Agents […] Fish Audio S3 Pro: Text-to-Speech That Gets Every Word Right […] Clone signature voices or craft brand personas for games, animation, and interactive stories. Fine-tune dynamic emotions online or with easy-to-use API.",
         "scope": "cloud"
       },
       {
@@ -8330,6 +8331,12 @@
         "kind": "launch",
         "summary": "OpenAI presenta GPT-6 Sol y GPT-6 Luna, con el mismo contexto que Astra y una fracción de su precio. En la página de precios del 17 de octubre de 2026, Sol figura ya como GPT-6.1 Sol, a 2 $ y 10 $ por millón.",
         "sourceUrl": "https://openai.com/index/introducing-gpt-6-sol-and-luna"
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "launch",
+        "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "summary": "OpenAI lanza GPT-6.3 Astra, su nuevo modelo principal, al mismo precio por API que GPT-6.2 Astra (8 $ por millón de tokens de entrada y 40 $ de salida). En ChatGPT, el anuncio lo lleva a Plus, Pro, Business, Edu y Enterprise; no menciona el plan gratuito."
       }
     ],
     "affiliation": {
@@ -8353,8 +8360,8 @@
       "api"
     ],
     "freeModel": "paid_only",
-    "tagline": "Tres gamas, ninguna gratis por API.",
-    "descriptionShort": "La generación actual de OpenAI, en tres gamas: Astra («Our most capable model for the most demanding work»), Sol —ya en su versión 6.1— y Luna, la económica. Su página de precios no menciona capa gratuita ni tokens de regalo: se paga por token desde el primero.",
+    "tagline": "Cuatro gamas, ninguna gratis por API.",
+    "descriptionShort": "La generación actual de OpenAI por API, en cuatro gamas: GPT-6.3 Astra («Our flagship model for your hardest projects»), GPT-6.2 Sol, GPT-6.1 Terra y GPT-6 Luna, la económica. Su página de precios no menciona capa gratuita ni tokens de regalo: se paga por token desde el primero.",
     "verdict": "Se paga desde el primer token. Lo que una persona puede usar sin pagar es ChatGPT, que es otra cosa —una aplicación, con su propia ficha—, y su plan gratuito ni siquiera sirve GPT-6: según la ayuda de OpenAI, usa GPT-5.6 Luna.",
     "freePlan": {
       "requiresSignup": "yes",
@@ -8362,15 +8369,15 @@
       "hasWatermark": "unverified",
       "commercialUse": "unverified",
       "creditReset": "none",
-      "verifiedAt": "2026-12-05",
+      "verifiedAt": "2026-12-12",
       "summary": "Sin capa gratuita documentada. Precios estándar por millón de tokens en contexto corto: 6.2 Astra, 8 $ de entrada y 40 $ de salida; 6.2 Sol, 2 $ y 10 $; Astra, 10 $ y 50 $; 6.1 Sol, 2 $ y 10 $; 6.1 Terra, 1 $ y 5 $; Luna, 0,10 $ y 0,50 $. El contexto largo se tarifa aparte.",
       "limits": [
-        "GPT-6.2 Astra: 8 $/M entrada · 40 $/M salida (contexto corto)",
+        "GPT-6.3 Astra: 8 $/M entrada · 40 $/M salida (contexto corto)",
         "GPT-6.2 Sol: 2 $/M entrada · 10 $/M salida (contexto corto)",
-        "GPT-6 Astra: 10 $/M entrada · 50 $/M salida (contexto corto)",
-        "GPT-6.1 Sol: 2 $/M entrada · 10 $/M salida (contexto corto)",
         "GPT-6.1 Terra: 1 $/M entrada · 5 $/M salida (contexto corto)",
         "GPT-6 Luna: 0,10 $/M entrada · 0,50 $/M salida (contexto corto)",
+        "GPT-6.2 Astra: 8 $/M entrada · 40 $/M salida (contexto corto; versión anterior, sigue en la API)",
+        "GPT-6 Astra: 10 $/M entrada · 50 $/M salida (contexto corto; versión anterior, sigue en la API)",
         "Las tarifas por lotes y flex son la mitad; el modo rápido, el doble",
         "La página de precios no documenta capa gratuita",
         "El plan gratuito de ChatGPT usa GPT-5.6 Luna, no GPT-6"
@@ -8385,6 +8392,7 @@
     },
     "capabilities": [
       "text-generation",
+      "vision",
       "api"
     ],
     "startEffort": "signup",
@@ -8428,30 +8436,30 @@
     ],
     "evidence": [
       {
-        "checkedAt": "2026-12-08",
+        "checkedAt": "2026-12-12",
         "scope": "api",
         "field": "capabilities",
         "outcome": "stated",
         "sourceUrl": "https://developers.openai.com/api/docs/models",
         "sourceKind": "docs",
-        "quote": "GPT-6.2 Astra · Our most capable model for your hardest projects, from start to finish. […] GPT-6.2 Sol · Our go-to model for everyday work, from coding to powering agents at scale. […] GPT-6 Luna · Our most efficient model for focused, high-volume tasks."
+        "quote": "Astra · GPT-6.3 Astra · Our flagship model for your hardest projects […] Sol · GPT-6.2 Sol · Our go-to model for everyday work, from coding to powering agents at scale. […] Terra · GPT-6.1 Terra · A fast, efficient model for visual reasoning, precise computer use, and clear, natural writing. […] Luna · GPT-6 Luna · Our most efficient model for focused, high-volume tasks. […] All latest OpenAI models support text and image input, text output, multilingual capabilities, and vision."
       },
       {
-        "checkedAt": "2026-12-05",
+        "checkedAt": "2026-12-12",
         "field": "freePlan.limits",
         "outcome": "stated",
         "scope": "api",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing?latest-pricing-expanded=true",
         "sourceKind": "pricing",
-        "quote": "gpt-6.2-astra $8.00 $40.00 · gpt-6.2-sol $2.00 $10.00 · gpt-6-astra $10.00 $50.00 · gpt-6.1-sol $2.00 $10.00 · gpt-6.1-terra $1.00 $5.00 · gpt-6-luna $0.10 $0.50 [Modelo · entrada · salida, por millón de tokens, contexto corto, tarifa estándar.]"
+        "quote": "gpt-6.3-astra · $8.00 · $40.00 […] gpt-6.2-sol · $2.00 · $10.00 […] gpt-6.1-terra · $1.00 · $5.00 […] gpt-6-luna · $0.10 · $0.50 […] gpt-6.2-astra · $8.00 · $40.00 […] gpt-6-astra · $10.00 · $50.00"
       }
     ],
-    "auditNotes": "`chat` y `chatFree` se quedan sin afirmar: help.openai.com, openai.com/chatgpt/pricing y el blog devuelven 403 a toda lectura automática, así que no hay forma de comprobar qué modelo sirve el plan gratuito de ChatGPT. Las capacidades se quedan en lo que la tabla de modelos demuestra. El 5 de diciembre de 2026 la tabla de precios de la API encabeza con GPT-6.2 Astra (8 $/40 $) y GPT-6.2 Sol (2 $/10 $); los precios de los demás modelos GPT-6 no cambian. La tabla completa sólo se ve con «All models» desplegado: la evidencia cita esa URL.",
+    "auditNotes": "`chat` y `chatFree` se quedan sin afirmar: help.openai.com, openai.com/chatgpt/pricing y el blog devuelven 403 a toda lectura automática, así que no hay forma de comprobar qué modelo sirve el plan gratuito de ChatGPT. Las capacidades se quedan en lo que la tabla de modelos demuestra. El 5 de diciembre de 2026 la tabla de precios de la API encabeza con GPT-6.2 Astra (8 $/40 $) y GPT-6.2 Sol (2 $/10 $); los precios de los demás modelos GPT-6 no cambian. La tabla completa sólo se ve con «All models» desplegado: la evidencia cita esa URL. Revisada el 12 de diciembre de 2026: GPT-6.3 Astra sustituye a 6.2 Astra como modelo principal; Terra entra en la lista de modelos destacados. Se añade «vision» con la frase de la página de modelos.",
     "slug": "gpt-5-6",
     "id": "tool_gpt-5-6",
     "nextReviewAt": "2027-01-15",
-    "lastVerifiedAt": "2026-10-17",
-    "updatedAt": "2026-10-17"
+    "lastVerifiedAt": "2026-12-12",
+    "updatedAt": "2026-12-12"
   },
   {
     "secondaryCategories": [],
@@ -8930,11 +8938,11 @@
         "checkedAt": "2026-08-13"
       },
       {
-        "url": "https://docs.grok.com/overview",
+        "url": "https://docs.grok.com/developers/model-capabilities/imagine",
         "label": "Documentación oficial de xAI",
         "kind": "docs",
         "publisher": "docs.grok.com",
-        "checkedAt": "2026-12-09"
+        "checkedAt": "2026-12-12"
       },
       {
         "url": "https://x.ai/news/x-subscription",
@@ -8996,10 +9004,10 @@
       {
         "field": "capabilities",
         "outcome": "stated",
-        "sourceUrl": "https://docs.grok.com/overview",
+        "sourceUrl": "https://docs.grok.com/developers/model-capabilities/imagine",
         "sourceKind": "docs",
-        "checkedAt": "2026-12-09",
-        "quote": "Image & Video · Overview · Image Generation · Image Editing · Multi-Image Editing · Image Prompting Guide · Video Generation · Video Overview · New · Image-to-Video · Reference-to-Video · Video Editing · Video Extension [Índice de la documentación; docs.x.ai redirige a docs.grok.com.]",
+        "checkedAt": "2026-12-12",
+        "quote": "The image & video API lets you generate and edit images and videos with Grok image & video models. Use it for image generation, image editing with up to 5 reference images, video generation from text or still images, video editing, and more.",
         "scope": "cloud"
       },
       {
@@ -13738,8 +13746,8 @@
         "outcome": "stated",
         "sourceUrl": "https://docs.midjourney.com/hc/en-us/articles/37460773864589-Video",
         "sourceKind": "docs",
-        "checkedAt": "2026-11-19",
-        "quote": "Turn your images into captivating 5 second videos using Midjourney! […] feeding Midjourney an image to serve as the first frame",
+        "checkedAt": "2026-12-12",
+        "quote": "Turn your images into captivating 5 second videos using Midjourney! […] It's as simple as giving Midjourney an image to use as the first frame",
         "scope": "cloud"
       }
     ],

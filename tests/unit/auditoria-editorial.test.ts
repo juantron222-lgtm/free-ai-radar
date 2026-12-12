@@ -239,7 +239,8 @@ describe('los precios son los del modelo del que habla la ficha', () => {
     const gpt = tools.find((t) => t.slug === 'gpt-5-6')!;
     const texto = gpt.freePlan.limits.join(' · ');
     expect(texto, 'no distingue contexto').toMatch(/contexto corto/i);
-    expect(texto, 'Sol con el precio que no era').toMatch(/6\.1 Sol: 2 \$/);
+    // Desde el 12 de diciembre de 2026 la Sol vigente es la 6.2, al mismo precio.
+    expect(texto, 'Sol con el precio que no era').toMatch(/6\.\d Sol: 2 \$/);
     expect(texto).not.toMatch(/Sol: 4 \$/);
     expect(texto).toMatch(/Astra: 10 \$/);
   });
