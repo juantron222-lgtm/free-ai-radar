@@ -1,0 +1,52 @@
+---
+/**
+ * Las preguntas frecuentes de una vertical, a la vista.
+ *
+ * Cada vertical ya publicaba estas preguntas en el marcado FAQPage, pero sólo
+ * ahí: Google pide que lo que se le marca se vea en la página, y el lector que
+ * llega con esa misma pregunta no la encontraba. Recibe exactamente el mismo
+ * array que `faqSchema`, así que el texto visible y el marcado no pueden
+ * separarse.
+ */
+interface Props {
+  faqs: readonly { question: string; answer: string }[];
+}
+
+const { faqs } = Astro.props;
+---
+
+{faqs.length > 0 && (
+  <section class="vert-block" id="preguntas" aria-labelledby="preguntas-h">
+    <div class="vert-block-head">
+      <h2 class="vert-h2" id="preguntas-h">Preguntas frecuentes</h2>
+    </div>
+    <dl class="faq">
+      {faqs.map((f) => (
+        <div>
+          <dt>{f.question}</dt>
+          <dd>{f.answer}</dd>
+        </div>
+      ))}
+    </dl>
+  </section>
+)}
+
+<style>
+  .faq {
+    display: grid;
+    gap: var(--space-s);
+    margin: 0;
+    max-width: 70ch;
+  }
+
+  .faq dt {
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .faq dd {
+    margin: var(--space-3xs) 0 0;
+    color: var(--ink-muted);
+    line-height: 1.55;
+  }
+</style>

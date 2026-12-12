@@ -1,4 +1,5 @@
 ---
+import PreguntasFrecuentes from '@components/catalog/PreguntasFrecuentes.astro';
 import type { Tool } from '@lib/domain/tool';
 import BaseLayout from '@layouts/BaseLayout.astro';
 import CabeceraPagina from '@components/site/CabeceraPagina.astro';
@@ -380,22 +381,7 @@ const faqs = [
       />
     </section>
 
-    <!-- ------------------------------------------------------------------ -->
-    {/* El mismo texto que el marcado FAQPage: antes iba sólo en el JSON-LD y
-        Google pide que lo marcado se vea en la página. */}
-    <section class="vert-block" id="preguntas" aria-labelledby="preguntas-h">
-      <div class="vert-block-head">
-        <h2 class="vert-h2" id="preguntas-h">Preguntas frecuentes</h2>
-      </div>
-      <dl class="faq">
-        {faqs.map((f) => (
-          <div>
-            <dt>{f.question}</dt>
-            <dd>{f.answer}</dd>
-          </div>
-        ))}
-      </dl>
-    </section>
+    <PreguntasFrecuentes faqs={faqs} />
 
     <p class="vert-tail">
       ¿Falta alguno, o hay un dato que ya no es cierto?
@@ -438,24 +424,6 @@ const faqs = [
     max-width: 62ch;
     font-size: 0.875rem;
     color: var(--ink-muted);
-  }
-
-  .faq {
-    display: grid;
-    gap: var(--space-s);
-    margin: 0;
-    max-width: 70ch;
-  }
-
-  .faq dt {
-    font-weight: 600;
-    color: var(--ink);
-  }
-
-  .faq dd {
-    margin: var(--space-3xs) 0 0;
-    color: var(--ink-muted);
-    line-height: 1.55;
   }
 
   .vert-doors {

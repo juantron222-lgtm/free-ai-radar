@@ -1,4 +1,5 @@
 ---
+import PreguntasFrecuentes from '@components/catalog/PreguntasFrecuentes.astro';
 import type { Tool } from '@lib/domain/tool';
 import BaseLayout from '@layouts/BaseLayout.astro';
 import CabeceraPagina from '@components/site/CabeceraPagina.astro';
@@ -213,6 +214,8 @@ const faqs = [
         noun="audio"
       />
     </section>
+
+    <PreguntasFrecuentes faqs={faqs} />
 
     <p class="vert-tail">
       ¿Falta alguna, o hay un dato que ya no es cierto?
