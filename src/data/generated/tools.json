@@ -2350,6 +2350,12 @@
         "kind": "free_plan_reduced",
         "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
         "summary": "La documentación de precios de Anthropic dice ahora que la API de Claude no tiene capa gratuita ni prueba y que las cuentas nuevas no incluyen créditos gratis. Antes decía que recibían «a small amount of free credits». Lo vimos el 5 de diciembre de 2026; no publica desde cuándo."
+      },
+      {
+        "date": "2026-11-09",
+        "kind": "price_change",
+        "sourceUrl": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+        "summary": "Anthropic lanza Claude Fable 5.2, que sustituye a 5.1 como versión recomendada, y baja el precio por API de 10 $ y 50 $ a 8 $ y 40 $ por millón de tokens de entrada y de salida. La ficha lo recogió el 12 de diciembre de 2026."
       }
     ],
     "affiliation": {
@@ -2364,11 +2370,11 @@
     "slug": "claude-fable",
     "id": "tool_claude-fable",
     "nextReviewAt": "2027-01-20",
-    "lastVerifiedAt": "2026-10-22",
-    "updatedAt": "2026-10-23",
+    "lastVerifiedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
     "kind": "model",
     "categorySlug": "modelos",
-    "name": "Claude Fable 5.1",
+    "name": "Claude Fable 5.2",
     "verification": "partially_verified",
     "officialUrl": "https://platform.claude.com/docs/en/models/fable-5-1/overview",
     "pricingUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
@@ -2379,19 +2385,19 @@
       "web"
     ],
     "freeModel": "paid_only",
-    "tagline": "Lo que Anthropic recomienda cuando Opus no llega, a 10 $ y 50 $ por millón de tokens.",
-    "descriptionShort": "El modelo de Claude «for demanding reasoning and long-horizon agentic work», presentado en septiembre de 2026. Es el mismo modelo que Mythos 5.1, con salvaguardas de ciberseguridad y biología. Un millón de tokens de contexto, 128K de salida y pensamiento adaptativo siempre activo.",
-    "verdict": "La propia documentación dice que se empiece por Opus 5.5 y se pase a Fable 5.1 sólo si no basta («when your evals on Claude Opus 5.5 at higher effort still fall short»). Cuesta 2,5 veces Opus por token y no entra en el plan Free de claude.ai.",
+    "tagline": "Lo que Anthropic recomienda cuando Opus no llega, a 8 $ y 40 $ por millón de tokens.",
+    "descriptionShort": "El modelo de Claude «for demanding reasoning and long-horizon agentic work», en su versión 5.2, de noviembre de 2026. Es el mismo modelo que Mythos 5.2, con salvaguardas de ciberseguridad y biología. Un millón de tokens de contexto, 128K de salida y pensamiento adaptativo siempre activo.",
+    "verdict": "La propia documentación dice que se empiece por Opus 5.5 y se pase a Fable sólo si no basta. Con la versión 5.2 bajó de precio, pero sigue costando el doble que Opus por token y no entra en el plan Free de claude.ai.",
     "freePlan": {
       "requiresSignup": "unverified",
       "requiresCreditCard": "unverified",
       "hasWatermark": "unverified",
       "commercialUse": "unverified",
       "creditReset": "none",
-      "verifiedAt": "2026-12-05",
-      "summary": "Sin capa gratuita de API ni prueba: las cuentas nuevas ya no reciben créditos gratis. 10 $ por millón de tokens de entrada y 50 $ de salida. En claude.ai no está en el plan Free: en Pro se usa con créditos de uso y en Max, hasta la mitad de los límites semanales.",
+      "verifiedAt": "2026-12-12",
+      "summary": "Sin capa gratuita de API ni prueba: las cuentas nuevas ya no reciben créditos gratis. 8 $ por millón de tokens de entrada y 40 $ de salida. En claude.ai no está en el plan Free: en Pro se usa con créditos de uso y en Max, hasta la mitad de los límites semanales.",
       "limits": [
-        "10 $/M de entrada · 50 $/M de salida",
+        "8 $/M de entrada · 40 $/M de salida",
         "Contexto de 1M de tokens · salida máxima de 128K",
         "No entra en el plan Free de claude.ai: en Pro, con créditos de uso; en Max, hasta el 50 % de los límites semanales",
         "Sin capa gratuita de API ni prueba: las cuentas nuevas ya no reciben créditos gratis"
@@ -2430,35 +2436,28 @@
         "label": "Documentación oficial de modelos",
         "kind": "docs",
         "publisher": "platform.claude.com",
-        "checkedAt": "2026-10-22"
-      },
-      {
-        "url": "https://platform.claude.com/docs/en/models/fable-5-1/overview",
-        "label": "Claude Fable 5.1 en la documentación",
-        "kind": "docs",
-        "publisher": "platform.claude.com",
-        "checkedAt": "2026-10-22"
+        "checkedAt": "2026-12-12"
       },
       {
         "url": "https://platform.claude.com/docs/en/about-claude/pricing",
         "label": "Precios de la API de Claude",
         "kind": "pricing",
         "publisher": "platform.claude.com",
-        "checkedAt": "2026-10-22"
+        "checkedAt": "2026-12-12"
       },
       {
         "url": "https://claude.com/pricing",
         "label": "Planes de Claude",
         "kind": "pricing",
         "publisher": "claude.com",
-        "checkedAt": "2026-10-22"
+        "checkedAt": "2026-12-12"
       },
       {
-        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
-        "label": "Anuncio de Claude Fable 5.1 y Mythos 5.1",
+        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+        "label": "Anuncio de Claude Fable 5.2 y Mythos 5.2",
         "kind": "official",
         "publisher": "anthropic.com",
-        "checkedAt": "2026-10-22"
+        "checkedAt": "2026-12-12"
       },
       {
         "url": "https://www.anthropic.com/claude/mythos",
@@ -2477,22 +2476,22 @@
     ],
     "evidence": [
       {
-        "checkedAt": "2026-10-22",
+        "checkedAt": "2026-12-12",
         "scope": "api",
         "field": "capabilities",
         "outcome": "stated",
         "sourceUrl": "https://platform.claude.com/docs/en/models/overview",
         "sourceKind": "docs",
-        "quote": "Claude Fable 5.1 · For demanding reasoning and long-horizon agentic work · Adaptive (always on) · Context window · 1M tokens · Max output · 128K tokens"
+        "quote": "Use Claude Fable 5.2 for demanding reasoning and long-horizon agentic work […] All current models support text and image input, text output, multilingual capabilities, vision, and tool use. […] Context window 1M tokens 1M tokens 1M tokens 1M tokens"
       },
       {
-        "checkedAt": "2026-10-22",
+        "checkedAt": "2026-12-12",
         "scope": "api",
         "field": "freePlan.limits",
         "outcome": "stated",
         "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
         "sourceKind": "pricing",
-        "quote": "Claude Fable 5.1 · For demanding reasoning and long-horizon agentic work · $10 / MTok · $50 / MTok"
+        "quote": "Claude Fable 5.2 · For demanding reasoning and long-horizon agentic work · $8 / MTok · $40 / MTok"
       },
       {
         "checkedAt": "2026-12-05",
@@ -2513,7 +2512,7 @@
         "lookedFor": "Si se puede usar comercialmente lo que genera la API. Los términos comerciales dicen que el cliente «owns its Outputs» y que Anthropic le cede sus derechos sobre ellos, pero no hablan de uso comercial; los créditos se rigen por unos «Supplemental Credits Terms» aparte."
       }
     ],
-    "auditNotes": "Cambio del 5 de diciembre de 2026, aprobado por Juan: de «prueba temporal» a «sólo de pago», porque las cuentas nuevas de la API ya no reciben créditos gratis. Lo que diga la ficha sobre el plan gratuito de claude.ai no cambia."
+    "auditNotes": "Cambio del 5 de diciembre de 2026, aprobado por Juan: de «prueba temporal» a «sólo de pago», porque las cuentas nuevas de la API ya no reciben créditos gratis. Lo que diga la ficha sobre el plan gratuito de claude.ai no cambia. Revisada el 12 de diciembre de 2026: la ficha pasa de Fable 5.1 a 5.2 (lanzada el 9 de noviembre). El vigilante no lo vio porque las páginas oficiales siguen listando la 5.1 entre los modelos antiguos."
   },
   {
     "skillLevel": "beginner",
