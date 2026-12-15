@@ -121,7 +121,9 @@ describe('el peso no convierte la portada en una galería', () => {
   });
 
   it('el conjunto de la cohorte cabe holgadamente', () => {
-    const total = entradas.reduce((n, [, m]) => n + m.bytes, 0);
+    // Varias fichas pueden compartir un mismo fichero: se cuenta una vez, que es lo que se descarga.
+    const porFichero = new Map(entradas.map(([, m]) => [m.ruta, m.bytes]));
+    const total = [...porFichero.values()].reduce((n, b) => n + b, 0);
     expect(total, `${(total / 1024).toFixed(1)} kB en total`).toBeLessThan(400 * 1024);
   });
 });

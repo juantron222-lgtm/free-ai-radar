@@ -19668,6 +19668,7 @@
       "creatorValue": 4
     },
     "alternatives": [
+      "gemini-4-hydrogen",
       "gemini-4-carbon",
       "gemini-3-flash",
       "gemini-3-pro"
@@ -19823,6 +19824,7 @@
       "creatorValue": 4
     },
     "alternatives": [
+      "gemini-4-hydrogen",
       "gemini-3-flash",
       "gemini-3-pro"
     ],
@@ -19877,6 +19879,199 @@
       }
     ],
     "auditNotes": "Ficha creada el 5 de diciembre de 2026, aprobada por Juan, al anunciarse la retirada de Gemini 4 Argon en su favor. El acceso desde la app se apoya en la página de planes de España, que pone «Incluye Gemini 4 Carbon» sobre Google AI Ultra; en AI Pro sólo aparece en el Modo IA de la Búsqueda, y la ficha no lo da como incluido en la app."
+  },
+  {
+    "skillLevel": "beginner",
+    "secondaryCategories": [],
+    "tags": [],
+    "useCases": [],
+    "languages": [
+      "en"
+    ],
+    "privacy": {
+      "trainsOnUserData": "partial",
+      "gdprNotes": "En el Espacio Económico Europeo, Suiza y Reino Unido, Google aplica también a la capa gratuita sus condiciones de pago: no usa tus peticiones ni las respuestas para mejorar sus productos. Fuera de esa zona sí las usa, y personas pueden revisarlas."
+    },
+    "descriptionLong": "",
+    "pros": [],
+    "cons": [],
+    "bestFor": [],
+    "notFor": [],
+    "alternativeNames": [],
+    "changelog": [
+      {
+        "date": "2026-11-12",
+        "kind": "launch",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/changelog",
+        "summary": "Google publica Gemini 4 Hydrogen en la API, con capa gratuita y, en el nivel de pago, 1,50 $ por millón de tokens de entrada y 7,50 $ de salida."
+      }
+    ],
+    "affiliation": {
+      "isAffiliate": false
+    },
+    "sponsorship": {
+      "isSponsored": false
+    },
+    "status": "published",
+    "detectedAt": "2026-12-15",
+    "licences": {},
+    "slug": "gemini-4-hydrogen",
+    "id": "tool_gemini-4-hydrogen",
+    "nextReviewAt": "2027-01-15",
+    "lastVerifiedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "kind": "model",
+    "categorySlug": "modelos",
+    "name": "Gemini 4 Hydrogen",
+    "verification": "partially_verified",
+    "officialUrl": "https://ai.google.dev/gemini-api/docs/models",
+    "pricingUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+    "hosting": "cloud",
+    "openSource": "no",
+    "platforms": [
+      "api",
+      "web"
+    ],
+    "freeModel": "freemium",
+    "tagline": "El único Gemini 4 con capa gratuita en la API.",
+    "descriptionShort": "El modelo de la familia Gemini 4 pensado para programación diaria y agentes, «with speed and efficiency». Disponible en la API desde el 12 de noviembre de 2026, con un millón de tokens de contexto. Es el único Gemini 4 que la tabla de precios marca gratis en la capa gratuita.",
+    "verdict": "Si quieres probar un modelo de Gemini 4 por API sin pagar, éste es el que hay: Carbon y Neon no están en la capa gratuita. Google no publica cuánto deja usar gratis, y con usuarios en Europa las condiciones obligan a pasar al nivel de pago.",
+    "freePlan": {
+      "requiresSignup": "yes",
+      "requiresCreditCard": "unverified",
+      "hasWatermark": "unverified",
+      "commercialUse": "unverified",
+      "creditReset": "unknown",
+      "verifiedAt": "2026-12-15",
+      "summary": "La tabla oficial marca «Free of charge» en la capa gratuita para la entrada y la salida, sin publicar cuánto se puede usar. En el nivel de pago cuesta 1,50 $ por millón de tokens de entrada y 7,50 $ de salida. La búsqueda de Google integrada no está en la capa gratuita.",
+      "limits": [
+        "Capa gratuita en la API: entrada y salida «Free of charge»; la cantidad no se publica",
+        "De pago: 1,50 $/M de entrada · 7,50 $/M de salida",
+        "Contexto de 1M de tokens y respuestas de hasta 1M",
+        "Sin búsqueda de Google integrada en la capa gratuita («Not available»)",
+        "Si tu aplicación tiene usuarios en el Espacio Económico Europeo, Suiza o Reino Unido, las condiciones exigen usar el nivel de pago"
+      ],
+      "includedCapabilities": [
+        {
+          "capability": "text-generation",
+          "condition": "capa gratuita de la API, sin cifras publicadas",
+          "evidence": {
+            "outcome": "stated",
+            "checkedAt": "2026-12-15",
+            "scope": "api",
+            "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+            "sourceKind": "pricing",
+            "quote": "Feature\tFree Tier\tPaid Tier, per 1M tokens in USD · Input price\tFree of charge\t$1.50 · Output price (including thinking tokens)\tFree of charge\t$7.50 · Context caching price\tFree of charge\t$0.075"
+          }
+        }
+      ]
+    },
+    "access": {
+      "chat": "unverified",
+      "chatFree": "unverified",
+      "api": "yes",
+      "apiFree": "yes",
+      "weights": "no",
+      "chatWhere": "gemini.google.com"
+    },
+    "capabilities": [
+      "text-generation",
+      "code-generation",
+      "reasoning",
+      "api"
+    ],
+    "startEffort": "signup",
+    "startEffortReason": "Hace falta una cuenta de Google y una clave de API de Google AI Studio.",
+    "scores": {
+      "freeReal": 6,
+      "usefulness": 10,
+      "ease": 6,
+      "transparency": 9,
+      "creatorValue": 4
+    },
+    "alternatives": [
+      "gemini-3-flash",
+      "gemini-4-carbon"
+    ],
+    "sources": [
+      {
+        "url": "https://ai.google.dev/gemini-api/docs/pricing",
+        "label": "Precios de la API de Gemini",
+        "kind": "pricing",
+        "publisher": "ai.google.dev",
+        "checkedAt": "2026-12-15"
+      },
+      {
+        "url": "https://ai.google.dev/gemini-api/docs/models",
+        "label": "Modelos de la API de Gemini",
+        "kind": "docs",
+        "publisher": "ai.google.dev",
+        "checkedAt": "2026-12-15"
+      },
+      {
+        "url": "https://ai.google.dev/gemini-api/docs/changelog",
+        "label": "Registro de cambios de la API de Gemini",
+        "kind": "docs",
+        "publisher": "ai.google.dev",
+        "checkedAt": "2026-12-15"
+      },
+      {
+        "url": "https://ai.google.dev/gemini-api/terms",
+        "label": "Condiciones adicionales de la API de Gemini",
+        "kind": "docs",
+        "publisher": "ai.google.dev",
+        "checkedAt": "2026-11-22"
+      }
+    ],
+    "evidence": [
+      {
+        "checkedAt": "2026-12-15",
+        "scope": "api",
+        "field": "capabilities",
+        "outcome": "stated",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+        "sourceKind": "pricing",
+        "quote": "Gemini 4 Hydrogen · gemini-4-hydrogen · Try it in Google AI Studio · Brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window and long-decode generation up to 1M tokens."
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "scope": "api",
+        "field": "freePlan.limits",
+        "outcome": "stated",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+        "sourceKind": "pricing",
+        "quote": "Feature\tFree Tier\tPaid Tier, per 1M tokens in USD · Input price\tFree of charge\t$1.50 · Output price (including thinking tokens)\tFree of charge\t$7.50 · Context caching price\tFree of charge\t$0.075"
+      },
+      {
+        "checkedAt": "2026-11-22",
+        "scope": "api",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/billing",
+        "sourceKind": "docs",
+        "lookedFor": "Si el nivel gratuito de la API pide tarjeta. La documentación de facturación dice que las cuentas nuevas empiezan en el Free Tier y que pasar al de pago «means linking a billing account», pero no dice con todas las letras que el Free Tier no la pida."
+      },
+      {
+        "checkedAt": "2026-11-22",
+        "scope": "api",
+        "field": "privacy.trainsOnUserData",
+        "outcome": "stated",
+        "sourceUrl": "https://ai.google.dev/gemini-api/terms",
+        "sourceKind": "terms",
+        "quote": "When you use Unpaid Services, including, for example, Google AI Studio and the unpaid quota on Gemini API, Google uses the content you submit to the Services and any generated responses to provide, improve, and develop Google products and services and machine learning technologies […] If you're in the European Economic Area, Switzerland, or the United Kingdom, the terms under \"How Google uses Your Data\" in \"Paid Services\" apply to all Services, including Google AI Studio and unpaid quota in the Gemini API, even though they are offered free of charge.",
+        "basis": "Las de pago dicen: «When you use Paid Services, including, for example, the paid quota of the Gemini API, Google doesn't use your prompts […] or responses to improve our products». Fuera de esa zona, la tabla de precios marca «Used to improve our products: Yes» en la capa gratuita."
+      },
+      {
+        "checkedAt": "2026-11-22",
+        "scope": "api",
+        "field": "freePlan.commercialUse",
+        "outcome": "not_published",
+        "sourceUrl": "https://ai.google.dev/gemini-api/terms",
+        "sourceKind": "terms",
+        "lookedFor": "Si el nivel gratuito de la API permite uso comercial. Las condiciones adicionales de la API sólo dicen «Google won't claim ownership over that content»."
+      }
+    ],
+    "auditNotes": "Ficha creada el 15/12/2026 desde la tabla de precios y el registro de cambios de la API. No consta si el modelo está en la app Gemini ni en qué plan: el acceso por chat queda sin verificar."
   },
   {
     "skillLevel": "advanced",
