@@ -6602,6 +6602,12 @@
         "kind": "shutdown",
         "sourceUrl": "https://ai.google.dev/gemini-api/docs/changelog",
         "summary": "Google declara obsoleto Gemini 4 Argon: desde el 15 de diciembre de 2026 deja de poder elegirse en AI Studio y las peticiones a gemini-4-argon pasan automáticamente a Gemini 4 Carbon, al precio de Carbon. El mismo día terminó el precio de lanzamiento: 4 $ por millón de tokens de entrada y 20 $ de salida."
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "shutdown",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+        "summary": "Google retira Gemini 4 Argon: deja de poder elegirse en AI Studio y las peticiones a gemini-4-argon las atiende Gemini 4 Carbon, que se factura a su propio precio (4 $ y 20 $ por millón de tokens)."
       }
     ],
     "affiliation": {
@@ -6616,12 +6622,12 @@
     "slug": "gemini-4-argon",
     "id": "tool_gemini-4-argon",
     "nextReviewAt": "2026-12-16",
-    "lastVerifiedAt": "2026-12-05",
-    "updatedAt": "2026-10-22",
+    "lastVerifiedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
     "kind": "model",
     "categorySlug": "modelos",
     "name": "Gemini 4 Argon",
-    "verification": "partially_verified",
+    "verification": "discontinued",
     "officialUrl": "https://ai.google.dev/gemini-api/docs/models",
     "pricingUrl": "https://ai.google.dev/gemini-api/docs/pricing",
     "hosting": "cloud",
@@ -6652,7 +6658,7 @@
     "access": {
       "chat": "yes",
       "chatFree": "no",
-      "api": "yes",
+      "api": "no",
       "apiFree": "no",
       "weights": "no",
       "chatWhere": "gemini.google.com"
@@ -6735,7 +6741,8 @@
         "quote": "Gemini 4 Argon (gemini-4-argon) is deprecated. Effective December 15, 2026, it will no longer be available to select in Google AI Studio. API requests to gemini-4-argon will automatically route to Gemini 4 Carbon (gemini-4-carbon) at Gemini 4 Carbon rates. · Gemini 4 Argon is not available on the Free tier. · [Tabla, nivel de pago] Input price\tNot available\t$4.00 · Output price (including thinking tokens)\tNot available\t$20.00"
       }
     ],
-    "auditNotes": "Cambio del 5 de diciembre de 2026, aprobado por Juan: retirada anunciada el 1 de diciembre, efectiva el 15. Se revisa el 16 de diciembre para pasarla a «retirada» con replacedBy gemini-4-carbon. La página de planes de la app ya no nombra Argon, así que se quita «En la app Gemini, desde Google AI Pro»."
+    "auditNotes": "Cambio del 5 de diciembre de 2026, aprobado por Juan: retirada anunciada el 1 de diciembre, efectiva el 15. Se revisa el 16 de diciembre para pasarla a «retirada» con replacedBy gemini-4-carbon. La página de planes de la app ya no nombra Argon, así que se quita «En la app Gemini, desde Google AI Pro». Marcada como retirada el 2026-12-15, el día que la tabla de precios fijaba para la retirada.",
+    "replacedBy": "gemini-4-carbon"
   },
   {
     "skillLevel": "beginner",
