@@ -1539,5 +1539,47 @@
     "luminancia": 150,
     "cobertura": 0.38,
     "placa": "tema"
+  },
+  "base44": {
+    "ruta": "/logos/base44.png",
+    "sourceUrl": "https://media.base44.com/images/public/marketing-site-assets/branded/favicon-branded-v2.png",
+    "sourceKind": "favicon",
+    "formatoOriginal": "png",
+    "descubiertoEn": "https://base44.com/",
+    "ancho": 128,
+    "alto": 128,
+    "bytes": 2708,
+    "obtenidoEl": "2026-12-16",
+    "luminancia": 130,
+    "cobertura": 0.68,
+    "placa": "tema"
+  },
+  "meta-ai": {
+    "ruta": "/logos/meta-ai.png",
+    "sourceUrl": "https://www.meta.ai/images/pwa_icons/apple/180.png?v=1",
+    "sourceKind": "favicon",
+    "formatoOriginal": "png",
+    "descubiertoEn": "https://www.meta.ai/",
+    "ancho": 128,
+    "alto": 128,
+    "bytes": 4758,
+    "obtenidoEl": "2026-12-16",
+    "luminancia": 225,
+    "cobertura": 1,
+    "placa": "ninguna"
+  },
+  "photoroom": {
+    "ruta": "/logos/photoroom.svg",
+    "sourceUrl": "https://www.photoroom.com/favicons/safari-pinned-tab.svg",
+    "sourceKind": "favicon",
+    "formatoOriginal": "svg",
+    "descubiertoEn": "https://www.photoroom.com/",
+    "ancho": null,
+    "alto": null,
+    "bytes": 1116,
+    "obtenidoEl": "2026-12-16",
+    "luminancia": 0,
+    "cobertura": 0.75,
+    "placa": "clara"
   }
 }

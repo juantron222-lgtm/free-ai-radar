@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-16T13:17:06.456Z",
+  "generatedAt": "2026-12-16T14:15:18.248Z",
   "source": "src/data/tools.json",
   "inputCount": 0,
-  "outputCount": 128,
+  "outputCount": 131,
   "dropped": [],
   "duplicates": [],
   "issues": [
@@ -113,5 +113,5 @@
   ],
   "unknownAlternatives": [],
   "scoreDeltas": [],
-  "nativeCount": 128
+  "nativeCount": 131
 }

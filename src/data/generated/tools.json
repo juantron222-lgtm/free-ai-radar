@@ -568,6 +568,215 @@
     "access": {}
   },
   {
+    "skillLevel": "beginner",
+    "secondaryCategories": [],
+    "tags": [],
+    "useCases": [],
+    "languages": [
+      "en"
+    ],
+    "privacy": {
+      "trainsOnUserData": "yes",
+      "optOutAvailable": "unverified"
+    },
+    "descriptionLong": "",
+    "pros": [],
+    "cons": [],
+    "bestFor": [],
+    "notFor": [],
+    "alternatives": [
+      "lovable",
+      "bolt-new"
+    ],
+    "alternativeNames": [],
+    "changelog": [],
+    "affiliation": {
+      "isAffiliate": false
+    },
+    "sponsorship": {
+      "isSponsored": false
+    },
+    "status": "published",
+    "detectedAt": "2026-12-16",
+    "licences": {},
+    "access": {},
+    "slug": "base44",
+    "id": "tool_base44",
+    "name": "Base44",
+    "lastVerifiedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "nextReviewAt": "2027-03-16",
+    "verification": "partially_verified",
+    "hosting": "cloud",
+    "openSource": "no",
+    "categorySlug": "codigo",
+    "kind": "app",
+    "productType": "app-builder",
+    "officialUrl": "https://base44.com/",
+    "pricingUrl": "https://base44.com/pricing",
+    "platforms": [
+      "web"
+    ],
+    "freeModel": "credits",
+    "tagline": "Cinco mensajes al día, hasta veinticinco al mes, para crear una aplicación describiéndola.",
+    "descriptionShort": "Construye aplicaciones y webs completas —interfaz, servidor, base de datos, usuarios y pagos— a partir de una descripción en lenguaje natural. El plan gratuito da 25 créditos de mensaje al mes, con un máximo de 5 al día, y hasta 5 aplicaciones públicas.",
+    "verdict": "Da para probar la idea, no para terminar un proyecto: cinco mensajes al día se van en una tarde, y las aplicaciones del plan gratuito son públicas y llevan la etiqueta «Edit with Base44». Para el mismo uso, Lovable reparte créditos de forma parecida.",
+    "capabilities": [
+      "code-generation",
+      "integrations"
+    ],
+    "startEffort": "signup",
+    "startEffortReason": "Se usa en el navegador con una cuenta; no hace falta instalar nada.",
+    "scores": {
+      "freeReal": 5,
+      "usefulness": 7,
+      "ease": 9,
+      "transparency": 8,
+      "creatorValue": 6
+    },
+    "freePlan": {
+      "requiresSignup": "yes",
+      "requiresCreditCard": "unverified",
+      "hasWatermark": "unverified",
+      "commercialUse": "unverified",
+      "creditReset": "daily",
+      "creditsAmount": "5 créditos/día (tope de 25/mes)",
+      "verifiedAt": "2026-12-16",
+      "summary": "Plan gratuito con 25 créditos de mensaje al mes, con un máximo de 5 al día, y 100 créditos de integración al mes. Hasta 5 aplicaciones, sólo públicas, con la etiqueta «Edit with Base44».",
+      "limits": [
+        "5 créditos de mensaje al día, hasta 25 al mes",
+        "Se renuevan a medianoche (cada día) y el día 1 (cada mes)",
+        "100 créditos de integración al mes",
+        "Hasta 5 aplicaciones, sólo públicas",
+        "Etiqueta «Edit with Base44» en la aplicación publicada; quitarla exige Starter (16 $/mes con pago anual)"
+      ],
+      "includedCapabilities": [
+        {
+          "capability": "code-generation",
+          "condition": "5 créditos de mensaje al día, hasta 25 al mes",
+          "evidence": {
+            "checkedAt": "2026-12-16",
+            "scope": "product",
+            "outcome": "stated",
+            "sourceUrl": "https://docs.base44.com/Account-and-billing/Credits",
+            "sourceKind": "docs",
+            "quote": "Your personal workspace, the one created for you when you sign up, can use up to 5 message credits a day, up to 25 a month."
+          }
+        }
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://base44.com/",
+        "label": "Web oficial",
+        "kind": "official",
+        "publisher": "base44.com",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://base44.com/pricing",
+        "label": "Precios oficiales",
+        "kind": "pricing",
+        "publisher": "base44.com",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://docs.base44.com/Account-and-billing/Credits",
+        "label": "Documentación: créditos",
+        "kind": "docs",
+        "publisher": "docs.base44.com",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://docs.base44.com/documentation/account-and-billing/new-plans-and-workspaces",
+        "label": "Documentación: planes y espacios de trabajo",
+        "kind": "docs",
+        "publisher": "docs.base44.com",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://docs.base44.com/Setting-up-your-app/Managing-access",
+        "label": "Documentación: acceso y etiqueta",
+        "kind": "docs",
+        "publisher": "docs.base44.com",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://base44.com/about-us/legal/terms-of-service",
+        "label": "Condiciones de servicio",
+        "kind": "docs",
+        "publisher": "base44.com",
+        "checkedAt": "2026-12-16"
+      }
+    ],
+    "evidence": [
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "capabilities",
+        "outcome": "stated",
+        "sourceUrl": "https://base44.com/pricing",
+        "sourceKind": "pricing",
+        "quote": "You describe what you need in plain language, and Base44 builds the full thing: frontend, backend, database, user auth, payments, all of it."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.limits",
+        "outcome": "stated",
+        "sourceUrl": "https://docs.base44.com/Account-and-billing/Credits",
+        "sourceKind": "docs",
+        "quote": "Your personal workspace, the one created for you when you sign up, can use up to 5 message credits a day, up to 25 a month."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.creditReset",
+        "outcome": "stated",
+        "sourceUrl": "https://docs.base44.com/Account-and-billing/Credits",
+        "sourceKind": "docs",
+        "quote": "Daily credits reset at midnight in the workspace’s time zone, which is set from the workspace owner’s time zone. If the workspace has no time zone, they reset at midnight UTC. Monthly credits reset on the 1st of each month."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "stated",
+        "sourceUrl": "https://base44.com/guides/is-base44-free",
+        "sourceKind": "docs",
+        "quote": "Create your free account Go to base44.com and sign up. You start on the free plan."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "privacy.trainsOnUserData",
+        "outcome": "stated",
+        "sourceUrl": "https://base44.com/about-us/legal/terms-of-service",
+        "sourceKind": "terms",
+        "quote": "(5) train Company software tools (e.g. artificial intelligence and machine learning models)"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://base44.com/pricing",
+        "sourceKind": "pricing",
+        "lookedFor": "Si el plan gratuito pide tarjeta. La página de precios, la guía oficial «Is Base44 free?», la documentación de créditos y las condiciones describen los pagos de los planes de pago, pero no dicen si el registro gratuito la pide."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.commercialUse",
+        "outcome": "not_published",
+        "sourceUrl": "https://base44.com/about-us/legal/terms-of-service",
+        "sourceKind": "terms",
+        "lookedFor": "Si lo creado en el plan gratuito puede usarse con fines comerciales. Las condiciones dicen que el cliente es titular del «Generated Output», pero no hablan de uso comercial ni distinguen planes."
+      }
+    ],
+    "auditNotes": "Ficha creada el 2026-12-16 desde los precios, la documentación y las condiciones oficiales. Etiqueta: «You need a Starter plan or higher to hide the badge.» Aplicaciones públicas: «No. On the Free plan, you can only build public apps.»"
+  },
+  {
     "secondaryCategories": [],
     "tags": [],
     "useCases": [],
@@ -1731,7 +1940,8 @@
     "notFor": [],
     "alternatives": [
       "claude",
-      "google-gemini"
+      "google-gemini",
+      "meta-ai"
     ],
     "alternativeNames": [],
     "changelog": [
@@ -13707,7 +13917,9 @@
     "cons": [],
     "bestFor": [],
     "notFor": [],
-    "alternatives": [],
+    "alternatives": [
+      "base44"
+    ],
     "alternativeNames": [],
     "changelog": [],
     "affiliation": {
@@ -14529,6 +14741,224 @@
     "lastVerifiedAt": "2026-11-19",
     "updatedAt": "2026-11-19",
     "access": {}
+  },
+  {
+    "skillLevel": "beginner",
+    "secondaryCategories": [],
+    "tags": [],
+    "useCases": [],
+    "languages": [
+      "en"
+    ],
+    "privacy": {
+      "trainsOnUserData": "yes",
+      "optOutAvailable": "yes",
+      "gdprNotes": "En la Unión Europea rigen unas condiciones propias de Meta AI (Meta Platforms Ireland). Meta usa las interacciones con su IA para mejorarla; se puede presentar una objeción."
+    },
+    "descriptionLong": "",
+    "pros": [],
+    "cons": [],
+    "bestFor": [],
+    "notFor": [],
+    "alternatives": [
+      "chatgpt",
+      "google-gemini"
+    ],
+    "alternativeNames": [],
+    "changelog": [],
+    "affiliation": {
+      "isAffiliate": false
+    },
+    "sponsorship": {
+      "isSponsored": false
+    },
+    "status": "published",
+    "detectedAt": "2026-12-16",
+    "licences": {},
+    "access": {},
+    "slug": "meta-ai",
+    "id": "tool_meta-ai",
+    "name": "Meta AI",
+    "lastVerifiedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "nextReviewAt": "2027-03-16",
+    "verification": "partially_verified",
+    "hosting": "cloud",
+    "openSource": "no",
+    "categorySlug": "escritura",
+    "kind": "app",
+    "officialUrl": "https://www.meta.ai/",
+    "pricingUrl": "https://www.meta.com/meta-one-plans/",
+    "platforms": [
+      "web",
+      "ios",
+      "android",
+      "macos"
+    ],
+    "freeModel": "freemium",
+    "tagline": "Gratis para todos, con límites sin cifra en imagen y vídeo.",
+    "descriptionShort": "El asistente de Meta: responde, razona, programa y genera imágenes, en meta.ai, en su app y dentro de WhatsApp, Instagram y Facebook. Es gratis con una cuenta de Meta; desde 2026 Meta prueba límites diarios y mensuales en las funciones más costosas, que se amplían con la suscripción Meta One.",
+    "verdict": "Para charlar y preguntar no cuesta nada y ya lo tienes en WhatsApp. Lo que no se sabe es cuánto: Meta no publica los límites que está probando, y usa tus conversaciones para entrenar su IA salvo que presentes una objeción.",
+    "capabilities": [
+      "text-generation",
+      "reasoning",
+      "code-generation",
+      "text-to-image"
+    ],
+    "startEffort": "signup",
+    "startEffortReason": "Hace falta una cuenta de Meta; también se usa desde WhatsApp, Instagram o Facebook.",
+    "scores": {
+      "freeReal": 7,
+      "usefulness": 6,
+      "ease": 9,
+      "transparency": 4,
+      "creatorValue": 4
+    },
+    "freePlan": {
+      "requiresSignup": "yes",
+      "requiresCreditCard": "unverified",
+      "hasWatermark": "unverified",
+      "commercialUse": "unverified",
+      "creditReset": "unknown",
+      "verifiedAt": "2026-12-16",
+      "summary": "Meta dice que Meta AI es gratis para todos. Está probando límites diarios y mensuales en las funciones que más cálculo consumen, como generar imágenes y vídeo, sin publicar las cifras; al alcanzarlos ofrece una suscripción. La más barata con más uso de Meta AI es Meta One Core, 7,99 $ al mes en EE. UU.",
+      "limits": [
+        "Gratis, sin cifras publicadas",
+        "Límites diarios y mensuales en pruebas para las funciones más costosas (imagen y vídeo)",
+        "Hace falta una cuenta de Meta",
+        "Algunas funciones pueden no estar disponibles en tu país",
+        "De pago: Meta One Core, 7,99 $/mes en EE. UU. (varía por país)"
+      ],
+      "includedCapabilities": [
+        {
+          "capability": "text-generation",
+          "condition": "uso diario, sin cifras publicadas",
+          "evidence": {
+            "checkedAt": "2026-12-16",
+            "scope": "product",
+            "outcome": "stated",
+            "sourceUrl": "https://www.meta.com/meta-one-plans/",
+            "sourceKind": "pricing",
+            "quote": "Is Meta AI still free? Yes. Meta AI is free for everyone."
+          }
+        }
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.meta.ai/",
+        "label": "Web oficial",
+        "kind": "official",
+        "publisher": "meta.ai",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://ai.meta.com/get-meta-ai/",
+        "label": "Cómo usar Meta AI",
+        "kind": "official",
+        "publisher": "ai.meta.com",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://www.meta.com/meta-one-plans/",
+        "label": "Planes Meta One",
+        "kind": "pricing",
+        "publisher": "meta.com",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://www.meta.com/help/artificial-intelligence/1147689446890043/",
+        "label": "Ayuda: cuenta y disponibilidad",
+        "kind": "docs",
+        "publisher": "meta.com",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://www.meta.com/help/artificial-intelligence/1337455336906126/",
+        "label": "Ayuda: privacidad e IA",
+        "kind": "docs",
+        "publisher": "meta.com",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://www.facebook.com/legal/eu-ai-terms",
+        "label": "Condiciones de Meta AI en la UE",
+        "kind": "docs",
+        "publisher": "facebook.com",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/",
+        "label": "Anuncio de Meta One",
+        "kind": "official",
+        "publisher": "about.fb.com",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://about.fb.com/news/2025/03/europe-meet-your-newest-assistant-meta-ai/",
+        "label": "Meta AI llega a Europa",
+        "kind": "official",
+        "publisher": "about.fb.com",
+        "checkedAt": "2026-12-16"
+      }
+    ],
+    "evidence": [
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "capabilities",
+        "outcome": "stated",
+        "sourceUrl": "https://ai.meta.com/get-meta-ai/",
+        "sourceKind": "official",
+        "quote": "It can answer questions, help with complex reasoning, generate images, assist with coding, shopping, and more"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.limits",
+        "outcome": "stated",
+        "sourceUrl": "https://ai.meta.com/get-meta-ai/",
+        "sourceKind": "official",
+        "quote": "We’ve started testing usage limits on some of our more compute intensive features."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "stated",
+        "sourceUrl": "https://www.meta.com/help/artificial-intelligence/1147689446890043/",
+        "sourceKind": "help",
+        "quote": "To log in to Meta AI or Vibes, you'll need a Meta account."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "privacy.trainsOnUserData",
+        "outcome": "stated",
+        "sourceUrl": "https://www.meta.com/help/artificial-intelligence/1337455336906126/",
+        "sourceKind": "help",
+        "quote": "Meta uses your interactions with AIs to improve AI at Meta."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://www.meta.com/meta-one-plans/",
+        "sourceKind": "pricing",
+        "lookedFor": "Si el uso gratuito pide tarjeta. La página de planes, el anuncio de Meta One, la ayuda y las condiciones de la UE sólo dicen que es gratis y que hace falta una cuenta de Meta."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.commercialUse",
+        "outcome": "not_published",
+        "sourceUrl": "https://www.facebook.com/legal/eu-ai-terms",
+        "sourceKind": "terms",
+        "lookedFor": "Si se puede usar con fines comerciales lo que genera. Las condiciones de Meta AI para la UE (vigentes desde el 13 de mayo de 2026) sólo dicen que conservas los derechos sobre tus peticiones."
+      }
+    ],
+    "auditNotes": "Ficha creada el 2026-12-16. Llegó a la UE en 2025: «Starting this week, Meta AI will begin rolling out across 41 European Countries, including those in the European Union». Ninguna página oficial confirma que la generación de imágenes esté disponible en España. Marca de agua sin confirmar: la ayuda actual sólo dice «We'll continue to label AI-generated images made with our own products.», sin decir si la etiqueta es visible. Se puede objetar al entrenamiento: «If you don't want your information to be used to develop and improve AI at Meta, you can submit an objection to Meta.»"
   },
   {
     "skillLevel": "beginner",
@@ -17424,6 +17854,232 @@
     "updatedAt": "2026-11-22"
   },
   {
+    "skillLevel": "beginner",
+    "secondaryCategories": [],
+    "tags": [],
+    "useCases": [],
+    "languages": [
+      "en"
+    ],
+    "privacy": {
+      "trainsOnUserData": "yes",
+      "optOutAvailable": "yes"
+    },
+    "descriptionLong": "",
+    "pros": [],
+    "cons": [],
+    "bestFor": [],
+    "notFor": [],
+    "alternatives": [
+      "pixelcut",
+      "canva"
+    ],
+    "alternativeNames": [],
+    "changelog": [],
+    "affiliation": {
+      "isAffiliate": false
+    },
+    "sponsorship": {
+      "isSponsored": false
+    },
+    "status": "published",
+    "detectedAt": "2026-12-16",
+    "licences": {},
+    "access": {},
+    "slug": "photoroom",
+    "id": "tool_photoroom",
+    "name": "Photoroom",
+    "lastVerifiedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "nextReviewAt": "2027-03-16",
+    "verification": "partially_verified",
+    "hosting": "cloud",
+    "openSource": "no",
+    "categorySlug": "imagen",
+    "kind": "app",
+    "officialUrl": "https://www.photoroom.com/",
+    "pricingUrl": "https://www.photoroom.com/pricing",
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "freeModel": "freemium",
+    "tagline": "Cien exportaciones al mes para fotos de producto, sólo para uso personal.",
+    "descriptionShort": "Editor de fotos de producto con IA: quita el fondo, añade sombras, retoca y amplía imágenes para tiendas y anuncios. El plan gratuito permite 100 exportaciones al mes —25 a la semana—, hasta 2000 × 2000 píxeles en la web, y menos créditos de IA que los de pago.",
+    "verdict": "El plan gratuito no sirve para lo que Photoroom anuncia, vender: su ayuda y sus condiciones lo limitan a uso «personal, non-commercial». Para quitar un fondo de vez en cuando basta; para la foto de tu tienda, hay que pagar.",
+    "capabilities": [
+      "background-removal",
+      "image-editing",
+      "outpainting"
+    ],
+    "startEffort": "signup",
+    "startEffortReason": "Se usa en el navegador o en la app con una cuenta.",
+    "scores": {
+      "freeReal": 5,
+      "usefulness": 7,
+      "ease": 9,
+      "transparency": 7,
+      "creatorValue": 3
+    },
+    "freePlan": {
+      "requiresSignup": "yes",
+      "requiresCreditCard": "unverified",
+      "hasWatermark": "unverified",
+      "commercialUse": "no",
+      "creditReset": "monthly",
+      "creditsAmount": "100 exportaciones/mes (25/semana)",
+      "verifiedAt": "2026-12-16",
+      "summary": "Plan gratuito con 100 exportaciones al mes (25 a la semana), que se renuevan cada mes en el día y la hora en que creaste la cuenta. En la web exporta hasta 2000 × 2000 píxeles. Sólo para uso personal, no comercial.",
+      "limits": [
+        "100 exportaciones al mes, 25 a la semana",
+        "Se renuevan cada mes, en el día y la hora en que creaste la cuenta",
+        "Hasta 2000 × 2000 píxeles en la web",
+        "Menos créditos de IA que los planes de pago; la cifra no se publica",
+        "Sólo uso personal, no comercial",
+        "De pago: Pro, 7,50 $/mes con pago anual"
+      ],
+      "includedCapabilities": [
+        {
+          "capability": "background-removal",
+          "condition": "dentro de las 100 exportaciones al mes",
+          "evidence": {
+            "checkedAt": "2026-12-16",
+            "scope": "product",
+            "outcome": "stated",
+            "sourceUrl": "https://help.photoroom.com/en/articles/15284788-export-limit",
+            "sourceKind": "help",
+            "quote": "Plan Export limit (Weekly) Export limit (Monthly) Free 25 100"
+          }
+        }
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.photoroom.com/",
+        "label": "Web oficial",
+        "kind": "official",
+        "publisher": "photoroom.com",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://www.photoroom.com/pricing",
+        "label": "Precios oficiales",
+        "kind": "pricing",
+        "publisher": "photoroom.com",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://help.photoroom.com/en/articles/6976012-what-are-photoroom-s-plans",
+        "label": "Ayuda: planes",
+        "kind": "docs",
+        "publisher": "help.photoroom.com",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://help.photoroom.com/en/articles/15284788-export-limit",
+        "label": "Ayuda: límite de exportaciones",
+        "kind": "docs",
+        "publisher": "help.photoroom.com",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://help.photoroom.com/en/articles/4566301-image-resolution-limits-for-exports",
+        "label": "Ayuda: resolución de exportación",
+        "kind": "docs",
+        "publisher": "help.photoroom.com",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://help.photoroom.com/en/articles/13366906-free-trials-of-photoroom",
+        "label": "Ayuda: pruebas gratis",
+        "kind": "docs",
+        "publisher": "help.photoroom.com",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://www.photoroom.com/legal/terms-and-conditions",
+        "label": "Términos y condiciones",
+        "kind": "docs",
+        "publisher": "photoroom.com",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://www.photoroom.com/legal/privacy",
+        "label": "Política de privacidad",
+        "kind": "docs",
+        "publisher": "photoroom.com",
+        "checkedAt": "2026-12-16"
+      }
+    ],
+    "evidence": [
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "capabilities",
+        "outcome": "stated",
+        "sourceUrl": "https://www.photoroom.com/pricing",
+        "sourceKind": "pricing",
+        "quote": "Core tools like Background Remover,  Shadows (Presets), Product Fixer, Retouch, AI Fill, AI Expand/Resize, and Image Enhancer,  are included on every paid plan with no credit cost."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.limits",
+        "outcome": "stated",
+        "sourceUrl": "https://help.photoroom.com/en/articles/15284788-export-limit",
+        "sourceKind": "help",
+        "quote": "Plan Export limit (Weekly) Export limit (Monthly) Free 25 100"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.creditReset",
+        "outcome": "stated",
+        "sourceUrl": "https://help.photoroom.com/en/articles/15284788-export-limit",
+        "sourceKind": "help",
+        "quote": "For free accounts, the renewal happens monthly. The time of renewal is based on the day and time that the account was created."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "stated",
+        "sourceUrl": "https://help.photoroom.com/en/articles/13366906-free-trials-of-photoroom",
+        "sourceKind": "help",
+        "quote": "You can use a limited version of Photoroom for free by creating an account."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.commercialUse",
+        "outcome": "stated",
+        "sourceUrl": "https://help.photoroom.com/en/articles/6976012-what-are-photoroom-s-plans",
+        "sourceKind": "help",
+        "quote": "The Free plan has limited features, with lower AI credit and export limits. It is for personal, non-commercial use only."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "privacy.trainsOnUserData",
+        "outcome": "stated",
+        "sourceUrl": "https://www.photoroom.com/legal/privacy",
+        "sourceKind": "privacy",
+        "quote": "By using Photoroom, you acknowledge that Photoroom processes and uses the images you upload to improve, train and develop Photoroom’s products, services and models. You can opt-out of this at any time by changing the settings on your account."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://help.photoroom.com/en/articles/13366906-free-trials-of-photoroom",
+        "sourceKind": "help",
+        "lookedFor": "Si el plan gratuito pide tarjeta. La ayuda dice que basta con crear una cuenta y no menciona tarjeta; los términos (2.6) piden un método de pago a las «Free Account», pero las definen como prueba u oferta que pasa a suscripción de pago, no como el plan gratuito."
+      }
+    ],
+    "auditNotes": "Ficha creada el 2026-12-16. Marca de agua sin confirmar porque sus propias fuentes se contradicen: el blog de agosto de 2024 dice «No more watermark for free users» y una guía de su blog de 2026 dice que «additional exports carry a watermark», mientras la ayuda del límite dice que al llegar a él hay que esperar o pagar. Los términos lo confirman: «for your own personal, non commercial purposes»."
+  },
+  {
     "id": "tool_pika-labs",
     "slug": "pika-labs",
     "name": "Pika Labs",
@@ -17789,7 +18445,9 @@
     "cons": [],
     "bestFor": [],
     "notFor": [],
-    "alternatives": [],
+    "alternatives": [
+      "photoroom"
+    ],
     "alternativeNames": [],
     "changelog": [],
     "affiliation": {
