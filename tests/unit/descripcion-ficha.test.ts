@@ -29,6 +29,14 @@ describe('la descripción de una ficha en el buscador', () => {
     }
   });
 
+  it('la respuesta no mete un paréntesis dentro de otro', () => {
+    // «Con créditos diarios (5 créditos/día (tope de 30/mes))» salía así en Google.
+    for (const tool of tools) {
+      const d = descripcionDeFicha(tool);
+      expect(d, tool.slug).not.toMatch(/\([^()]*\(/);
+    }
+  });
+
   it('sin plan gratuito contesta que no', () => {
     for (const tool of tools.filter((t) => t.freeModel === 'paid_only' && t.verification !== 'discontinued')) {
       expect(descripcionDeFicha(tool), tool.slug).toContain('es gratis? No: no tiene plan gratuito.');

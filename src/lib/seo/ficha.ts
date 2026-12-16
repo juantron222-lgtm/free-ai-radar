@@ -94,7 +94,7 @@ export function descripcionDeFicha(tool: Tool): string {
 
   const condiciones = condicionesConocidas(tool);
   return componer([
-    `¿${tool.name} es gratis? ${respuesta(tool)}`,
+    `¿${tool.name} es gratis? ${respuestaEnFrase(tool)}`,
     condiciones.length ? mayuscula(condiciones.join(', ')) : '',
     hechosDeUso(tool),
     tool.tagline,
