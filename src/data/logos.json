@@ -1581,5 +1581,33 @@
     "luminancia": 0,
     "cobertura": 0.75,
     "placa": "clara"
+  },
+  "devin-desktop": {
+    "ruta": "/logos/devin-desktop.svg",
+    "sourceUrl": "https://devin.ai/favicon.svg",
+    "sourceKind": "favicon",
+    "formatoOriginal": "svg",
+    "descubiertoEn": "https://devin.ai/desktop",
+    "ancho": null,
+    "alto": null,
+    "bytes": 1405,
+    "obtenidoEl": "2026-12-16",
+    "luminancia": 0,
+    "cobertura": 0.29,
+    "placa": "clara"
+  },
+  "pixverse": {
+    "ruta": "/logos/pixverse.svg",
+    "sourceUrl": "https://cdn.pixverse.ai/media/pixverse/favicon.svg",
+    "sourceKind": "favicon",
+    "formatoOriginal": "svg",
+    "descubiertoEn": "https://pixverse.ai/",
+    "ancho": null,
+    "alto": null,
+    "bytes": 4135,
+    "obtenidoEl": "2026-12-16",
+    "luminancia": 38,
+    "cobertura": 0.96,
+    "placa": "ninguna"
   }
 }

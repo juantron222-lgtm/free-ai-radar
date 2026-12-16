@@ -4528,7 +4528,9 @@
     ],
     "bestFor": [],
     "notFor": [],
-    "alternatives": [],
+    "alternatives": [
+      "devin-desktop"
+    ],
     "alternativeNames": [],
     "changelog": [
       {
@@ -5320,7 +5322,9 @@
     "cons": [],
     "bestFor": [],
     "notFor": [],
-    "alternatives": [],
+    "alternatives": [
+      "devin-desktop"
+    ],
     "alternativeNames": [],
     "changelog": [],
     "affiliation": {
@@ -5486,6 +5490,208 @@
     "updatedAt": "2026-11-22",
     "access": {},
     "productType": "agent"
+  },
+  {
+    "skillLevel": "beginner",
+    "secondaryCategories": [],
+    "tags": [],
+    "useCases": [],
+    "languages": [
+      "en"
+    ],
+    "privacy": {
+      "trainsOnUserData": "yes",
+      "optOutAvailable": "no"
+    },
+    "descriptionLong": "",
+    "pros": [],
+    "cons": [],
+    "bestFor": [],
+    "notFor": [],
+    "alternatives": [
+      "cursor",
+      "devin"
+    ],
+    "alternativeNames": [],
+    "changelog": [
+      {
+        "date": "2026-06-02",
+        "kind": "other",
+        "sourceUrl": "https://devin.ai/blog/windsurf-is-now-devin-desktop",
+        "summary": "Windsurf pasa a llamarse Devin Desktop. Según Cognition, el plan y el precio de quien ya lo usaba no cambian, y windsurf.com redirige a devin.ai."
+      }
+    ],
+    "affiliation": {
+      "isAffiliate": false
+    },
+    "sponsorship": {
+      "isSponsored": false
+    },
+    "status": "published",
+    "detectedAt": "2026-12-16",
+    "licences": {},
+    "access": {},
+    "slug": "devin-desktop",
+    "id": "tool_devin-desktop",
+    "name": "Devin Desktop (antes Windsurf)",
+    "lastVerifiedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "nextReviewAt": "2027-03-16",
+    "verification": "partially_verified",
+    "hosting": "cloud",
+    "openSource": "no",
+    "categorySlug": "codigo",
+    "kind": "app",
+    "productType": "ide",
+    "officialUrl": "https://devin.ai/desktop",
+    "pricingUrl": "https://devin.ai/pricing",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "freeModel": "freemium",
+    "tagline": "El editor que se llamaba Windsurf: autocompletado ilimitado y una cuota de agentes sin cifra.",
+    "descriptionShort": "Editor de código con agentes integrados, de Cognition. Hasta junio de 2026 se llamaba Windsurf. Su plan gratuito incluye autocompletado (Tab) y ediciones en línea ilimitados, una «light quota» para programar con agentes cuya cantidad no se publica y acceso limitado a modelos. El plan es el mismo que el de Devin.",
+    "verdict": "El autocompletado ilimitado es lo que de verdad da gratis; los agentes, poco y sin saber cuánto. Ojo con el código: las condiciones permiten entrenar con tus datos y sólo los planes de pago pueden excluirse.",
+    "capabilities": [
+      "code-generation",
+      "repository-editing",
+      "agents"
+    ],
+    "startEffort": "install",
+    "startEffortReason": "Se descarga e instala el editor (Windows, macOS o Linux) y hay que crear una cuenta.",
+    "scores": {
+      "freeReal": 6,
+      "usefulness": 8,
+      "ease": 7,
+      "transparency": 5,
+      "creatorValue": 5
+    },
+    "freePlan": {
+      "requiresSignup": "yes",
+      "requiresCreditCard": "unverified",
+      "hasWatermark": "unverified",
+      "commercialUse": "unverified",
+      "creditReset": "unknown",
+      "verifiedAt": "2026-12-16",
+      "summary": "Plan gratuito con autocompletado (Tab) y ediciones en línea ilimitados, una «light quota» para programar con agentes —su cantidad y cuándo se renueva no se publican— y acceso limitado a modelos. El plan de pago más barato es Pro, 20 $ al mes.",
+      "limits": [
+        "Autocompletado (Tab) y ediciones en línea ilimitados",
+        "Cuota «ligera» para agentes; la cantidad no se publica",
+        "Modelos limitados",
+        "Tus datos pueden usarse para entrenar; sólo los planes de pago pueden excluirse",
+        "De pago: Pro, 20 $/mes"
+      ],
+      "includedCapabilities": [
+        {
+          "capability": "code-generation",
+          "condition": "autocompletado y ediciones en línea ilimitados",
+          "evidence": {
+            "checkedAt": "2026-12-16",
+            "scope": "product",
+            "outcome": "stated",
+            "sourceUrl": "https://devin.ai/pricing",
+            "sourceKind": "pricing",
+            "quote": "The Free plan includes a light quota to code with agents, limited model availability, unlimited inline edits, and unlimited Tab completions."
+          }
+        }
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://devin.ai/desktop",
+        "label": "Web oficial",
+        "kind": "official",
+        "publisher": "devin.ai",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://devin.ai/pricing",
+        "label": "Precios oficiales",
+        "kind": "pricing",
+        "publisher": "devin.ai",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://devin.ai/blog/windsurf-is-now-devin-desktop",
+        "label": "Anuncio: Windsurf pasa a ser Devin Desktop",
+        "kind": "official",
+        "publisher": "devin.ai",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://devin.ai/windsurf/terms-of-service-individual",
+        "label": "Condiciones de servicio (Windsurf, individual)",
+        "kind": "docs",
+        "publisher": "devin.ai",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://devin.ai/download",
+        "label": "Descargas",
+        "kind": "official",
+        "publisher": "devin.ai",
+        "checkedAt": "2026-12-16"
+      }
+    ],
+    "evidence": [
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "capabilities",
+        "outcome": "stated",
+        "sourceUrl": "https://devin.ai/blog/windsurf-is-now-devin-desktop",
+        "sourceKind": "official",
+        "quote": "Devin Desktop is a full IDE with an agent manager built in — not the other way around."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.limits",
+        "outcome": "stated",
+        "sourceUrl": "https://devin.ai/pricing",
+        "sourceKind": "pricing",
+        "quote": "The Free plan includes a light quota to code with agents, limited model availability, unlimited inline edits, and unlimited Tab completions."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "stated",
+        "sourceUrl": "https://devin.ai/windsurf/terms-of-service-individual",
+        "sourceKind": "terms",
+        "quote": "To access the Services you must register for an account."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "privacy.trainsOnUserData",
+        "outcome": "stated",
+        "sourceUrl": "https://devin.ai/windsurf/terms-of-service-individual",
+        "sourceKind": "terms",
+        "quote": "Cognition may use Customer Data for model training purposes and to improve and enhance the Services. If you subscribe to a paid Service Tier, you may opt out of this use"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://devin.ai/pricing",
+        "sourceKind": "pricing",
+        "lookedFor": "Si el plan gratuito pide tarjeta. Ni la página de precios, ni las preguntas frecuentes de Devin Desktop, ni las condiciones lo dicen."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.commercialUse",
+        "outcome": "not_published",
+        "sourceUrl": "https://devin.ai/windsurf/terms-of-service-individual",
+        "sourceKind": "terms",
+        "lookedFor": "Si se puede usar con fines comerciales el código generado. Las condiciones dicen «Cognition assigns to you all right, title, and interest in Output», pero no hablan de uso comercial."
+      }
+    ],
+    "auditNotes": "Ficha creada el 2026-12-16. Renombre: «We’re excited to launch the next generation of Windsurf: Devin Desktop.» La página de precios es la de toda la plataforma Devin y no nombra Windsurf; la ficha de Devin comparte el mismo plan. La fecha del renombre (2 de junio de 2026) es la del anuncio."
   },
   {
     "skillLevel": "beginner",
@@ -10172,7 +10378,9 @@
     "cons": [],
     "bestFor": [],
     "notFor": [],
-    "alternatives": [],
+    "alternatives": [
+      "pixverse"
+    ],
     "alternativeNames": [],
     "changelog": [],
     "affiliation": {
@@ -12115,7 +12323,9 @@
     "cons": [],
     "bestFor": [],
     "notFor": [],
-    "alternatives": [],
+    "alternatives": [
+      "pixverse"
+    ],
     "alternativeNames": [],
     "changelog": [
       {
@@ -18609,6 +18819,212 @@
     "startEffortReason": "Requiere cuenta para guardar y exportar el resultado.",
     "licences": {},
     "access": {}
+  },
+  {
+    "skillLevel": "beginner",
+    "secondaryCategories": [],
+    "tags": [],
+    "useCases": [],
+    "languages": [
+      "en"
+    ],
+    "privacy": {
+      "trainsOnUserData": "yes",
+      "optOutAvailable": "unverified"
+    },
+    "descriptionLong": "",
+    "pros": [],
+    "cons": [],
+    "bestFor": [],
+    "notFor": [],
+    "alternatives": [
+      "klingai",
+      "hailuo-ai"
+    ],
+    "alternativeNames": [],
+    "changelog": [],
+    "affiliation": {
+      "isAffiliate": false
+    },
+    "sponsorship": {
+      "isSponsored": false
+    },
+    "status": "published",
+    "detectedAt": "2026-12-16",
+    "licences": {},
+    "access": {},
+    "slug": "pixverse",
+    "id": "tool_pixverse",
+    "name": "PixVerse",
+    "lastVerifiedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "nextReviewAt": "2027-03-16",
+    "verification": "partially_verified",
+    "hosting": "cloud",
+    "openSource": "no",
+    "categorySlug": "video",
+    "kind": "app",
+    "officialUrl": "https://pixverse.ai/",
+    "pricingUrl": "https://app.pixverse.ai/subscribe",
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "freeModel": "credits",
+    "tagline": "30 créditos de vídeo al día, a 540p, con marca de agua y sin uso comercial.",
+    "descriptionShort": "Genera vídeo a partir de un texto o de una foto, con sus propios modelos y con otros como Kling, Seedance o Wan. El plan gratuito, Basic, da 60 créditos al empezar y 30 cada día, que caducan a medianoche UTC, con vídeo de hasta 540p.",
+    "verdict": "Los créditos diarios permiten probar a menudo, pero lo que salga no sirve para trabajar: el plan gratuito marca los vídeos con su marca de agua, no pasa de 540p y sus condiciones limitan el resultado a uso no comercial. Para eso hay que pagar desde 8 $ al mes con pago anual.",
+    "capabilities": [
+      "text-to-video",
+      "image-to-video"
+    ],
+    "startEffort": "signup",
+    "startEffortReason": "Se usa en el navegador o en la app; los créditos diarios exigen iniciar sesión.",
+    "scores": {
+      "freeReal": 5,
+      "usefulness": 7,
+      "ease": 8,
+      "transparency": 8,
+      "creatorValue": 3
+    },
+    "freePlan": {
+      "requiresSignup": "yes",
+      "requiresCreditCard": "unverified",
+      "hasWatermark": "yes",
+      "commercialUse": "no",
+      "creditReset": "daily",
+      "creditsAmount": "30 créditos/día (más 60 al empezar)",
+      "verifiedAt": "2026-12-16",
+      "summary": "Plan Basic gratuito: 60 créditos al empezar y 30 cada día, que se renuevan a las 00:00 UTC y caducan si no se usan. Vídeo de hasta 540p, con marca de agua. Lo generado sólo se puede usar con fines no comerciales.",
+      "limits": [
+        "30 créditos al día, más 60 al empezar",
+        "Los diarios se renuevan a las 00:00 UTC y caducan si no se usan",
+        "Vídeo de hasta 540p",
+        "Con marca de agua",
+        "Sólo uso no comercial",
+        "De pago: Standard, 8 $/mes con pago anual (96 $) o 10 $ al mes"
+      ],
+      "includedCapabilities": [
+        {
+          "capability": "text-to-video",
+          "condition": "con los 30 créditos diarios, hasta 540p y con marca de agua",
+          "evidence": {
+            "checkedAt": "2026-12-16",
+            "scope": "product",
+            "outcome": "stated",
+            "sourceUrl": "https://app.pixverse.ai/subscribe",
+            "sourceKind": "pricing",
+            "quote": "Basic · $0 · / month · Your Current Plan · Initial Credits 60 · Daily Credits 30 (reset daily)"
+          }
+        }
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pixverse.ai/",
+        "label": "Web oficial",
+        "kind": "official",
+        "publisher": "pixverse.ai",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://app.pixverse.ai/subscribe",
+        "label": "Planes y precios",
+        "kind": "pricing",
+        "publisher": "app.pixverse.ai",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://app.pixverse.ai/app-download",
+        "label": "Descarga de la app",
+        "kind": "official",
+        "publisher": "app.pixverse.ai",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://pixverse.ai/en/terms-of-service",
+        "label": "Condiciones de servicio",
+        "kind": "docs",
+        "publisher": "pixverse.ai",
+        "checkedAt": "2026-12-16"
+      }
+    ],
+    "evidence": [
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "capabilities",
+        "outcome": "stated",
+        "sourceUrl": "https://app.pixverse.ai/app-download",
+        "sourceKind": "official",
+        "quote": "Type a prompt or drop in a photo, and watch it become a living scene."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.limits",
+        "outcome": "stated",
+        "sourceUrl": "https://app.pixverse.ai/subscribe",
+        "sourceKind": "pricing",
+        "quote": "Basic · $0 · / month · Your Current Plan · Initial Credits 60 · Daily Credits 30 (reset daily)"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.creditReset",
+        "outcome": "stated",
+        "sourceUrl": "https://app.pixverse.ai/subscribe",
+        "sourceKind": "pricing",
+        "quote": "Daily Credits renew every day at 00:00 UTC and expire at the end of the day if unused."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "stated",
+        "sourceUrl": "https://app.pixverse.ai/subscribe",
+        "sourceKind": "pricing",
+        "quote": "Collect Daily Credits by logging in."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.hasWatermark",
+        "outcome": "stated",
+        "sourceUrl": "https://app.pixverse.ai/subscribe",
+        "sourceKind": "pricing",
+        "quote": "[Tabla «Plan Details», fila «Watermark-free»: aspa en Basic, marca en Standard, Pro, Premium, Ultra y Team Ultra] Watermark-free"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.commercialUse",
+        "outcome": "stated",
+        "sourceUrl": "https://pixverse.ai/en/terms-of-service",
+        "sourceKind": "terms",
+        "quote": "Your use of the Outputs is limited to non-commercial purposes, except that Outputs generated while you are using our paid services (including Subscription Plans and Credit Pack) may be used for commercial purposes"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "privacy.trainsOnUserData",
+        "outcome": "stated",
+        "sourceUrl": "https://pixverse.ai/en/terms-of-service",
+        "sourceKind": "terms",
+        "quote": "solely in an aggregated and anonymized manner for the purpose of improving and providing the Services, including model training and optimization, unless you choose to opt out where such option is made available."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://app.pixverse.ai/subscribe",
+        "sourceKind": "pricing",
+        "lookedFor": "Si el plan Basic gratuito pide tarjeta. La página de planes, su FAQ, las condiciones y las condiciones de pago no lo mencionan."
+      }
+    ],
+    "auditNotes": "Ficha creada el 2026-12-16. Marca de agua: en la tabla «Plan Details», la fila «Watermark-free» lleva un aspa en Basic y una marca en todos los planes de pago (comprobado en la página el 2026-12-16); la cita recoge la cabecera de esa tabla porque el aspa es un icono."
   },
   {
     "id": "tool_playground-ai",
