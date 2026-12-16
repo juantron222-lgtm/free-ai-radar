@@ -1525,5 +1525,19 @@
     "luminancia": 176,
     "cobertura": 0.8,
     "placa": "oscura"
+  },
+  "gemini-notebook": {
+    "ruta": "/logos/gemini-notebook.svg",
+    "sourceUrl": "https://notebook.google/assets/favicons/light_mode/favicon.svg",
+    "sourceKind": "favicon",
+    "formatoOriginal": "svg",
+    "descubiertoEn": "https://notebook.google/",
+    "ancho": null,
+    "alto": null,
+    "bytes": 2470,
+    "obtenidoEl": "2026-12-16",
+    "luminancia": 150,
+    "cobertura": 0.38,
+    "placa": "tema"
   }
 }

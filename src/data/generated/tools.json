@@ -7417,6 +7417,202 @@
     "productType": "cli"
   },
   {
+    "id": "tool_gemini-notebook",
+    "slug": "gemini-notebook",
+    "name": "Gemini Notebook (antes NotebookLM)",
+    "tagline": "El NotebookLM de siempre con otro nombre: gratis con una cuenta de Google.",
+    "descriptionShort": "Responde a partir de los documentos que le das —PDF, webs, vídeos, apuntes— y genera resúmenes en audio, presentaciones y otros materiales. Hasta julio de 2026 se llamaba NotebookLM. Sin plan de pago, permite 100 cuadernos con hasta 50 fuentes cada uno.",
+    "descriptionLong": "Perplexity AI redefine la búsqueda web combinando resultados de búsqueda en tiempo real con generación de lenguaje natural. Cada respuesta incluye citas y enlaces a las fuentes originales, permitiendo verificar la información. Soporta múltiples modelos (GPT-4, Claude, Sonar), búsqueda de imágenes, subida de archivos para análisis, y colecciones de hilos de investigación. El plan gratuito usa el modelo Sonar propio.",
+    "kind": "app",
+    "verification": "partially_verified",
+    "nextReviewAt": "2027-03-16",
+    "categorySlug": "investigacion",
+    "secondaryCategories": [],
+    "tags": [],
+    "useCases": [
+      "Investigación con fuentes verificables",
+      "Búsqueda web conversacional",
+      "Análisis de documentos con IA",
+      "Seguimiento de noticias y tendencias"
+    ],
+    "freeModel": "freemium",
+    "freePlan": {
+      "requiresSignup": "yes",
+      "requiresCreditCard": "unverified",
+      "hasWatermark": "unverified",
+      "commercialUse": "unverified",
+      "creditReset": "unknown",
+      "verifiedAt": "2026-12-16",
+      "summary": "Gratis con una cuenta de Google: hasta 100 cuadernos y 50 fuentes por cuaderno, con «límites estándar» de chat y de generación de presentaciones y resúmenes en audio, sin cifras publicadas. Los planes Google AI Plus, Pro y Ultra los amplían.",
+      "limits": [
+        "100 cuadernos por usuario",
+        "Hasta 50 fuentes por cuaderno (500 notas)",
+        "Límites «estándar» de chat y de generación de audio y presentaciones; las cifras no se publican",
+        "Con Google AI Plus, el doble; con Pro, cuatro veces más"
+      ],
+      "includedCapabilities": [
+        {
+          "capability": "research",
+          "condition": "con los límites estándar, sin cifras publicadas",
+          "evidence": {
+            "checkedAt": "2026-12-16",
+            "scope": "product",
+            "outcome": "stated",
+            "sourceUrl": "https://notebook.google/plans",
+            "sourceKind": "pricing",
+            "quote": "Gemini Notebook · For personal projects · Try Gemini Notebook · check_circle · Standard limits for chat and generation of Slides, Audio Overviews, and other artifacts · check_circle · Access to Google's Gemini models · check_circle · Standard access · check_circle · Up to 50 per notebook"
+          }
+        }
+      ]
+    },
+    "openSource": "no",
+    "hosting": "cloud",
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "languages": [
+      "en"
+    ],
+    "skillLevel": "beginner",
+    "privacy": {
+      "trainsOnUserData": "no",
+      "optOutAvailable": "unverified"
+    },
+    "officialUrl": "https://notebook.google/",
+    "pricingUrl": "https://notebook.google/plans",
+    "docsUrl": "https://docs.perplexity.ai",
+    "sources": [
+      {
+        "url": "https://notebook.google/",
+        "label": "Web oficial",
+        "kind": "official",
+        "publisher": "notebook.google",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://notebook.google/plans",
+        "label": "Planes",
+        "kind": "pricing",
+        "publisher": "notebook.google",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://support.google.com/gemininotebook/answer/16213268",
+        "label": "Ayuda: planes y límites",
+        "kind": "docs",
+        "publisher": "support.google.com",
+        "checkedAt": "2026-12-16"
+      }
+    ],
+    "scores": {
+      "freeReal": 8,
+      "usefulness": 8,
+      "ease": 9,
+      "transparency": 6,
+      "creatorValue": 6
+    },
+    "verdict": "Para estudiar o investigar sobre tus propias fuentes, el plan gratuito da de sobra para empezar: 100 cuadernos y 50 fuentes por cuaderno. Lo que Google no publica en cifras son los límites diarios de chat y de resúmenes en audio: dice «standard limits» y que los planes de pago los multiplican.",
+    "pros": [],
+    "cons": [
+      "Plan gratuito usa modelo Sonar (no GPT-4/Claude)",
+      "Subida de archivos limitada en plan gratuito",
+      "Algunas funciones Pro bloqueadas",
+      "No open-source ni ejecutable localmente"
+    ],
+    "bestFor": [],
+    "notFor": [],
+    "alternatives": [
+      "perplexity-ai"
+    ],
+    "alternativeNames": [],
+    "changelog": [
+      {
+        "date": "2026-07-01",
+        "kind": "other",
+        "sourceUrl": "https://notebook.google/",
+        "summary": "NotebookLM pasa a llamarse Gemini Notebook en julio de 2026, según su propia web; los cuadernos existentes se conservan. Google no da el día exacto: la fecha marca el mes."
+      }
+    ],
+    "affiliation": {
+      "isAffiliate": false
+    },
+    "sponsorship": {
+      "isSponsored": false,
+      "placementBoost": 0
+    },
+    "status": "published",
+    "detectedAt": "2026-12-16",
+    "lastVerifiedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "auditNotes": "Ficha creada el 2026-12-16. Las cifras del plan gratuito salen de la tabla de la ayuda oficial («Gemini Notebook without an AI plan»). La fila de quitar la marca de agua sólo tiene tres valores para cinco columnas y no deja claro qué planes la quitan; la marca de agua visible sólo se menciona para India, Corea del Sur y Vietnam, así que queda sin confirmar. Renombre: «Yes. NotebookLM is now Gemini Notebook as of July 2026. It is the same product you know and love, and all of your existing notebooks remain fully accessible.» Marca de agua: «*A visible watermark will be applied automatically if you reside in India, South Korea, or Vietnam.»",
+    "startEffort": "signup",
+    "capabilities": [
+      "research",
+      "text-generation"
+    ],
+    "evidence": [
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "capabilities",
+        "outcome": "stated",
+        "sourceUrl": "https://notebook.google/",
+        "sourceKind": "official",
+        "quote": "Your research and thinking partner, grounded in the information you trust, built with the latest Gemini models."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.limits",
+        "outcome": "stated",
+        "sourceUrl": "https://support.google.com/gemininotebook/answer/16213268",
+        "sourceKind": "docs",
+        "quote": "Usage Limits (Subject to Change) · Notebooks · 100/user · 200/user · 500/user · 500/user · 500/user · All sources except notes · 50/notebook"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "stated",
+        "sourceUrl": "https://support.google.com/gemininotebook/answer/16213268",
+        "sourceKind": "docs",
+        "quote": "Sign up at no charge by using your gmail account."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "privacy.trainsOnUserData",
+        "outcome": "stated",
+        "sourceUrl": "https://notebook.google/",
+        "sourceKind": "official",
+        "quote": "When you use Gemini Notebook as an individual, your data is not used for training unless you share feedback."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://support.google.com/gemininotebook/answer/16213268",
+        "sourceKind": "docs",
+        "lookedFor": "Si el plan gratuito pide tarjeta. La ayuda dice «Sign up at no charge by using your gmail account.», pero no habla de tarjeta."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.commercialUse",
+        "outcome": "not_published",
+        "sourceUrl": "https://policies.google.com/terms/generative-ai",
+        "sourceKind": "terms",
+        "lookedFor": "Si se puede usar con fines comerciales lo que genera. Ni la web ni la ayuda de planes lo dicen, y las condiciones de IA generativa de Google remiten a las generales sin tratarlo."
+      }
+    ],
+    "startEffortReason": "Se usa en el navegador o en la app con una cuenta de Google.",
+    "licences": {},
+    "access": {}
+  },
+  {
     "id": "tool_gemma-4",
     "slug": "gemma-4",
     "name": "Gemma 4",
@@ -16433,7 +16629,8 @@
     "notFor": [],
     "alternatives": [
       "chatgpt",
-      "google-gemini"
+      "google-gemini",
+      "gemini-notebook"
     ],
     "alternativeNames": [],
     "changelog": [
