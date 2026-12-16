@@ -1511,5 +1511,19 @@
     "luminancia": 74,
     "cobertura": 1,
     "placa": "ninguna"
+  },
+  "gamma": {
+    "ruta": "/logos/gamma.svg",
+    "sourceUrl": "https://static.gamma.app/favicons/favicon_dark.svg",
+    "sourceKind": "favicon",
+    "formatoOriginal": "svg",
+    "descubiertoEn": "https://gamma.app/",
+    "ancho": null,
+    "alto": null,
+    "bytes": 2100,
+    "obtenidoEl": "2026-12-16",
+    "luminancia": 176,
+    "cobertura": 0.8,
+    "placa": "oscura"
   }
 }

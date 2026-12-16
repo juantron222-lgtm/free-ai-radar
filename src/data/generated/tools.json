@@ -1086,7 +1086,9 @@
     "cons": [],
     "bestFor": [],
     "notFor": [],
-    "alternatives": [],
+    "alternatives": [
+      "gamma"
+    ],
     "alternativeNames": [],
     "changelog": [],
     "affiliation": {
@@ -6280,6 +6282,196 @@
     },
     "access": {},
     "licence": "GPL-3.0"
+  },
+  {
+    "secondaryCategories": [
+      "imagen"
+    ],
+    "tags": [],
+    "useCases": [],
+    "languages": [
+      "en"
+    ],
+    "privacy": {},
+    "descriptionLong": "",
+    "pros": [],
+    "cons": [],
+    "bestFor": [],
+    "notFor": [],
+    "alternatives": [
+      "canva"
+    ],
+    "alternativeNames": [],
+    "changelog": [],
+    "affiliation": {
+      "isAffiliate": false
+    },
+    "sponsorship": {
+      "isSponsored": false
+    },
+    "status": "published",
+    "detectedAt": "2026-12-16",
+    "skillLevel": "beginner",
+    "access": {},
+    "licences": {},
+    "slug": "gamma",
+    "name": "Gamma",
+    "kind": "app",
+    "verification": "partially_verified",
+    "categorySlug": "diseno",
+    "officialUrl": "https://gamma.app/",
+    "pricingUrl": "https://gamma.app/pricing",
+    "hosting": "cloud",
+    "openSource": "no",
+    "platforms": [
+      "web"
+    ],
+    "freeModel": "credits",
+    "tagline": "400 créditos al registrarte, una sola vez, para hacer presentaciones con IA.",
+    "descriptionShort": "Genera presentaciones, documentos, webs y publicaciones para redes a partir de una instrucción. El plan gratuito da 400 créditos al registrarte, que no se renuevan, y hasta 10 diapositivas por instrucción. Exporta a PDF, PowerPoint, PNG y Google Slides.",
+    "verdict": "Sirve para probarlo con dos o tres presentaciones, no para usarlo cada semana: los 400 créditos no se renuevan, y cada diapositiva e imagen generada gasta. Las exportaciones a PDF y PowerPoint del plan gratuito llevan la insignia «Made by Gamma».",
+    "freePlan": {
+      "requiresSignup": "yes",
+      "requiresCreditCard": "no",
+      "hasWatermark": "yes",
+      "commercialUse": "unverified",
+      "creditReset": "one_off",
+      "creditsAmount": "400 créditos al registrarte",
+      "verifiedAt": "2026-12-16",
+      "summary": "Plan gratuito con 400 créditos al registrarte, que no se renuevan: cuando se acaban, hay que conseguir más invitando a otras personas o pasar a un plan de pago. Hasta 10 diapositivas por instrucción. Sin tarjeta. Las exportaciones a PDF y PowerPoint llevan la insignia «Made by Gamma».",
+      "limits": [
+        "400 créditos al registrarte; no se renuevan",
+        "Hasta 10 diapositivas por instrucción",
+        "Cada diapositiva e imagen generada gasta créditos",
+        "Insignia «Made by Gamma» en las exportaciones a PDF y PowerPoint",
+        "De pago: Plus, 8 €/mes con pago anual (1.500 créditos al mes y sin insignia)"
+      ],
+      "includedCapabilities": [
+        {
+          "capability": "text-generation",
+          "condition": "con los 400 créditos iniciales",
+          "evidence": {
+            "checkedAt": "2026-12-16",
+            "scope": "product",
+            "outcome": "stated",
+            "sourceUrl": "https://gamma.app/pricing",
+            "sourceKind": "pricing",
+            "quote": "No credit card required · Free · For simple projects and getting to know Gamma · €0 · Start for free · Free includes: · 400 credits at signup · Create up to 10 slides per prompt · Simple presentations, docs, websites, social, and images · Import from PDF & PPTX · Export to PDF, PPTX, PNG & Google Slides"
+          }
+        }
+      ]
+    },
+    "capabilities": [
+      "text-generation",
+      "text-to-image"
+    ],
+    "startEffort": "signup",
+    "startEffortReason": "Se usa en el navegador con una cuenta; no hace falta instalar nada.",
+    "scores": {
+      "freeReal": 4,
+      "usefulness": 7,
+      "ease": 9,
+      "transparency": 8,
+      "creatorValue": 6
+    },
+    "sources": [
+      {
+        "url": "https://gamma.app/",
+        "label": "Web oficial",
+        "kind": "official",
+        "publisher": "gamma.app",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://gamma.app/pricing",
+        "label": "Precios oficiales",
+        "kind": "pricing",
+        "publisher": "gamma.app",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://help.gamma.app/en/articles/7834324-how-do-credits-work-in-gamma",
+        "label": "Ayuda: cómo funcionan los créditos",
+        "kind": "docs",
+        "publisher": "help.gamma.app",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://help.gamma.app/en/articles/8022861-what-s-the-easiest-way-to-export-my-gamma",
+        "label": "Ayuda: exportar y la insignia de Gamma",
+        "kind": "docs",
+        "publisher": "help.gamma.app",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://gamma.app/terms",
+        "label": "Condiciones de uso",
+        "kind": "docs",
+        "publisher": "gamma.app",
+        "checkedAt": "2026-12-16"
+      }
+    ],
+    "evidence": [
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "capabilities",
+        "outcome": "stated",
+        "sourceUrl": "https://help.gamma.app/en/articles/7834324-how-do-credits-work-in-gamma",
+        "sourceKind": "docs",
+        "quote": "Credits are used for AI features throughout Gamma. Generating presentations with Create with AI uses credits, metered per slide and per image"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.limits",
+        "outcome": "stated",
+        "sourceUrl": "https://gamma.app/pricing",
+        "sourceKind": "pricing",
+        "quote": "No credit card required · Free · For simple projects and getting to know Gamma · €0 · Start for free · Free includes: · 400 credits at signup · Create up to 10 slides per prompt · Simple presentations, docs, websites, social, and images · Import from PDF & PPTX · Export to PDF, PPTX, PNG & Google Slides"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "stated",
+        "sourceUrl": "https://gamma.app/pricing",
+        "sourceKind": "pricing",
+        "quote": "No credit card required"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.creditReset",
+        "outcome": "stated",
+        "sourceUrl": "https://help.gamma.app/en/articles/7834324-how-do-credits-work-in-gamma",
+        "sourceKind": "docs",
+        "quote": "On the Free plan, all AI actions use credits, and credits do not refresh. Once your initial credits are used, you must either earn more through referrals or upgrade to a paid plan."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.hasWatermark",
+        "outcome": "stated",
+        "sourceUrl": "https://help.gamma.app/en/articles/8022861-what-s-the-easiest-way-to-export-my-gamma",
+        "sourceKind": "docs",
+        "quote": "The 'Made by Gamma' badge appears on PDF and PPTX exports when your workspace is on the Free plan at the time of export"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.commercialUse",
+        "outcome": "not_published",
+        "sourceUrl": "https://gamma.app/terms",
+        "sourceKind": "terms",
+        "lookedFor": "Si el plan gratuito permite uso comercial. Las condiciones sólo dicen «Gamma does not claim ownership of Your Content.» y no distinguen planes."
+      }
+    ],
+    "id": "tool_gamma",
+    "nextReviewAt": "2027-03-16",
+    "lastVerifiedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "auditNotes": "Ficha creada el 2026-12-16 desde la página de precios, la ayuda oficial de créditos y exportación, y las condiciones. Las condiciones dicen que Gamma no reclama la propiedad de tu contenido, pero no hablan de uso comercial del plan gratuito: queda sin publicar."
   },
   {
     "skillLevel": "beginner",
