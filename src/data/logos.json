@@ -1609,5 +1609,19 @@
     "luminancia": 38,
     "cobertura": 0.96,
     "placa": "ninguna"
+  },
+  "olmo": {
+    "ruta": "/logos/olmo.png",
+    "sourceUrl": "https://allenai.org/apple-icon.png?c1d111c3e4ad49a6",
+    "sourceKind": "favicon",
+    "formatoOriginal": "png",
+    "descubiertoEn": "https://allenai.org/olmo",
+    "ancho": 128,
+    "alto": 128,
+    "bytes": 2071,
+    "obtenidoEl": "2026-12-16",
+    "luminancia": 57,
+    "cobertura": 1,
+    "placa": "ninguna"
   }
 }

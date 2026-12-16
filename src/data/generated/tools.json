@@ -9734,7 +9734,9 @@
     "cons": [],
     "bestFor": [],
     "notFor": [],
-    "alternatives": [],
+    "alternatives": [
+      "olmo"
+    ],
     "alternativeNames": [],
     "changelog": [],
     "affiliation": {
@@ -16928,6 +16930,206 @@
     "startEffortReason": "Instalador propio y una sola orden para descargar un modelo.",
     "licences": {},
     "access": {}
+  },
+  {
+    "skillLevel": "intermediate",
+    "secondaryCategories": [],
+    "tags": [],
+    "useCases": [],
+    "languages": [
+      "en"
+    ],
+    "privacy": {},
+    "descriptionLong": "",
+    "pros": [],
+    "cons": [],
+    "bestFor": [],
+    "notFor": [],
+    "alternatives": [
+      "gpt-oss",
+      "gemma-4",
+      "llama-4"
+    ],
+    "alternativeNames": [],
+    "changelog": [],
+    "affiliation": {
+      "isAffiliate": false
+    },
+    "sponsorship": {
+      "isSponsored": false
+    },
+    "status": "published",
+    "detectedAt": "2026-12-16",
+    "licences": {
+      "weights": "Apache-2.0"
+    },
+    "access": {
+      "weights": "yes"
+    },
+    "slug": "olmo",
+    "id": "tool_olmo",
+    "name": "Olmo (Ai2)",
+    "lastVerifiedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "nextReviewAt": "2027-03-16",
+    "verification": "partially_verified",
+    "hosting": "local",
+    "openSource": "yes",
+    "categorySlug": "modelos",
+    "kind": "model",
+    "officialUrl": "https://allenai.org/olmo",
+    "repoUrl": "https://huggingface.co/allenai/Olmo-3.1-32B-Instruct",
+    "licence": "Apache-2.0",
+    "platforms": [
+      "web",
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "freeModel": "open_source",
+    "tagline": "El modelo abierto del todo: pesos, datos de entrenamiento y código, en 7.000 y 32.000 millones de parámetros.",
+    "descriptionShort": "Familia de modelos de lenguaje del instituto Ai2 que publica no sólo los pesos, sino también los datos, el código de entrenamiento y los puntos intermedios. Olmo 3 tiene versiones de 7.000 y 32.000 millones de parámetros, para conversar (Instruct) o razonar paso a paso (Think). Se puede probar gratis en Ai2 Playground.",
+    "verdict": "No es el modelo abierto más potente, pero sí el más transparente: puedes ver con qué se entrenó y rastrear de dónde sale una respuesta. Para investigar o aprender cómo se hace un modelo, no hay nada igual; para un producto comercial, ojo, porque su ficha lo destina a «research and educational use».",
+    "capabilities": [
+      "text-generation",
+      "reasoning",
+      "tool-use",
+      "model-download"
+    ],
+    "startEffort": "technical",
+    "startEffortReason": "Hay que descargar los pesos y ejecutarlos con Transformers, vLLM, Ollama o LM Studio; para probarlo, Ai2 Playground.",
+    "scores": {
+      "freeReal": 9,
+      "usefulness": 6,
+      "ease": 4,
+      "transparency": 10,
+      "creatorValue": 5
+    },
+    "freePlan": {
+      "requiresSignup": "unverified",
+      "requiresCreditCard": "unverified",
+      "hasWatermark": "unverified",
+      "commercialUse": "unverified",
+      "creditReset": "none",
+      "verifiedAt": "2026-12-16",
+      "summary": "Pesos descargables con licencia Apache 2.0, junto con los datos y el código de entrenamiento. Olmo 3 viene en 7.000 y 32.000 millones de parámetros; Olmo 3.1 32B Instruct se prueba gratis en Ai2 Playground. Su ficha oficial lo destina a investigación y educación.",
+      "limits": [
+        "Pesos con licencia Apache 2.0",
+        "Olmo 3: 7B y 32B, en versiones Instruct (conversación) y Think (razonamiento)",
+        "Publica también datos, código y puntos intermedios de entrenamiento",
+        "Ai2 Playground: prueba gratuita en el navegador",
+        "Diseñado sobre todo para preguntas en inglés",
+        "La ficha oficial lo destina a «research and educational use»"
+      ],
+      "includedCapabilities": [
+        {
+          "capability": "text-generation",
+          "condition": "pesos descargables, en tu equipo",
+          "evidence": {
+            "checkedAt": "2026-12-16",
+            "scope": "weights",
+            "outcome": "stated",
+            "sourceUrl": "https://huggingface.co/allenai/Olmo-3.1-32B-Instruct",
+            "sourceKind": "repo",
+            "quote": "We introduce Olmo 3, a new family of 7B and 32B models both Instruct and Think variants."
+          }
+        }
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://allenai.org/olmo",
+        "label": "Web oficial de Olmo",
+        "kind": "official",
+        "publisher": "allenai.org",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://huggingface.co/allenai/Olmo-3.1-32B-Instruct",
+        "label": "Ficha del modelo: Olmo 3.1 32B Instruct",
+        "kind": "repo",
+        "publisher": "huggingface.co",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct",
+        "label": "Ficha del modelo: Olmo 3 7B Instruct",
+        "kind": "repo",
+        "publisher": "huggingface.co",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://playground.allenai.org/",
+        "label": "Ai2 Playground",
+        "kind": "official",
+        "publisher": "playground.allenai.org",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://github.com/allenai/OLMo-core",
+        "label": "Repositorio de OLMo-core",
+        "kind": "repo",
+        "publisher": "github.com",
+        "checkedAt": "2026-12-16"
+      }
+    ],
+    "evidence": [
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "weights",
+        "field": "capabilities",
+        "outcome": "stated",
+        "sourceUrl": "https://huggingface.co/allenai/Olmo-3.1-32B-Instruct",
+        "sourceKind": "repo",
+        "quote": "We introduce Olmo 3, a new family of 7B and 32B models both Instruct and Think variants. Long chain-of-thought thinking improves reasoning tasks like math and coding."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "weights",
+        "field": "openSource",
+        "outcome": "stated",
+        "sourceUrl": "https://huggingface.co/allenai/Olmo-3.1-32B-Instruct",
+        "sourceKind": "repo",
+        "quote": "This model is licensed under Apache 2.0. It is intended for research and educational use in accordance with Ai2's Responsible Use Guidelines."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.limits",
+        "outcome": "stated",
+        "sourceUrl": "https://playground.allenai.org/",
+        "sourceKind": "official",
+        "quote": "Ai2 Playground is a free scientific and educational tool"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "weights",
+        "field": "freePlan.commercialUse",
+        "outcome": "not_published",
+        "sourceUrl": "https://huggingface.co/allenai/Olmo-3.1-32B-Instruct",
+        "sourceKind": "repo",
+        "lookedFor": "Si se puede usar con fines comerciales. La ficha oficial da la licencia Apache 2.0, pero añade que está pensado «for research and educational use»; ni permite ni prohíbe expresamente el uso comercial, y la licencia sola no contesta la pregunta."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "not_published",
+        "sourceUrl": "https://playground.allenai.org/",
+        "sourceKind": "official",
+        "lookedFor": "Si Ai2 Playground exige cuenta. La página muestra «Log in», pero no dice si se puede conversar sin iniciar sesión."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://playground.allenai.org/",
+        "sourceKind": "official",
+        "lookedFor": "Si hace falta tarjeta. Ni Ai2 Playground ni la ficha del modelo hablan de pagos."
+      }
+    ],
+    "auditNotes": "Ficha creada el 2026-12-16 por demanda medida en Search Console («olmo-core 3», «olmo 2», «olmo ai2»). Transparencia: «Our fully open language model and complete model flow.» Idioma: «Olmo is primarily designed to handle English queries.» OLMo-core es su biblioteca de entrenamiento, no una ficha aparte."
   },
   {
     "skillLevel": "beginner",
