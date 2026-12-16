@@ -160,8 +160,8 @@ const faqs = [
 ---
 
 <BaseLayout
-  title={`Agentes de IA: ${tools.length} revisados, por tipo y por lo que dan gratis`}
-  description={`Agentes listos para usar, agentes de código, plataformas y frameworks. Qué hace cada uno según su fabricante y qué permite su plan gratuito. ${tools.length} entradas revisadas contra la página oficial.`}
+  title={`Agentes de IA gratis: cuáles usar sin pagar (${tools.length} revisados)`}
+  description={`${gratis.length} agentes de IA que puedes probar gratis con acceso que se renueva, y ${tools.length} revisados con fuente oficial: de código, investigación, plataformas.`}
   crumbs={crumbs}
   migasEnCabecera
   schemas={[itemListSchema(tools, 'Agentes de IA revisados'), faqSchema(faqs)]}
@@ -173,7 +173,7 @@ const faqs = [
     otro tamaño de titular y las migas sueltas encima—. Ahora es la banda
     común, con las migas dentro y los atajos a los bloques como pastillas.
   */}
-  <CabeceraPagina titulo="Agentes de IA" crumbs={crumbs}>
+  <CabeceraPagina titulo="Agentes de IA gratis" crumbs={crumbs}>
     <p class="vert-lede">
       Qué tipo de agente es cada cosa, y qué puedes hacer con él sin pagar.{' '}
       <span class="vert-lede-method">
