@@ -244,6 +244,13 @@
         "kind": "repo",
         "publisher": "github.com",
         "checkedAt": "2026-11-22"
+      },
+      {
+        "url": "https://github.com/Aider-AI/aider/blob/main/LICENSE.txt",
+        "label": "Fuente oficial",
+        "kind": "docs",
+        "publisher": "github.com",
+        "checkedAt": "2026-12-16"
       }
     ],
     "evidence": [
@@ -255,11 +262,20 @@
         "checkedAt": "2026-11-22",
         "quote": "Aider lets you pair program with LLMs to start a new project or build on your existing codebase · Aider automatically commits changes with sensible commit messages · [ejecuta pruebas y linters y corrige los problemas detectados] · Apache-2.0.",
         "scope": "local"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.commercialUse",
+        "outcome": "not_published",
+        "sourceUrl": "https://github.com/Aider-AI/aider/blob/main/LICENSE.txt",
+        "sourceKind": "licence",
+        "lookedFor": "Si se puede usar con fines comerciales. La licencia es Apache-2.0, que concede reproducir, modificar y distribuir pero no menciona el uso comercial con esas palabras, y el proyecto no lo dice en otro sitio."
       }
     ],
     "nextReviewAt": "2027-02-20",
     "lastVerifiedAt": "2026-11-22",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-16",
     "access": {},
     "productType": "cli"
   },
@@ -1392,7 +1408,7 @@
     "status": "published",
     "detectedAt": "2023-02-01",
     "lastVerifiedAt": "2026-11-23",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-16",
     "evidence": [
       {
         "field": "freePlan.limits",
@@ -1438,6 +1454,15 @@
         "scope": "local",
         "sourceUrl": "https://education.civitai.com/usage-limits-on-your-account/",
         "quote": "The same information is available as JSON from GET /api/v1/me/limits."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://civitai.com",
+        "sourceKind": "docs",
+        "lookedFor": "Si el uso gratuito (generador con Buzz gratis diario) o el registro piden tarjeta. La página de membresías (https://civitai.com/pricing) solo describe los planes de pago y la guía oficial del generador (https://education.civitai.com/using-civitai-the-on-site-image-generator/) habla de Buzz gratis cada 24 horas, pero ninguna dice nada de tarjeta."
       }
     ],
     "auditNotes": [
@@ -1806,12 +1831,30 @@
         "checkedAt": "2026-11-19",
         "quote": "Claude Code works with GitHub, GitLab, and your command line tools to read issues, write code, run tests, and open pull requests. · Describe what you want and it plans, writes code, runs tests, and opens pull requests. It can work on several tasks at once, and surface decisions you need to make for it to keep going.",
         "scope": "cloud"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://claude.com/pricing",
+        "sourceKind": "pricing",
+        "lookedFor": "Si el plan gratuito pide tarjeta para usar Claude Code. La tabla de https://claude.com/pricing marca Claude Code como «No» en el plan Free (solo Pro y superiores), y la fila «Credit card» figura como «n/a» en Free; no hay frase que diga si se pide tarjeta."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.commercialUse",
+        "outcome": "not_published",
+        "sourceUrl": "https://claude.com/pricing",
+        "sourceKind": "pricing",
+        "lookedFor": "Si el uso gratuito de Claude Code permite uso comercial. Claude Code no está incluido en el plan Free según https://claude.com/pricing, de modo que no hay condiciones propias de uso gratuito que consultar."
       }
     ],
     "auditNotes": "Ficha de la casa: Free AI Radar se construye con Claude Code. No cambia el criterio — `paid_only` es lo que dice su página de precios, y así se publica. Revisada el 8 de diciembre de 2026: la página de precios pasa a mostrar los precios con el 21 % de IVA incluido («Prices include 21% VAT»). Las cifras nuevas son las de antes por 1,21 (180 € → 217,80 €; 18 € → 21,78 €; 90 € → 108,90 €), así que no se registra como cambio de precio.",
     "nextReviewAt": "2027-01-18",
     "lastVerifiedAt": "2026-12-08",
-    "updatedAt": "2026-11-19",
+    "updatedAt": "2026-12-16",
     "access": {},
     "productType": "cli"
   },
@@ -2165,13 +2208,22 @@
         "sourceUrl": "https://www.anthropic.com/legal/commercial-terms",
         "sourceKind": "terms",
         "lookedFor": "Si se puede usar comercialmente lo que genera la API. Los términos comerciales dicen que el cliente «owns its Outputs» y que Anthropic le cede sus derechos sobre ellos, pero no hablan de uso comercial; los créditos se rigen por unos «Supplemental Credits Terms» aparte."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+        "sourceKind": "pricing",
+        "lookedFor": "Si el uso gratuito de Claude Opus 5.5 pide tarjeta. https://claude.com/pricing marca «Credit card» como «n/a» en el plan Free sin frase explícita; la documentación de precios de la API dice que no hay nivel ni prueba gratuita."
       }
     ],
     "slug": "claude-opus-5",
     "id": "tool_claude-opus-5",
     "nextReviewAt": "2027-01-15",
     "lastVerifiedAt": "2026-10-17",
-    "updatedAt": "2026-10-23",
+    "updatedAt": "2026-12-16",
     "auditNotes": "Cambio del 5 de diciembre de 2026, aprobado por Juan: de «prueba temporal» a «sólo de pago», porque las cuentas nuevas de la API ya no reciben créditos gratis. Lo que diga la ficha sobre el plan gratuito de claude.ai no cambia."
   },
   {
@@ -2324,7 +2376,7 @@
     "status": "published",
     "detectedAt": "2026-08-07",
     "lastVerifiedAt": "2026-10-17",
-    "updatedAt": "2026-10-23",
+    "updatedAt": "2026-12-16",
     "startEffort": "signup",
     "capabilities": [
       "text-generation",
@@ -2369,6 +2421,15 @@
         "sourceUrl": "https://www.anthropic.com/legal/commercial-terms",
         "sourceKind": "terms",
         "lookedFor": "Si se puede usar comercialmente lo que genera la API. Los términos comerciales dicen que el cliente «owns its Outputs» y que Anthropic le cede sus derechos sobre ellos, pero no hablan de uso comercial; los créditos se rigen por unos «Supplemental Credits Terms» aparte."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://www.anthropic.com/pricing",
+        "sourceKind": "pricing",
+        "lookedFor": "Si el uso gratuito de Claude Sonnet 5.5 pide tarjeta. https://claude.com/pricing marca «Credit card» como «n/a» en el plan Free sin frase explícita; la documentación de precios de la API dice que no hay nivel ni prueba gratuita."
       }
     ],
     "startEffortReason": "Por API con clave y facturación; en claude.ai basta una cuenta.",
@@ -2484,6 +2545,13 @@
         "kind": "repo",
         "publisher": "github.com",
         "checkedAt": "2026-11-22"
+      },
+      {
+        "url": "https://github.com/cline/cline/blob/main/LICENSE",
+        "label": "Fuente oficial",
+        "kind": "docs",
+        "publisher": "github.com",
+        "checkedAt": "2026-12-16"
       }
     ],
     "evidence": [
@@ -2495,11 +2563,20 @@
         "checkedAt": "2026-08-19",
         "quote": "The open source coding agent in your IDE and terminal · executes bash commands and watches output in real time · supports Model Context Protocol servers · every file edit and terminal command requires approval · Apache 2.0 © 2026 Cline Bot Inc.",
         "scope": "local"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.commercialUse",
+        "outcome": "not_published",
+        "sourceUrl": "https://github.com/cline/cline/blob/main/LICENSE",
+        "sourceKind": "licence",
+        "lookedFor": "Si se puede usar con fines comerciales. La licencia es Apache-2.0, que concede reproducir, modificar y distribuir pero no menciona el uso comercial con esas palabras, y el proyecto no lo dice en otro sitio."
       }
     ],
     "nextReviewAt": "2027-02-20",
     "lastVerifiedAt": "2026-11-22",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-16",
     "access": {},
     "productType": "agent"
   },
@@ -2554,7 +2631,7 @@
     "status": "published",
     "detectedAt": "2026-08-12",
     "lastVerifiedAt": "2026-11-22",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-16",
     "slug": "clipdrop",
     "name": "Clipdrop",
     "tagline": "Edición de imagen con cuotas gratuitas que se renuevan cada 24 horas. Generar imágenes es de pago.",
@@ -2674,6 +2751,24 @@
         "sourceUrl": "https://clipdrop.co/pricing",
         "sourceKind": "pricing",
         "quote": "Free · 0 € · Start for free · [tachado] Text to image · [tachado] Uncrop · Background Removal · 20/24h · Image Upscaler x2 · 20/24h · Cleanup · 20/24h · Relight · 20/24h · Text Remover · 50/24h · [tachado] Replace Background"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "not_published",
+        "sourceUrl": "https://clipdrop.co/pricing",
+        "sourceKind": "pricing",
+        "lookedFor": "Si el plan Free pide cuenta. La página de precios (https://clipdrop.co/pricing) muestra el plan Free con «Start for free» y límites diarios, la página de texto a imagen solo tiene el enlace «Sign-in / Sign-up» y las condiciones de uso (https://clipdrop.co/terms-visitor) no dicen que haga falta cuenta."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.commercialUse",
+        "outcome": "not_published",
+        "sourceUrl": "https://clipdrop.co/pricing",
+        "sourceKind": "pricing",
+        "lookedFor": "Si lo generado con el plan Free puede usarse comercialmente. Ni la página de precios ni las condiciones generales (documento enlazado desde https://clipdrop.co/terms-visitor) tratan los derechos sobre las imágenes generadas ni el uso comercial."
       }
     ],
     "descriptionLong": "",
@@ -3157,7 +3252,7 @@
     "status": "published",
     "detectedAt": "2024-02-20",
     "lastVerifiedAt": "2026-11-02",
-    "updatedAt": "2026-10-23",
+    "updatedAt": "2026-12-16",
     "auditNotes": "El repositorio pasó de comfyanonymous/ComfyUI a Comfy-Org/ComfyUI. La URL anterior redirige, pero nombraba a un propietario que ya no lo es. Revisada el 8 de diciembre de 2026: el README ya no dice que la versión portátil funcione sólo con CPU, así que la ficha deja de afirmarlo.",
     "startEffort": "technical",
     "capabilities": [
@@ -3205,6 +3300,15 @@
         "sourceUrl": "https://raw.githubusercontent.com/Comfy-Org/ComfyUI/master/LICENSE",
         "sourceKind": "licence",
         "quote": "This License explicitly affirms your unlimited permission to run the unmodified Program. […] You may charge any price or no price for each copy that you convey, and you may offer support or warranty protection for a fee."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://github.com/Comfy-Org/ComfyUI",
+        "sourceKind": "repo",
+        "lookedFor": "Si la descarga o el uso local piden tarjeta. El README del repositorio no habla de pago y la página de descarga oficial (https://www.comfy.org/download) dice que Desktop es gratis y de código abierto (GPL-3.0), sin pruebas ni niveles de pago, pero no menciona la tarjeta."
       }
     ],
     "startEffortReason": "Exige instalar el entorno, descargar los modelos y montar el grafo de nodos.",
@@ -5097,7 +5201,7 @@
     "status": "published",
     "detectedAt": "2023-08-15",
     "lastVerifiedAt": "2026-11-02",
-    "updatedAt": "2026-10-23",
+    "updatedAt": "2026-12-16",
     "auditNotes": [
       "Aplicación Python local que exige GPU e instalación. Presentarla como \"beginner\" junto a generadores web es la comparación engañosa que la auditoría señaló. Último push del repositorio: 2025-12-01."
     ],
@@ -5146,6 +5250,15 @@
         "sourceUrl": "https://raw.githubusercontent.com/lllyasviel/Fooocus/main/LICENSE",
         "sourceKind": "licence",
         "quote": "This License explicitly affirms your unlimited permission to run the unmodified Program. […] You may charge any price or no price for each copy that you convey, and you may offer support or warranty protection for a fee."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://github.com/lllyasviel/Fooocus",
+        "sourceKind": "repo",
+        "lookedFor": "Si la descarga pide tarjeta. El README del repositorio dice que el programa es offline, de código abierto y gratuito y ofrece la descarga directa, pero no dice nada de tarjeta."
       }
     ],
     "startEffortReason": "Se descarga y se ejecuta con un solo fichero, pero exige GPU y descarga modelos de varios gigas.",
@@ -5441,13 +5554,31 @@
         "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
         "sourceKind": "pricing",
         "quote": "Gemini 3.1 Pro Preview · gemini-3.1-pro-preview · Input price · Not available · $2.00, prompts <= 200k tokens · $4.00, prompts > 200k tokens · Output price (including thinking tokens) · Not available · $12.00, prompts <= 200k tokens · $18.00, prompts > 200k"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+        "sourceKind": "pricing",
+        "lookedFor": "Si el nivel gratuito de Gemini 3 Pro pide tarjeta. Gemini 3 Pro ya no aparece en la página de precios de la API; la página de retiradas (https://ai.google.dev/gemini-api/docs/deprecations) da como fecha de apagado de gemini-3-pro-preview el 9 de marzo de 2026, con sustituto gemini-3.1-pro-preview."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.commercialUse",
+        "outcome": "not_published",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+        "sourceKind": "pricing",
+        "lookedFor": "Si el uso gratuito de Gemini 3 Pro permite uso comercial. El modelo se apagó el 9 de marzo de 2026 según https://ai.google.dev/gemini-api/docs/deprecations, así que no hay plan gratuito vigente al que aplicarlo."
       }
     ],
     "slug": "gemini-3-pro",
     "id": "tool_gemini-3-pro",
     "nextReviewAt": "2027-01-15",
     "lastVerifiedAt": "2026-10-17",
-    "updatedAt": "2026-10-17"
+    "updatedAt": "2026-12-16"
   },
   {
     "skillLevel": "beginner",
@@ -6329,6 +6460,13 @@
         "kind": "repo",
         "publisher": "github.com",
         "checkedAt": "2026-11-22"
+      },
+      {
+        "url": "https://github.com/google/adk-python/blob/main/LICENSE",
+        "label": "Fuente oficial",
+        "kind": "docs",
+        "publisher": "github.com",
+        "checkedAt": "2026-12-16"
       }
     ],
     "evidence": [
@@ -6340,11 +6478,20 @@
         "checkedAt": "2026-08-19",
         "quote": "An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control · graph-based execution engine supporting routing, loops, retry logic, and nested workflows · composition of specialized agents into hierarchical architectures · Pre-built tools, custom functions, OpenAPI specs, and MCP tool integration · Apache 2.0.",
         "scope": "local"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.commercialUse",
+        "outcome": "not_published",
+        "sourceUrl": "https://github.com/google/adk-python/blob/main/LICENSE",
+        "sourceKind": "licence",
+        "lookedFor": "Si se puede usar con fines comerciales. La licencia es Apache-2.0, que concede reproducir, modificar y distribuir pero no menciona el uso comercial con esas palabras, y el proyecto no lo dice en otro sitio."
       }
     ],
     "nextReviewAt": "2027-02-20",
     "lastVerifiedAt": "2026-11-22",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-16",
     "access": {}
   },
   {
@@ -6797,6 +6944,15 @@
         "sourceUrl": "https://developers.openai.com/api/docs/pricing?latest-pricing-expanded=true",
         "sourceKind": "pricing",
         "quote": "gpt-6.3-astra · $8.00 · $40.00 […] gpt-6.2-sol · $2.00 · $10.00 […] gpt-6.1-terra · $1.00 · $5.00 […] gpt-6-luna · $0.10 · $0.50 […] gpt-6.2-astra · $8.00 · $40.00 […] gpt-6-astra · $10.00 · $50.00"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://developers.openai.com/api/docs/pricing",
+        "sourceKind": "pricing",
+        "lookedFor": "Si el plan Free de ChatGPT (que usa GPT-6 Luna) pide tarjeta. El artículo de modelos (https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt) y la FAQ del plan Free (https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq) no hablan de tarjeta; la página de precios de la API tampoco describe un nivel gratuito."
       }
     ],
     "auditNotes": "`chat` y `chatFree` se quedan sin afirmar: help.openai.com, openai.com/chatgpt/pricing y el blog devuelven 403 a toda lectura automática, así que no hay forma de comprobar qué modelo sirve el plan gratuito de ChatGPT. Las capacidades se quedan en lo que la tabla de modelos demuestra. El 5 de diciembre de 2026 la tabla de precios de la API encabeza con GPT-6.2 Astra (8 $/40 $) y GPT-6.2 Sol (2 $/10 $); los precios de los demás modelos GPT-6 no cambian. La tabla completa sólo se ve con «All models» desplegado: la evidencia cita esa URL. Revisada el 12 de diciembre de 2026: GPT-6.3 Astra sustituye a 6.2 Astra como modelo principal; Terra entra en la lista de modelos destacados. Se añade «vision» con la frase de la página de modelos.",
@@ -6804,7 +6960,7 @@
     "id": "tool_gpt-5-6",
     "nextReviewAt": "2027-01-15",
     "lastVerifiedAt": "2026-12-12",
-    "updatedAt": "2026-12-12"
+    "updatedAt": "2026-12-16"
   },
   {
     "skillLevel": "beginner",
@@ -6903,6 +7059,13 @@
         "kind": "repo",
         "publisher": "github.com",
         "checkedAt": "2026-11-22"
+      },
+      {
+        "url": "https://github.com/assafelovic/gpt-researcher/blob/main/LICENSE",
+        "label": "Fuente oficial",
+        "kind": "docs",
+        "publisher": "github.com",
+        "checkedAt": "2026-12-16"
       }
     ],
     "evidence": [
@@ -6923,12 +7086,21 @@
         "checkedAt": "2026-11-22",
         "quote": "assafelovic/gpt-researcher is licensed under the Apache License 2.0",
         "scope": "local"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.commercialUse",
+        "outcome": "not_published",
+        "sourceUrl": "https://github.com/assafelovic/gpt-researcher/blob/main/LICENSE",
+        "sourceKind": "licence",
+        "lookedFor": "Si se puede usar con fines comerciales. La licencia es Apache-2.0, que concede reproducir, modificar y distribuir pero no menciona el uso comercial con esas palabras, y el proyecto no lo dice en otro sitio."
       }
     ],
     "auditNotes": "`multi-agent` se marca porque el propio README separa planificador y agentes de ejecución, no por su asistente opcional sobre LangGraph.",
     "nextReviewAt": "2027-02-20",
     "lastVerifiedAt": "2026-11-22",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-16",
     "access": {}
   },
   {
@@ -7030,6 +7202,24 @@
         "sourceUrl": "https://docs.x.ai/developers/models",
         "sourceKind": "docs",
         "quote": "grok-4.7 · Our flagship model for code and everything else · Context · 500k tokens · Input · $2.00 / 1M tokens · Output · $6.00 / 1M tokens · The knowledge cut-off date of Grok 4.7 is May 2026"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://docs.x.ai/developers/models",
+        "sourceKind": "docs",
+        "lookedFor": "Si el uso gratuito de la API pide tarjeta. La documentación de facturación de xAI (docs.x.ai/console/billing y docs.grok.com/developers/faq/billing) solo describe créditos prepago, facturación mensual y códigos promocionales; no habla de un nivel gratuito ni de si pide tarjeta."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.commercialUse",
+        "outcome": "not_published",
+        "sourceUrl": "https://docs.x.ai/developers/models",
+        "sourceKind": "docs",
+        "lookedFor": "Si lo generado con el plan gratuito puede usarse con fines comerciales. Los términos de consumo (x.ai/legal/terms-of-service) dicen que conservas la propiedad del User Content y piden permiso y atribución para usar el Output con la marca, pero no dicen expresamente si puede usarse comercialmente; los términos de empresa asignan el Output al cliente, pero son para clientes de empresa."
       }
     ],
     "auditNotes": "El acceso en chat se queda sin afirmar: x.ai/grok devuelve 403 a toda lectura automática, así que no se puede comprobar qué gama sirve el plan gratuito de la aplicación.",
@@ -7037,7 +7227,7 @@
     "id": "tool_grok-4",
     "nextReviewAt": "2027-01-15",
     "lastVerifiedAt": "2026-10-17",
-    "updatedAt": "2026-10-17"
+    "updatedAt": "2026-12-16"
   },
   {
     "id": "tool_grok-imagine",
@@ -7170,7 +7360,7 @@
     "status": "published",
     "detectedAt": "2026-08-12",
     "lastVerifiedAt": "2026-12-05",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-16",
     "evidence": [
       {
         "field": "freePlan.limits",
@@ -7216,6 +7406,15 @@
         "sourceUrl": "https://x.ai/legal/terms-of-service",
         "sourceKind": "terms",
         "lookedFor": "Si se puede usar comercialmente lo generado. Los términos dicen «You Own Your User Content» —lo que subes y lo que genera es tuyo—, pero no dicen si puede usarse con fines comerciales."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://x.ai/pricing",
+        "sourceKind": "pricing",
+        "lookedFor": "Si el plan Free de Grok pide tarjeta. La página de precios (grok.com/pricing, misma que x.ai/pricing) muestra el plan Free a 0 $ y en sus preguntas frecuentes dice que los planes de pago admiten tarjetas, pero no dice nada de tarjeta para el plan gratuito."
       }
     ],
     "auditNotes": "La tarjeta de SuperGrok anuncia «Image and video generation», lo que sugiere que ninguna de las dos está en el plan gratuito; la tabla comparativa dice lo contrario para imagen. Se toma la tabla, que es donde xAI declara plan por plan. Filas de control usadas: SSO y RBAC, marcadas sólo en Enterprise. Revisada el 5 de diciembre de 2026: x.ai/pricing redirige a grok.com/pricing. La tabla comparativa marca ahora el vídeo como «Not included» también en Plus; el fondo de uso es común a todo Grok (Cursor pasó a llamarse Grok Build el 30 de noviembre).",
@@ -7573,7 +7772,7 @@
       "requiresSignup": "yes",
       "requiresCreditCard": "unverified",
       "hasWatermark": "yes",
-      "commercialUse": "unverified",
+      "commercialUse": "yes",
       "creditReset": "unknown",
       "verifiedAt": "2026-11-20"
     },
@@ -7613,6 +7812,13 @@
         "label": "Centro de ayuda oficial",
         "kind": "docs",
         "checkedAt": "2026-11-20"
+      },
+      {
+        "url": "https://higgsfield.ai/terms",
+        "label": "Fuente oficial",
+        "kind": "docs",
+        "publisher": "higgsfield.ai",
+        "checkedAt": "2026-12-16"
       }
     ],
     "evidence": [
@@ -7651,12 +7857,21 @@
         "sourceUrl": "https://higgsfield.ai/creator-hub/help-center/credits/watermark-and-how-to-remove",
         "sourceKind": "help",
         "quote": "A visible watermark can appear on generations made on the free plan. · Paid plans don't add a visible Higgsfield watermark to your generations · Subscribing doesn't remove watermarks from generations already created on the free plan: regenerate them to get a clean version."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.commercialUse",
+        "outcome": "stated",
+        "sourceUrl": "https://higgsfield.ai/terms",
+        "sourceKind": "terms",
+        "quote": "Company does not claim ownership of any of your Inputs or Outputs, nor does it restrict your commercial use of Outputs."
       }
     ],
     "auditNotes": "Nota de contexto, no de catálogo: esta misma plataforma se descartó como fuente de Newsroom porque publica listículos de posicionamiento. Eso descalifica su blog como fuente, no al producto como herramienta.",
     "nextReviewAt": "2027-01-19",
     "lastVerifiedAt": "2026-11-20",
-    "updatedAt": "2026-11-20",
+    "updatedAt": "2026-12-16",
     "skillLevel": "beginner",
     "licences": {},
     "access": {}
@@ -8258,7 +8473,7 @@
     "id": "tool_ideogram-4-6-dev",
     "nextReviewAt": "2027-03-09",
     "lastVerifiedAt": "2026-12-09",
-    "updatedAt": "2026-12-09",
+    "updatedAt": "2026-12-16",
     "kind": "model",
     "categorySlug": "imagen",
     "name": "Ideogram 4.6 Dev",
@@ -8410,6 +8625,15 @@
         "sourceUrl": "https://ideogram.ai/models/4.6-dev/",
         "sourceKind": "official",
         "quote": "9.3B parameters · Fits on one 24 GB GPU · Free for businesses under $1M a year […] The quantized weights fit the whole model on a single 24 GB GPU. Your images and prompts stay on your machine. […] The smallest download. It fits on a single 24 GB GPU and needs an NVIDIA or AMD card. […] Resolution · Up to 4096 × 4096 pixels, sides from 256 to 8,192"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://ideogram.ai/models/4.6-dev/",
+        "sourceKind": "docs",
+        "lookedFor": "Si descargar los pesos pide tarjeta. La página oficial del modelo (ideogram.ai/models/4.6-dev) dice que los pesos están en Hugging Face, donde «you accept the license once», y que son gratis para empresas con menos de 1 M$ al año, pero no dice nada de tarjeta."
       }
     ],
     "auditNotes": "Ficha creada el 9 de diciembre de 2026, aprobada por Juan. Uso comercial «partial»: la licencia lo permite sólo por debajo de 1 M$ de ingresos anuales, y prohíbe ofrecer el modelo como API o servicio sin otro acuerdo. Dice además que regula el uso de las imágenes generadas; esas condiciones no se han leído en el texto de la licencia, así que la ficha no las resume."
@@ -9071,6 +9295,13 @@
         "kind": "repo",
         "publisher": "github.com",
         "checkedAt": "2026-11-22"
+      },
+      {
+        "url": "https://github.com/hexgrad/kokoro/blob/main/LICENSE",
+        "label": "Fuente oficial",
+        "kind": "docs",
+        "publisher": "github.com",
+        "checkedAt": "2026-12-16"
       }
     ],
     "evidence": [
@@ -9104,7 +9335,7 @@
     ],
     "nextReviewAt": "2027-02-20",
     "lastVerifiedAt": "2026-11-22",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-16",
     "licences": {
       "code": "Apache-2.0",
       "weights": "Apache-2.0"
@@ -9931,7 +10162,7 @@
     "status": "published",
     "detectedAt": "2024-01-10",
     "lastVerifiedAt": "2026-11-02",
-    "updatedAt": "2026-10-23",
+    "updatedAt": "2026-12-16",
     "startEffort": "install",
     "capabilities": [
       "text-generation",
@@ -9969,6 +10200,15 @@
         "sourceUrl": "https://lmstudio.ai/app-terms",
         "sourceKind": "terms",
         "quote": "Subject to the terms and conditions of these Terms, Company grants to You a non-exclusive, non-transferable license to use the Software solely for Your personal and / or internal business purposes and solely in accordance with the Documentation."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://lmstudio.ai",
+        "sourceKind": "docs",
+        "lookedFor": "Si el plan Free pide tarjeta. La página de precios (lmstudio.ai/pricing) muestra el plan Free a 0 $ con modelos locales y los términos (lmstudio.ai/app-terms) hablan de funciones de pago, pero ninguno dice nada de tarjeta para el plan gratuito."
       }
     ]
   },
@@ -10360,7 +10600,7 @@
       "requiresSignup": "no",
       "requiresCreditCard": "no",
       "hasWatermark": "unverified",
-      "commercialUse": "unverified",
+      "commercialUse": "partial",
       "creditReset": "none",
       "verifiedAt": "2026-11-22"
     },
@@ -10401,6 +10641,13 @@
         "kind": "repo",
         "publisher": "huggingface.co",
         "checkedAt": "2026-11-22"
+      },
+      {
+        "url": "https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2_x",
+        "label": "Fuente oficial",
+        "kind": "docs",
+        "publisher": "github.com",
+        "checkedAt": "2026-12-16"
       }
     ],
     "evidence": [
@@ -10430,11 +10677,20 @@
         "scope": "local",
         "quote": "generates HD videos in 10 seconds, with low-res preview after just 3 seconds (on H100)! · Highest quality, requires more VRAM · Faster, less VRAM usage, slight quality reduction compared to 13b. · Ideal for fast generation with light VRAM usage",
         "checkedAt": "2026-11-22"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.commercialUse",
+        "outcome": "stated",
+        "sourceUrl": "https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2_x",
+        "sourceKind": "licence",
+        "quote": "provided however, that Entities with annual revenues of at least $10,000,000 (the \"Commercial Entities\") are required to obtain a paid license for any use (excluding use solely for a Non-Commercial Purpose as set forth in Section 2.2) of LTX-2.x and Derivatives of LTX-2.x"
       }
     ],
     "nextReviewAt": "2027-02-20",
     "lastVerifiedAt": "2026-11-22",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-16",
     "hardwareRequirements": "Referencia del repositorio: GPU H100.",
     "skillLevel": "beginner",
     "licences": {
@@ -10494,7 +10750,7 @@
       "requiresSignup": "yes",
       "requiresCreditCard": "unverified",
       "hasWatermark": "unverified",
-      "commercialUse": "unverified",
+      "commercialUse": "no",
       "creditReset": "none",
       "verifiedAt": "2026-11-20"
     },
@@ -10527,6 +10783,13 @@
         "kind": "pricing",
         "publisher": "lumalabs.ai",
         "checkedAt": "2026-11-20"
+      },
+      {
+        "url": "https://lumalabs.ai/learning-hub/licensing",
+        "label": "Fuente oficial",
+        "kind": "docs",
+        "publisher": "lumalabs.ai",
+        "checkedAt": "2026-12-16"
       }
     ],
     "evidence": [
@@ -10547,12 +10810,30 @@
         "checkedAt": "2026-12-09",
         "quote": "Cost Per Video Generation · Model · Action · Resolution · Audio · Cost · Ray3.2 […] Text-to-Video · Image-to-Video · 360p · - · 20 credits/5 sec […] Video-to-Video · 360p · - · 36 credits/sec […] Modify · 720p · - · 39 credits/sec […] Sync Lipsync 3 · Lip Sync · - · - · 45 credits/sec",
         "scope": "cloud"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://lumalabs.ai/#pricing",
+        "sourceKind": "pricing",
+        "lookedFor": "Si el plan gratuito pide tarjeta. La página de precios (lumalabs.ai/pricing) ya no muestra plan gratuito y la guía de pagos (lumalabs.ai/learning-hub/payments-subscriptions) describe el plan Free y los métodos de pago de Stripe, pero no dice si el plan gratuito pide tarjeta."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.commercialUse",
+        "outcome": "stated",
+        "sourceUrl": "https://lumalabs.ai/learning-hub/licensing",
+        "sourceKind": "licence",
+        "quote": "Content generated under these plans is for personal use only. You do not have commercial usage rights."
       }
     ],
     "auditNotes": "La marca «Dream Machine» ya no encabeza el producto; la web habla de Luma Agents. El slug conserva el nombre por el que se la busca.",
     "nextReviewAt": "2027-01-19",
     "lastVerifiedAt": "2026-11-20",
-    "updatedAt": "2026-11-20",
+    "updatedAt": "2026-12-16",
     "skillLevel": "beginner",
     "licences": {},
     "access": {}
@@ -10908,7 +11189,7 @@
       "requiresSignup": "yes",
       "requiresCreditCard": "yes",
       "hasWatermark": "unverified",
-      "commercialUse": "unverified",
+      "commercialUse": "partial",
       "creditReset": "none",
       "verifiedAt": "2026-11-19"
     },
@@ -10996,7 +11277,7 @@
     "status": "published",
     "detectedAt": "2022-07-12",
     "lastVerifiedAt": "2026-11-19",
-    "updatedAt": "2026-11-19",
+    "updatedAt": "2026-12-16",
     "auditNotes": "El uso comercial está documentado («you own all the images and videos you create»), pero se refiere a los planes de pago: no hay plan gratuito al que atribuirlo, así que commercialUse queda unverified en vez de yes.",
     "startEffort": "signup",
     "capabilities": [
@@ -11029,6 +11310,15 @@
         "checkedAt": "2026-12-12",
         "quote": "Turn your images into captivating 5 second videos using Midjourney! […] It's as simple as giving Midjourney an image to use as the first frame",
         "scope": "cloud"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.commercialUse",
+        "outcome": "stated",
+        "sourceUrl": "https://docs.midjourney.com/hc/en-us/articles/27870375276557-Using-Images-Videos-Commercially",
+        "sourceKind": "docs",
+        "quote": "Feel free to use them however you like, with just a couple of exceptions: […] If you are part of a business grossing more than $1,000,000 USD a year, you need a Pro or Mega Plan to use your images commercially for your company."
       }
     ],
     "licences": {},
@@ -11532,13 +11822,22 @@
         "sourceUrl": "https://mistral.ai/pricing",
         "sourceKind": "pricing",
         "lookedFor": "Si el plan gratuito o la API piden tarjeta. La página de precios no lo dice."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "not_published",
+        "sourceUrl": "https://mistral.ai/pricing",
+        "sourceKind": "pricing",
+        "lookedFor": "Si hace falta cuenta para el uso gratuito. La página de precios (mistral.ai/pricing) dice que existe un plan Free con acceso limitado a Vibe y Mistral Studio y la ficha de Hugging Face explica los pesos y su licencia, pero ninguna dice expresamente si hace falta cuenta."
       }
     ],
     "slug": "mistral-large-4",
     "id": "tool_mistral-large-4",
     "nextReviewAt": "2027-03-08",
     "lastVerifiedAt": "2026-12-08",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-16",
     "auditNotes": "Ficha creada el 8 de diciembre de 2026, aprobada por Juan. Uso comercial «partial»: la licencia lo permite salvo para operar un negocio de modelo como servicio, que necesita licencia comercial aparte. No consta qué modelos incluye el plan gratuito de Vibe, así que el acceso gratuito por chat queda sin confirmar."
   },
   {
@@ -11745,7 +12044,7 @@
       "requiresSignup": "no",
       "requiresCreditCard": "no",
       "hasWatermark": "unverified",
-      "commercialUse": "unverified",
+      "commercialUse": "yes",
       "creditReset": "none",
       "verifiedAt": "2026-11-22",
       "includedCapabilities": [
@@ -11784,6 +12083,13 @@
         "kind": "repo",
         "publisher": "github.com",
         "checkedAt": "2026-11-22"
+      },
+      {
+        "url": "https://www.genmo.ai/blog/mochi-1-a-new-sota-in-open-text-to-video",
+        "label": "Fuente oficial",
+        "kind": "docs",
+        "publisher": "www.genmo.ai",
+        "checkedAt": "2026-12-16"
       }
     ],
     "evidence": [
@@ -11804,11 +12110,20 @@
         "scope": "local",
         "checkedAt": "2026-11-22",
         "lookedFor": "Si lo que se genera en local lleva marca de agua. El README oficial no lo dice."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.commercialUse",
+        "outcome": "stated",
+        "sourceUrl": "https://www.genmo.ai/blog/mochi-1-a-new-sota-in-open-text-to-video",
+        "sourceKind": "docs",
+        "quote": "Licensed under the Apache 2.0 license, a preview of Mochi 1 is freely available for personal and commercial use."
       }
     ],
     "nextReviewAt": "2027-02-20",
     "lastVerifiedAt": "2026-11-22",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-16",
     "skillLevel": "beginner",
     "licences": {
       "code": "Apache-2.0",
@@ -12114,7 +12429,7 @@
     "status": "published",
     "detectedAt": "2023-10-15",
     "lastVerifiedAt": "2026-11-02",
-    "updatedAt": "2026-11-02",
+    "updatedAt": "2026-12-16",
     "startEffort": "install",
     "capabilities": [
       "api",
@@ -12149,6 +12464,15 @@
         "sourceUrl": "https://raw.githubusercontent.com/ollama/ollama/main/LICENSE",
         "sourceKind": "licence",
         "quote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://ollama.com",
+        "sourceKind": "docs",
+        "lookedFor": "Si usar Ollama gratis pide tarjeta. La página de precios presenta el nivel de 0 $ («Pay as you go») con «No subscription» y «Run models locally», y la portada ofrece la descarga, pero ninguna de las dos dice nada de tarjeta."
       }
     ],
     "startEffortReason": "Instalador propio y una sola orden para descargar un modelo.",
@@ -12457,7 +12781,7 @@
         "Sin generación de imágenes: es exclusiva de Pro",
         "Education Pro: 10 $/mes con verificación de estudiante"
       ],
-      "requiresSignup": "unverified",
+      "requiresSignup": "partial",
       "requiresCreditCard": "unverified",
       "hasWatermark": "unverified",
       "commercialUse": "no",
@@ -12544,6 +12868,13 @@
         "kind": "official",
         "publisher": "perplexity.ai",
         "checkedAt": "2026-12-05"
+      },
+      {
+        "url": "https://www.perplexity.ai/help-center/en/articles/10352998-account-management-and-security",
+        "label": "Fuente oficial",
+        "kind": "docs",
+        "publisher": "www.perplexity.ai",
+        "checkedAt": "2026-12-16"
       }
     ],
     "scores": {
@@ -12588,7 +12919,7 @@
     "status": "published",
     "detectedAt": "2023-08-01",
     "lastVerifiedAt": "2026-11-20",
-    "updatedAt": "2026-11-20",
+    "updatedAt": "2026-12-16",
     "auditNotes": "No entra en Imagen. Dos razones, las dos de fuente oficial: el plan gratuito excluye expresamente la generación de imágenes, y cuando la hay no la genera Perplexity sino GPT Image 1, Nano Banana o Seedream 4.5, elegidos en ajustes. Marcarla con text-to-image diría que genera imágenes, igual que decirlo de una plataforma que aloja modelos ajenos. requiresSignup baja de «no» a «unverified»: ninguna página oficial afirma que se pueda buscar sin cuenta. El 5 de diciembre de 2026, la página de términos ya muestra por defecto los que entran en vigor el 1 de enero de 2027, y en ellos no aparece la cláusula «personal, non-commercial use only». Los vigentes (actualizados el 23 de enero de 2026) siguen diciéndola. Se revisa el 2 de enero: si la cláusula ha desaparecido, uso comercial pasa a «sin comprobar» salvo que los nuevos términos lo permitan de forma explícita.",
     "startEffort": "signup",
     "capabilities": [
@@ -12634,6 +12965,15 @@
         "checkedAt": "2026-11-20",
         "quote": "Practically unlimited basic searches · Very limited amount of Pro Searches · Basic file uploads (limited)",
         "basis": "Lista del plan Free (Standard). La generación de imagen y vídeo de Perplexity ejecuta modelos de terceros y no se le atribuye como capacidad propia."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "stated",
+        "sourceUrl": "https://www.perplexity.ai/help-center/en/articles/10352998-account-management-and-security",
+        "sourceKind": "docs",
+        "quote": "Perplexity can be used without signing in […] you will have to sign in if you want to try Pro Search, upload up to three files per day, and save your sessions."
       }
     ],
     "startEffortReason": "El plan gratuito es un plan con historial y cuotas, así que arranca en una cuenta.",
@@ -13258,7 +13598,7 @@
     "status": "published",
     "detectedAt": "2023-09-01",
     "lastVerifiedAt": "2026-11-19",
-    "updatedAt": "2026-11-19",
+    "updatedAt": "2026-12-16",
     "startEffort": "install",
     "capabilities": [
       "api",
@@ -13291,6 +13631,15 @@
         "sourceUrl": "https://raw.githubusercontent.com/pinokiocomputer/pinokio/main/LICENSE",
         "sourceKind": "licence",
         "quote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://pinokio.computer",
+        "sourceKind": "docs",
+        "lookedFor": "Si la descarga o el uso de Pinokio pide tarjeta. pinokio.computer redirige a pinokio.co, que ofrece «Download Pinokio» y enlaces de «Sign in»/«Create account», pero no dice nada de tarjeta ni de precio; docs.pinokio.computer no resuelve (DNS) y el README del repositorio no lo menciona."
       }
     ],
     "startEffortReason": "Instalador de escritorio que se encarga de las dependencias de cada aplicación.",
@@ -13348,7 +13697,7 @@
     "status": "published",
     "detectedAt": "2026-08-12",
     "lastVerifiedAt": "2026-11-22",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-16",
     "slug": "pixelcut",
     "name": "Pixelcut",
     "tagline": "Edición de producto con exportación sin marca de agua en el plan gratuito.",
@@ -13363,7 +13712,7 @@
         "Escalado: limitado, sin cifra publicada",
         "Exporta sin marca de agua"
       ],
-      "requiresSignup": "unverified",
+      "requiresSignup": "partial",
       "requiresCreditCard": "no",
       "hasWatermark": "no",
       "commercialUse": "unverified",
@@ -13473,6 +13822,15 @@
         "sourceUrl": "https://www.pixelcut.ai/pricing",
         "sourceKind": "pricing",
         "lookedFor": "Si el plan gratuito permite uso comercial. La página de precios pone «Commercial license» en Pro y Business y no lo menciona en Free; ni ella ni las condiciones dicen qué vale para el plan gratuito."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "stated",
+        "sourceUrl": "https://www.pixelcut.ai/image-upscaler/unblur-image",
+        "sourceKind": "docs",
+        "quote": "With Pixelcut, you can unblur images for free instantly—no sign-ups, no credit card, and no watermarks."
       }
     ],
     "descriptionLong": "",
@@ -13523,6 +13881,13 @@
         "kind": "official",
         "publisher": "playgroundai.com",
         "checkedAt": "2026-11-22"
+      },
+      {
+        "url": "https://playgroundai.com/llms.txt",
+        "label": "Fuente oficial",
+        "kind": "docs",
+        "publisher": "playgroundai.com",
+        "checkedAt": "2026-12-16"
       }
     ],
     "pros": [],
@@ -13548,7 +13913,7 @@
     "status": "published",
     "detectedAt": "2026-08-12",
     "lastVerifiedAt": "2026-11-22",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-16",
     "slug": "playground-ai",
     "name": "Playground",
     "tagline": "Cinco imágenes cada tres horas en el plan gratuito, con licencia comercial.",
@@ -13564,7 +13929,7 @@
         "Uso comercial: licencia mundial y libre de derechos",
         "Generación más lenta en horas punta y espera al agotar el límite"
       ],
-      "requiresSignup": "unverified",
+      "requiresSignup": "partial",
       "requiresCreditCard": "no",
       "hasWatermark": "unverified",
       "commercialUse": "yes",
@@ -13648,6 +14013,15 @@
         "sourceUrl": "https://playgroundai.com/design/pricing",
         "sourceKind": "pricing",
         "lookedFor": "Si el plan gratuito pone marca de agua. Ni la página de precios ni las condiciones la mencionan."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "stated",
+        "sourceUrl": "https://playgroundai.com/llms.txt",
+        "sourceKind": "docs",
+        "quote": "All listed image tools are free and work without an account."
       }
     ],
     "descriptionLong": "",
@@ -13989,7 +14363,7 @@
     "status": "published",
     "detectedAt": "2026-08-12",
     "lastVerifiedAt": "2026-11-22",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-16",
     "slug": "recraft",
     "name": "Recraft",
     "tagline": "Generación vectorial y de marca. Lo gratuito no se puede usar comercialmente.",
@@ -14008,7 +14382,7 @@
         "Visibles públicamente en la galería",
         "Plan de pago más barato: Basic, 10 $/mes en anual (1.000 créditos al mes)"
       ],
-      "requiresSignup": "unverified",
+      "requiresSignup": "yes",
       "requiresCreditCard": "no",
       "hasWatermark": "unverified",
       "commercialUse": "no",
@@ -14083,6 +14457,15 @@
         "sourceUrl": "https://www.recraft.ai/pricing",
         "sourceKind": "pricing",
         "quote": "Free · For exploring AI features at a basic level. Personal use only. · $0 · Limited free credits · What's included: · 3 generations per style per day · 3 image uploads daily · Up to 2 images per generation · Basic editing tools · Style Library and custom style creation · All images are public · No commercial use · No parallel generation · Recraft models only"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "stated",
+        "sourceUrl": "https://www.recraft.ai/pricing",
+        "sourceKind": "pricing",
+        "quote": "Log in to generate"
       }
     ],
     "descriptionLong": "",
@@ -14223,7 +14606,7 @@
     "status": "published",
     "detectedAt": "2023-04-01",
     "lastVerifiedAt": "2026-11-22",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-16",
     "auditNotes": "«Trial» y no «credits»: no hay una cantidad de créditos ni una frecuencia de renovación, sino un acceso gratuito que termina. La página de precios no menciona plan gratuito alguno; la que lo menciona es la de facturación.",
     "startEffort": "signup",
     "capabilities": [
@@ -14620,6 +15003,13 @@
         "kind": "repo",
         "publisher": "github.com/vladmandic",
         "checkedAt": "2026-11-22"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/vladmandic/sdnext/master/LICENSE.txt",
+        "label": "Fuente oficial",
+        "kind": "docs",
+        "publisher": "raw.githubusercontent.com",
+        "checkedAt": "2026-12-16"
       }
     ],
     "pros": [],
@@ -14638,7 +15028,7 @@
     "status": "published",
     "detectedAt": "2026-08-12",
     "lastVerifiedAt": "2026-11-22",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-16",
     "slug": "sdnext",
     "name": "SD.Next",
     "tagline": "Interfaz local avanzada, Apache 2.0, con desarrollo muy activo.",
@@ -14721,6 +15111,15 @@
         "scope": "local",
         "checkedAt": "2026-11-22",
         "lookedFor": "Si lo que se genera en local lleva marca de agua. El README oficial no lo dice."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.commercialUse",
+        "outcome": "not_published",
+        "sourceUrl": "https://raw.githubusercontent.com/vladmandic/sdnext/master/LICENSE.txt",
+        "sourceKind": "licence",
+        "lookedFor": "Si se puede usar con fines comerciales. La licencia es Apache-2.0, que concede reproducir, modificar y distribuir pero no menciona el uso comercial con esas palabras, y el proyecto no lo dice en otro sitio."
       }
     ],
     "descriptionLong": "",
@@ -14915,7 +15314,7 @@
     "status": "published",
     "detectedAt": "2024-01-15",
     "lastVerifiedAt": "2026-11-02",
-    "updatedAt": "2026-10-23",
+    "updatedAt": "2026-12-16",
     "startEffort": "technical",
     "capabilities": [
       "text-to-image",
@@ -14961,6 +15360,15 @@
         "sourceUrl": "https://raw.githubusercontent.com/AUTOMATIC1111/stable-diffusion-webui/master/LICENSE.txt",
         "sourceKind": "licence",
         "quote": "You may charge any price or no price for each copy that you convey, and you may offer support or warranty protection for a fee."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+        "sourceKind": "repo",
+        "lookedFor": "Si descargar o usar Stable Diffusion WebUI pide tarjeta. El README y la wiki del repositorio explican la instalación local, pero no dicen nada de pago ni de tarjeta."
       }
     ],
     "startEffortReason": "Exige entorno de Python, descarga de modelos y GPU.",
@@ -15103,12 +15511,21 @@
         "sourceUrl": "https://raw.githubusercontent.com/stanford-oval/storm/main/LICENSE",
         "sourceKind": "licence",
         "quote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "not_published",
+        "sourceUrl": "https://github.com/stanford-oval/storm",
+        "sourceKind": "repo",
+        "lookedFor": "Si usar STORM pide cuenta. El README enlaza la vista previa de investigación (storm.genie.stanford.edu) y explica la instalación con «pip install knowledge-storm» y claves API de terceros (OpenAI, You.com, Bing), pero no dice si la demo o la biblioteca piden cuenta. La propia demo solo muestra «I agree to the terms of service.» sin mencionar registro."
       }
     ],
     "auditNotes": "La licencia MIT es la del código; el README menciona CC BY-SA aparte por el contenido de Wikipedia que usa su conjunto de datos. `requiresSignup` se queda sin afirmar: no comprobé si la vista previa pide cuenta.",
     "nextReviewAt": "2027-02-20",
     "lastVerifiedAt": "2026-11-22",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-16",
     "access": {}
   },
   {
@@ -15730,6 +16147,13 @@
         "kind": "repo",
         "publisher": "github.com",
         "checkedAt": "2026-11-22"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Wan-Video/Wan2.2/main/LICENSE.txt",
+        "label": "Fuente oficial",
+        "kind": "docs",
+        "publisher": "raw.githubusercontent.com",
+        "checkedAt": "2026-12-16"
       }
     ],
     "evidence": [
@@ -15759,12 +16183,21 @@
         "scope": "local",
         "checkedAt": "2026-11-22",
         "lookedFor": "Si lo que se genera en local lleva marca de agua. El README oficial no lo dice."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.commercialUse",
+        "outcome": "not_published",
+        "sourceUrl": "https://raw.githubusercontent.com/Wan-Video/Wan2.2/main/LICENSE.txt",
+        "sourceKind": "licence",
+        "lookedFor": "Si se puede usar con fines comerciales. La licencia es Apache-2.0, que concede reproducir, modificar y distribuir pero no menciona el uso comercial con esas palabras, y el proyecto no lo dice en otro sitio."
       }
     ],
     "auditNotes": "«Speech-to-Video» y «Animate» no tienen capacidad equivalente en la taxonomía; quedan descritas en el texto en lugar de forzarse dentro de una etiqueta que significaría otra cosa.",
     "nextReviewAt": "2027-02-20",
     "lastVerifiedAt": "2026-11-22",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-16",
     "skillLevel": "beginner",
     "licences": {
       "code": "Apache-2.0",
@@ -15898,11 +16331,29 @@
         "checkedAt": "2026-11-22",
         "quote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
         "basis": "El README oficial asigna esa licencia a los pesos: «Whisper’s code and model weights are released under the MIT License»."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "not_published",
+        "sourceUrl": "https://github.com/openai/whisper",
+        "sourceKind": "repo",
+        "lookedFor": "Si usar Whisper pide cuenta. El README explica la instalación local con «pip install -U openai-whisper» y la licencia MIT, pero no dice expresamente si hace falta cuenta."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://github.com/openai/whisper",
+        "sourceKind": "repo",
+        "lookedFor": "Si usar Whisper pide tarjeta. El README no menciona pago ni tarjeta; solo la instalación local y la licencia MIT."
       }
     ],
     "nextReviewAt": "2027-02-20",
     "lastVerifiedAt": "2026-11-22",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-16",
     "licences": {
       "code": "MIT",
       "weights": "MIT"
@@ -16263,13 +16714,31 @@
         "checkedAt": "2026-09-21",
         "quote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
         "basis": "La ficha oficial del modelo remite a ese fichero: «This repository and the model weights are licensed under the MIT License». Habla de los pesos: la API de DeepSeek tiene sus propias condiciones y no se han leído."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "not_published",
+        "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing/",
+        "sourceKind": "pricing",
+        "lookedFor": "Si descargar los pesos abiertos pide cuenta. La ficha de Hugging Face (MIT) no dice nada de registro y la página de precios de la API (https://api-docs.deepseek.com/quick_start/pricing/) solo habla de recargas de saldo."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing/",
+        "sourceKind": "pricing",
+        "lookedFor": "Si la descarga de los pesos o el uso de la API piden tarjeta. La ficha de Hugging Face no menciona pagos y la página de precios de la API solo dice que el coste se descuenta del saldo recargado o concedido, sin hablar de tarjeta ni de métodos de pago."
       }
     ],
     "slug": "deepseek-v4-1-flash",
     "id": "tool_deepseek-v4-1-flash",
     "nextReviewAt": "2026-12-20",
     "lastVerifiedAt": "2026-09-21",
-    "updatedAt": "2026-09-21"
+    "updatedAt": "2026-12-16"
   },
   {
     "secondaryCategories": [],
@@ -16525,7 +16994,7 @@
     "descriptionShort": "Editor de diseño en el navegador con plantillas, fotos y un generador de imágenes a partir de texto integrado. El plan Free cuesta 0 € y trae una cuota limitada de IA para probar sus herramientas.",
     "verdict": "Su condición de uso es de las más claras del sector: lo que generes se puede usar para cualquier fin, también comercial, siempre que respetes sus términos. Lo que ya no dice es cuánta IA trae el plan gratuito ni cada cuánto se renueva: hasta finales de octubre publicaba «hasta 20» al mes.",
     "freePlan": {
-      "requiresSignup": "unverified",
+      "requiresSignup": "yes",
       "requiresCreditCard": "unverified",
       "hasWatermark": "unverified",
       "commercialUse": "yes",
@@ -16650,12 +17119,21 @@
         "sourceUrl": "https://www.canva.com/es_es/precios/",
         "sourceKind": "pricing",
         "quote": "[Tabla «Comparar las funciones»: Gratis · Pro · Business · Enterprise] Quitafondos para fotos (también a gran escala) · Eliminación de fondos de las imágenes, de una en una o en lote — No incluido · Incluido · Incluido · Incluido"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "stated",
+        "sourceUrl": "https://www.canva.com/ai-image-generator/",
+        "sourceKind": "docs",
+        "quote": "Click the \"Generate AI image\" button to start using the AI image generator. Log in or sign up when prompted."
       }
     ],
     "id": "tool_canva",
     "nextReviewAt": "2026-12-23",
     "lastVerifiedAt": "2026-12-05",
-    "updatedAt": "2026-11-02",
+    "updatedAt": "2026-12-16",
     "auditNotes": "Cambio del 5 de diciembre de 2026, aprobado por Juan: la renovación pasa de «mensual» a «sin comprobar», porque la página de precios ya no atribuye un periodo a la cuota del plan gratuito. Revisada el 9 de diciembre de 2026: la lista del plan gratuito ya no menciona los 5 GB de almacenamiento, así que la ficha deja de darlos. Revisada el 12 de diciembre de 2026: la página de precios vuelve a dar «5GB of cloud storage» en el plan gratuito, y la ficha lo recupera."
   },
   {
@@ -16899,7 +17377,7 @@
     "descriptionShort": "Modelo de texto a imagen de Black Forest Labs, de 12.000 millones de parámetros, que genera en sólo uno a cuatro pasos. Los pesos se descargan de Hugging Face con licencia Apache 2.0 y funcionan en ComfyUI y Diffusers.",
     "verdict": "La versión rápida y abierta de FLUX, y su ficha oficial dice sin rodeos que sirve para uso personal, científico y comercial. Lo que cuesta es el equipo: son 12.000 millones de parámetros y hace falta una GPU con memoria de sobra, o un servicio que lo ejecute por ti.",
     "freePlan": {
-      "requiresSignup": "unverified",
+      "requiresSignup": "yes",
       "requiresCreditCard": "unverified",
       "hasWatermark": "unverified",
       "commercialUse": "yes",
@@ -16962,12 +17440,30 @@
         "scope": "weights",
         "checkedAt": "2026-09-24",
         "quote": "FLUX.1 [schnell] is a 12 billion parameter rectified flow transformer capable of generating images from text descriptions. … can generate high-quality images in only 1 to 4 steps."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "stated",
+        "sourceUrl": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+        "sourceKind": "repo",
+        "quote": "You need to agree to share your Hugging Face information to access this model […] Log in or Sign Up to review the conditions and access this model content."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+        "sourceKind": "repo",
+        "lookedFor": "Si descargar los pesos pide tarjeta. El repositorio oficial en Hugging Face pide aceptar compartir los datos de la cuenta, pero ni la ficha del modelo ni el aviso de acceso dicen nada de tarjeta o pago."
       }
     ],
     "id": "tool_flux-1-schnell",
     "nextReviewAt": "2026-12-23",
     "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-09-24"
+    "updatedAt": "2026-12-16"
   },
   {
     "secondaryCategories": [],
@@ -17109,12 +17605,30 @@
         "scope": "weights",
         "checkedAt": "2026-09-24",
         "quote": "Native Transparency, Unified Creation and Editing — Generate regular or transparent (RGBA) images from text, edit transparent layers, and extract subjects from photographs—all in one model."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "not_published",
+        "sourceUrl": "https://huggingface.co/Qwen/Qwen-Image-2.1",
+        "sourceKind": "repo",
+        "lookedFor": "Si descargar los pesos de Qwen-Image-2.1 pide cuenta de Hugging Face. La ficha del modelo no dice nada de registro ni de acceso restringido; solo indica «This model is licensed under the Qwen Research License Agreement.»."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://huggingface.co/Qwen/Qwen-Image-2.1",
+        "sourceKind": "repo",
+        "lookedFor": "Si descargar o usar Qwen-Image-2.1 pide tarjeta. La ficha de Hugging Face y el LICENSE del repositorio de GitHub no dicen nada de pago ni de tarjeta."
       }
     ],
     "id": "tool_qwen-image-2-1",
     "nextReviewAt": "2026-12-23",
     "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-09-24"
+    "updatedAt": "2026-12-16"
   },
   {
     "secondaryCategories": [
@@ -17668,7 +18182,7 @@
     "slug": "otter",
     "name": "Otter.ai",
     "kind": "app",
-    "verification": "partially_verified",
+    "verification": "verified",
     "categorySlug": "voz",
     "officialUrl": "https://otter.ai/",
     "pricingUrl": "https://otter.ai/pricing",
@@ -17684,12 +18198,12 @@
     "descriptionShort": "Asistente que graba y transcribe reuniones y conversaciones, y resume lo dicho. Tiene un plan Basic gratuito para siempre, en la web y en las apps de iOS y Android.",
     "verdict": "Publica la cantidad y la frecuencia: 300 minutos al mes, sin acumular. El límite que más se nota es otro, 30 minutos por conversación, que corta cualquier reunión larga a la mitad.",
     "freePlan": {
-      "requiresSignup": "unverified",
+      "requiresSignup": "yes",
       "requiresCreditCard": "no",
       "hasWatermark": "unverified",
       "commercialUse": "no",
       "creditReset": "monthly",
-      "verifiedAt": "2026-10-11",
+      "verifiedAt": "2026-12-16",
       "summary": "Plan Basic gratuito para siempre: 300 minutos de transcripción al mes, sin acumular, hasta 30 minutos por conversación y 300 minutos de archivos importados. Apps de iOS y Android incluidas. Pro cuesta 8,33 $ por usuario al mes en anual.",
       "limits": [
         "300 minutos de transcripción al mes, sin acumular",
@@ -17751,7 +18265,7 @@
     ],
     "evidence": [
       {
-        "checkedAt": "2026-10-11",
+        "checkedAt": "2026-12-16",
         "scope": "product",
         "field": "freePlan.limits",
         "outcome": "stated",
@@ -17765,11 +18279,11 @@
         "sourceUrl": "https://otter.ai/pricing",
         "sourceKind": "pricing",
         "scope": "product",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-16",
         "quote": "Meeting & recording transcription monthly limit (no rollover)"
       },
       {
-        "checkedAt": "2026-10-25",
+        "checkedAt": "2026-12-16",
         "scope": "product",
         "field": "freePlan.requiresCreditCard",
         "outcome": "stated",
@@ -17785,12 +18299,22 @@
         "sourceUrl": "https://otter.ai/terms-of-service",
         "sourceKind": "terms",
         "quote": "BY USING THE SERVICE YOU AGREE NOT TO: […] c. use the Service in connection with any direct or indirect commercial purposes, including in connection with any paid transcription workflow or as a value-added component of a commercial product or service;"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "stated",
+        "sourceUrl": "https://otter.ai/mp3-to-text",
+        "sourceKind": "docs",
+        "quote": "Go to otter.ai and log in or create a free account."
       }
     ],
     "id": "tool_otter",
-    "nextReviewAt": "2026-12-23",
-    "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-09-24"
+    "nextReviewAt": "2027-03-16",
+    "lastVerifiedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "auditNotes": "El 2026-12-16 se confirmó que hay que registrarse y se releyeron los precios: con los tres hechos críticos confirmados, la ficha pasa a verificada."
   },
   {
     "secondaryCategories": [],
@@ -17988,7 +18512,7 @@
     "descriptionShort": "Separa una canción en pistas —voz, batería, bajo, instrumentos— y limpia audio. Su plan Starter es gratuito y no pide tarjeta, con 10 minutos de proceso.",
     "verdict": "Sirve exactamente para lo que dice su propia página: comprobar la calidad antes de pagar. Diez minutos dan para un par de canciones, y no dice si se renuevan.",
     "freePlan": {
-      "requiresSignup": "unverified",
+      "requiresSignup": "yes",
       "requiresCreditCard": "no",
       "hasWatermark": "unverified",
       "commercialUse": "unverified",
@@ -18028,6 +18552,13 @@
         "kind": "docs",
         "publisher": "lalal.ai",
         "checkedAt": "2026-10-23"
+      },
+      {
+        "url": "https://www.lalal.ai/desktop-app/",
+        "label": "Fuente oficial",
+        "kind": "docs",
+        "publisher": "www.lalal.ai",
+        "checkedAt": "2026-12-16"
       }
     ],
     "evidence": [
@@ -18057,12 +18588,21 @@
         "sourceUrl": "https://www.lalal.ai/terms-of-service/",
         "sourceKind": "terms",
         "lookedFor": "Si se puede usar comercialmente el audio procesado o generado. Los términos piden no quitar las marcas que llevan los resultados generados, pero no dicen si pueden usarse con fines comerciales."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "stated",
+        "sourceUrl": "https://www.lalal.ai/desktop-app/",
+        "sourceKind": "docs",
+        "quote": "You need a LALAL.AI account to process files. The free Starter plan lets you upload files and preview results, but downloading the full output requires a paid Lite or Pro subscription."
       }
     ],
     "id": "tool_lalal-ai",
     "nextReviewAt": "2026-12-23",
     "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-10-23"
+    "updatedAt": "2026-12-16"
   },
   {
     "secondaryCategories": [],
@@ -18398,7 +18938,7 @@
     "descriptionShort": "Editor de código de código abierto, muy rápido y con colaboración en directo. El plan Personal es gratuito para siempre y da uso ilimitado de la IA con tus propias claves o con agentes externos como Claude Agent o Codex CLI. Las predicciones de edición y los modelos alojados por Zed son de Pro.",
     "verdict": "Sigue siendo una forma honesta de ofrecer IA en un editor: con tus propias claves no hay tope. Lo que se ha ido del plan gratuito es el cupo de predicciones de edición, que ahora es de Pro. Y si no quieres IA, se desactiva entera y sigue siendo un editor rapidísimo.",
     "freePlan": {
-      "requiresSignup": "unverified",
+      "requiresSignup": "no",
       "requiresCreditCard": "unverified",
       "hasWatermark": "unverified",
       "commercialUse": "no",
@@ -18453,6 +18993,13 @@
         "kind": "repo",
         "publisher": "github.com",
         "checkedAt": "2026-09-24"
+      },
+      {
+        "url": "https://zed.dev/docs/authentication",
+        "label": "Fuente oficial",
+        "kind": "docs",
+        "publisher": "zed.dev",
+        "checkedAt": "2026-12-16"
       }
     ],
     "evidence": [
@@ -18491,12 +19038,21 @@
         "sourceUrl": "https://zed.dev/terms",
         "sourceKind": "terms",
         "quote": "Customer may access and use each Product Customer uses only for Customer's internal business purposes or for individuals, for personal non-commercial purposes"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "stated",
+        "sourceUrl": "https://zed.dev/docs/authentication",
+        "sourceKind": "docs",
+        "quote": "Signing in to Zed is not required. You can use most features you'd expect in a code editor without ever doing so."
       }
     ],
     "id": "tool_zed",
     "nextReviewAt": "2026-12-23",
     "lastVerifiedAt": "2026-10-17",
-    "updatedAt": "2026-10-17"
+    "updatedAt": "2026-12-16"
   },
   {
     "secondaryCategories": [],
@@ -18544,7 +19100,7 @@
     "descriptionShort": "Editor de código con agente de IA integrado. Tiene un plan Free a 0 $ que sólo permite el modo automático, con un uso básico mensual limitado que no cuantifica.",
     "verdict": "Hay plan gratuito de verdad, pero su tabla sólo dice «uso limitado» donde los de pago dicen cuánto: no se puede saber si llega para un día de trabajo sin probarlo.",
     "freePlan": {
-      "requiresSignup": "unverified",
+      "requiresSignup": "yes",
       "requiresCreditCard": "unverified",
       "hasWatermark": "unverified",
       "commercialUse": "unverified",
@@ -18592,6 +19148,13 @@
         "kind": "pricing",
         "publisher": "trae.ai",
         "checkedAt": "2026-09-24"
+      },
+      {
+        "url": "https://docs.trae.ai/ide/set-up-trae?_lang=en",
+        "label": "Fuente oficial",
+        "kind": "docs",
+        "publisher": "docs.trae.ai",
+        "checkedAt": "2026-12-16"
       }
     ],
     "evidence": [
@@ -18630,12 +19193,21 @@
         "sourceUrl": "https://www.trae.ai/terms-of-service",
         "sourceKind": "terms",
         "lookedFor": "Si el plan gratuito permite uso comercial de lo generado. Las condiciones no hablan de uso comercial."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "stated",
+        "sourceUrl": "https://docs.trae.ai/ide/set-up-trae?_lang=en",
+        "sourceKind": "docs",
+        "quote": "Log in to TRAE using your account."
       }
     ],
     "id": "tool_trae",
     "nextReviewAt": "2026-12-23",
     "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-09-24"
+    "updatedAt": "2026-12-16"
   },
   {
     "secondaryCategories": [
@@ -18786,12 +19358,30 @@
         "scope": "local",
         "checkedAt": "2026-09-24",
         "quote": "MIT License"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "not_published",
+        "sourceUrl": "https://kilo.ai/pricing",
+        "sourceKind": "pricing",
+        "lookedFor": "Si hace falta cuenta de Kilo para usar la extensión gratis. La documentación de autenticación dice que al instalarla te pedirá iniciar sesión o crear una cuenta gratuita y que puedes usar tu propia clave de otro proveedor; la página kilo.ai/open dice que se puede descargar sin cuenta. Ninguna página aclara si con clave propia o modelos locales se puede trabajar sin cuenta de Kilo."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://kilo.ai/pricing",
+        "sourceKind": "pricing",
+        "lookedFor": "Si el plan Free pide tarjeta. La página de precios (kilo.ai/pricing) dice que el plan Free no necesita crédito alojado («No hosted credit required») y que puedes usar modelos gratuitos, locales o tu propia clave, pero no dice si se pide tarjeta."
       }
     ],
     "id": "tool_kilo-code",
     "nextReviewAt": "2026-12-23",
     "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-09-24"
+    "updatedAt": "2026-12-16"
   },
   {
     "secondaryCategories": [
@@ -18839,7 +19429,7 @@
     "descriptionShort": "Agente de programación de Google que trabaja por su cuenta sobre un repositorio de GitHub y entrega los cambios como pull request. El plan de entrada da 15 tareas al día.",
     "verdict": "Cantidad y frecuencia publicadas, que para un agente es raro: quince tareas diarias, tres en paralelo. El plan de entrada usa Gemini 2.5 Pro; los modelos más nuevos quedan para los de pago.",
     "freePlan": {
-      "requiresSignup": "unverified",
+      "requiresSignup": "yes",
       "requiresCreditCard": "unverified",
       "hasWatermark": "unverified",
       "commercialUse": "unverified",
@@ -18899,6 +19489,13 @@
         "kind": "official",
         "publisher": "jules.google",
         "checkedAt": "2026-09-24"
+      },
+      {
+        "url": "https://jules.google/docs",
+        "label": "Fuente oficial",
+        "kind": "docs",
+        "publisher": "jules.google",
+        "checkedAt": "2026-12-16"
       }
     ],
     "evidence": [
@@ -18946,12 +19543,21 @@
         "sourceUrl": "https://policies.google.com/terms",
         "sourceKind": "terms",
         "lookedFor": "Si el plan gratuito permite usar comercialmente el código generado. Las condiciones de Google sólo dicen «Google won’t claim ownership over that content»; la documentación y las preguntas frecuentes de Jules no hablan de uso comercial."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "stated",
+        "sourceUrl": "https://jules.google/docs",
+        "sourceKind": "docs",
+        "quote": "Sign in with your Google account."
       }
     ],
     "id": "tool_jules",
     "nextReviewAt": "2026-12-23",
     "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-09-24"
+    "updatedAt": "2026-12-16"
   },
   {
     "secondaryCategories": [],
@@ -19085,12 +19691,21 @@
         "scope": "local",
         "checkedAt": "2026-12-08",
         "quote": "The open-source browser agent. Give it a task and the model does it in a real browser by writing Python […] The Python library is free and MIT-licensed. Model inference and hosted browsers are separate"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://browser-use.com/",
+        "sourceKind": "docs",
+        "lookedFor": "Si usar la biblioteca gratuita o registrarse en Browser Use Cloud pide tarjeta. El README del repositorio y la página de precios (https://browser-use.com/pricing) explican el pago por uso y los 1 $ de crédito para nuevas altas, pero no dicen nada de tarjeta."
       }
     ],
     "id": "tool_browser-use",
     "nextReviewAt": "2026-12-23",
     "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-09-24"
+    "updatedAt": "2026-12-16"
   },
   {
     "secondaryCategories": [],
@@ -19225,12 +19840,30 @@
         "scope": "local",
         "checkedAt": "2026-09-24",
         "quote": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "not_published",
+        "sourceUrl": "https://www.langflow.org/",
+        "sourceKind": "docs",
+        "lookedFor": "Si hace falta crear una cuenta para usar Langflow gratis. El README oficial explica que se instala con uv pip y que, en las versiones oficiales, hay que fijar LANGFLOW_SUPERUSER_PASSWORD e iniciar sesión con el usuario local «langflow»; langflow.org dice «Deploy yourself or sign up for a free cloud account». Nadie dice expresamente que la versión autoalojada no pida cuenta con el fabricante."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://www.langflow.org/",
+        "sourceKind": "docs",
+        "lookedFor": "Si la versión gratuita pide tarjeta. El README de GitHub y langflow.org (instalación local, Desktop y nube gratuita) no dicen nada de tarjeta."
       }
     ],
     "id": "tool_langflow",
     "nextReviewAt": "2026-12-23",
     "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-09-24"
+    "updatedAt": "2026-12-16"
   },
   {
     "secondaryCategories": [],
@@ -19459,6 +20092,13 @@
         "kind": "repo",
         "publisher": "github.com",
         "checkedAt": "2026-09-24"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/huggingface/smolagents/main/LICENSE",
+        "label": "Fuente oficial",
+        "kind": "docs",
+        "publisher": "raw.githubusercontent.com",
+        "checkedAt": "2026-12-16"
       }
     ],
     "evidence": [
@@ -19479,12 +20119,39 @@
         "scope": "local",
         "checkedAt": "2026-09-24",
         "quote": "smolagents is a library that enables you to run powerful agents in a few lines of code."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "not_published",
+        "sourceUrl": "https://github.com/huggingface/smolagents",
+        "sourceKind": "repo",
+        "lookedFor": "Si usar smolagents pide cuenta (de Hugging Face u otra). El README explica la instalación con pip y que el modelo puede ser «a local `transformers` or `ollama` model», pero no dice expresamente si hace falta cuenta o token."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://github.com/huggingface/smolagents",
+        "sourceKind": "repo",
+        "lookedFor": "Si usar smolagents pide tarjeta. El README no menciona tarjeta ni pago; solo claves API de proveedores externos en los ejemplos."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.commercialUse",
+        "outcome": "not_published",
+        "sourceUrl": "https://raw.githubusercontent.com/huggingface/smolagents/main/LICENSE",
+        "sourceKind": "licence",
+        "lookedFor": "Si se puede usar con fines comerciales. La licencia es Apache-2.0, que concede reproducir, modificar y distribuir pero no menciona el uso comercial con esas palabras, y el proyecto no lo dice en otro sitio."
       }
     ],
     "id": "tool_smolagents",
     "nextReviewAt": "2026-12-23",
     "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-09-24"
+    "updatedAt": "2026-12-16"
   },
   {
     "secondaryCategories": [],
@@ -19535,7 +20202,7 @@
     "descriptionShort": "Plataforma de código abierto para crear agentes con estado y memoria, que recuerdan y mejoran con el tiempo. Tiene SDK para aplicaciones TypeScript. Licencia Apache 2.0.",
     "verdict": "Resuelve lo que casi todos los agentes olvidan, literalmente: la memoria entre sesiones. Es infraestructura para desarrolladores, no una app.",
     "freePlan": {
-      "requiresSignup": "unverified",
+      "requiresSignup": "no",
       "requiresCreditCard": "unverified",
       "hasWatermark": "unverified",
       "commercialUse": "unverified",
@@ -19582,6 +20249,20 @@
         "kind": "repo",
         "publisher": "github.com",
         "checkedAt": "2026-09-24"
+      },
+      {
+        "url": "https://github.com/letta-ai/letta-code",
+        "label": "Fuente oficial",
+        "kind": "repo",
+        "publisher": "github.com",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://github.com/letta-ai/letta/blob/main/LICENSE",
+        "label": "Fuente oficial",
+        "kind": "docs",
+        "publisher": "github.com",
+        "checkedAt": "2026-12-16"
       }
     ],
     "evidence": [
@@ -19602,12 +20283,39 @@
         "scope": "local",
         "checkedAt": "2026-09-24",
         "quote": "Build stateful agents with memory that can learn and improve over time."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "stated",
+        "sourceUrl": "https://github.com/letta-ai/letta-code",
+        "sourceKind": "repo",
+        "quote": "On first launch, choose to sign in with Letta or proceed locally; your choice is saved for future runs."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://www.letta.com/",
+        "sourceKind": "docs",
+        "lookedFor": "Si el plan gratuito pide tarjeta. La página de precios (letta.com/pricing) dice que se puede empezar gratis con claves propias y que el plan Free no incluye uso de modelos, pero no dice si pide tarjeta; el README tampoco."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.commercialUse",
+        "outcome": "not_published",
+        "sourceUrl": "https://github.com/letta-ai/letta/blob/main/LICENSE",
+        "sourceKind": "licence",
+        "lookedFor": "Si se puede usar con fines comerciales. La licencia es Apache-2.0, que concede reproducir, modificar y distribuir pero no menciona el uso comercial con esas palabras, y el proyecto no lo dice en otro sitio."
       }
     ],
     "id": "tool_letta",
     "nextReviewAt": "2026-12-23",
     "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-09-24"
+    "updatedAt": "2026-12-16"
   },
   {
     "secondaryCategories": [],
@@ -19767,12 +20475,30 @@
         "scope": "weights",
         "checkedAt": "2026-09-24",
         "quote": "Welcome to the gpt-oss series, OpenAI’s open-weight models designed for powerful reasoning, agentic tasks, and versatile developer use cases."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "not_published",
+        "sourceUrl": "https://huggingface.co/openai/gpt-oss-120b",
+        "sourceKind": "repo",
+        "lookedFor": "Si hace falta cuenta para descargar los pesos. La ficha oficial de Hugging Face (gpt-oss-120b y gpt-oss-20b) explica cómo descargarlos con huggingface-cli, vLLM, Ollama o LM Studio, pero no dice si hace falta cuenta."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://huggingface.co/openai/gpt-oss-120b",
+        "sourceKind": "repo",
+        "lookedFor": "Si la descarga pide tarjeta. La ficha oficial de Hugging Face ofrece los pesos con licencia Apache 2.0 e instrucciones de descarga, pero no dice nada de tarjeta."
       }
     ],
     "id": "tool_gpt-oss",
     "nextReviewAt": "2026-12-23",
     "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-09-24"
+    "updatedAt": "2026-12-16"
   },
   {
     "skillLevel": "beginner",
@@ -19816,7 +20542,7 @@
     "id": "tool_claude-fable",
     "nextReviewAt": "2027-01-20",
     "lastVerifiedAt": "2026-12-12",
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-16",
     "kind": "model",
     "categorySlug": "modelos",
     "name": "Claude Fable 5.2",
@@ -19955,6 +20681,24 @@
         "sourceUrl": "https://www.anthropic.com/legal/commercial-terms",
         "sourceKind": "terms",
         "lookedFor": "Si se puede usar comercialmente lo que genera la API. Los términos comerciales dicen que el cliente «owns its Outputs» y que Anthropic le cede sus derechos sobre ellos, pero no hablan de uso comercial; los créditos se rigen por unos «Supplemental Credits Terms» aparte."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "not_published",
+        "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+        "sourceKind": "pricing",
+        "lookedFor": "Si el uso gratuito de Claude Fable 5.2 pide cuenta. El anuncio (https://www.anthropic.com/claude-fable-and-mythos-5-2) solo menciona planes de pago y la Claude Platform; https://claude.com/pricing no dice que el plan Free incluya Fable ni dice expresamente que el plan Free requiera cuenta."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+        "sourceKind": "pricing",
+        "lookedFor": "Si el uso gratuito de Claude Fable 5.2 pide tarjeta. https://claude.com/pricing marca «Credit card» como «n/a» en el plan Free sin más texto, y la documentación de precios de la API dice que no hay nivel gratuito y que se compran créditos (mínimo 5 USD) con tarjeta."
       }
     ],
     "auditNotes": "Cambio del 5 de diciembre de 2026, aprobado por Juan: de «prueba temporal» a «sólo de pago», porque las cuentas nuevas de la API ya no reciben créditos gratis. Lo que diga la ficha sobre el plan gratuito de claude.ai no cambia. Revisada el 12 de diciembre de 2026: la ficha pasa de Fable 5.1 a 5.2 (lanzada el 9 de noviembre). El vigilante no lo vio porque las páginas oficiales siguen listando la 5.1 entre los modelos antiguos."
@@ -20164,7 +20908,7 @@
     "id": "tool_gemini-4-carbon",
     "nextReviewAt": "2027-01-05",
     "lastVerifiedAt": "2026-12-05",
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-16",
     "kind": "model",
     "categorySlug": "modelos",
     "name": "Gemini 4 Carbon",
@@ -20272,6 +21016,33 @@
         "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
         "sourceKind": "pricing",
         "quote": "Gemini 4 Carbon is not available on the Free tier. · [Tabla, nivel de pago] Input price\tNot available\t$4.00 · Output price (including thinking tokens)\tNot available\t$20.00 · Context caching price\tNot available\t$0.20"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "not_published",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+        "sourceKind": "pricing",
+        "lookedFor": "Si el uso gratuito de Gemini 4 Carbon pide cuenta. La página de precios de la API dice que Carbon no está en el nivel gratuito y la página de suscripciones (https://gemini.google/subscriptions/) solo incluye Gemini 4 Hydrogen en el plan gratis; Carbon aparece únicamente en Google AI Pro y Ultra."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+        "sourceKind": "pricing",
+        "lookedFor": "Si el uso gratuito de Gemini 4 Carbon pide tarjeta. No hay uso gratuito: la página de precios de la API marca Carbon como «Not available» en el nivel gratuito, y los términos solo dicen que el acceso de pago exige un proyecto de Cloud con facturación activa."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.commercialUse",
+        "outcome": "not_published",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+        "sourceKind": "pricing",
+        "lookedFor": "Si el uso gratuito de Gemini 4 Carbon permite uso comercial. Carbon no está en el nivel gratuito de la API ni en el plan gratis de la app Gemini, así que no existe uso gratuito al que aplicarlo."
       }
     ],
     "auditNotes": "Ficha creada el 5 de diciembre de 2026, aprobada por Juan, al anunciarse la retirada de Gemini 4 Argon en su favor. El acceso desde la app se apoya en la página de planes de España, que pone «Incluye Gemini 4 Carbon» sobre Google AI Ultra; en AI Pro sólo aparece en el Modo IA de la Búsqueda, y la ficha no lo da como incluido en la app."
@@ -20853,12 +21624,21 @@
         "sourceUrl": "https://opencode.ai/",
         "sourceKind": "official",
         "quote": "OpenCode is an open source coding agent. Use it in the desktop app, in the terminal, on your phone or from your own code with the SDK."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://opencode.ai/",
+        "sourceKind": "docs",
+        "lookedFor": "Si el uso gratuito de OpenCode (incluidos los modelos gratuitos de Zen) pide tarjeta. La documentación general y la de Zen hablan de iniciar sesión y añadir créditos («Sign in and add credits to use them with OpenCode») y de modelos gratuitos por tiempo limitado, pero no dicen si hace falta tarjeta; el README tampoco."
       }
     ],
     "id": "tool_opencode",
     "nextReviewAt": "2026-12-31",
     "lastVerifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-01",
+    "updatedAt": "2026-12-16",
     "auditNotes": "Revisada el 1 de diciembre de 2026: la portada cambió (app móvil, OpenCode Go desde 10 $/mes, inicio de sesión con ChatGPT Plus/Pro o GitHub Copilot) y ya no dice «100% free»; la gratuidad de la herramienta descansa en la licencia MIT. GLM-5.3-Flash Free ya no está entre los modelos gratuitos. La documentación actual dice que los gestores de paquetes de Windows no están soportados y ya no recomienda WSL. La extensión para editores sólo aparece en la documentación V1 («a previous version of the docs»), así que se retira de plataformas. Sin fechas del fabricante para estos cambios: no van al changelog."
   },
   {
@@ -21011,11 +21791,29 @@
         "sourceKind": "repo",
         "outcome": "stated",
         "quote": "An open-source AI coding agent that lives in your terminal. · Multi-protocol — Supports OpenAI, Anthropic, Gemini, and Qwen APIs. Any third-party provider or local model (Ollama / vLLM). Switch at runtime."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresSignup",
+        "outcome": "not_published",
+        "sourceUrl": "https://github.com/QwenLM/qwen-code",
+        "sourceKind": "repo",
+        "lookedFor": "Si el uso gratuito de Qwen Code pide cuenta. El README dice que se entra con «Qwen Account with Subscription» (planes Plus o Pro) o con la clave API de un proveedor, y la guía de autenticación describe Qwen OAuth con suscripción; ninguna página menciona ya un nivel gratuito ni si se puede usar sin cuenta."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.requiresCreditCard",
+        "outcome": "not_published",
+        "sourceUrl": "https://github.com/QwenLM/qwen-code",
+        "sourceKind": "repo",
+        "lookedFor": "Si el uso gratuito de Qwen Code pide tarjeta. Ni el README ni la guía de autenticación (https://qwenlm.github.io/qwen-code-docs/en/users/configuration/auth/) hablan de nivel gratuito, tarjeta o pago, salvo la suscripción Plus/Pro."
       }
     ],
     "id": "tool_qwen-code",
     "nextReviewAt": "2027-02-17",
     "lastVerifiedAt": "2026-11-19",
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-12-16"
   }
 ]
