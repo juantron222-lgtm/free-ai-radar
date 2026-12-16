@@ -52,6 +52,53 @@ comercial.
 **Por qué es la primera fuente:** el lector ya iba a contratar. Cobrar una comisión de quien iba a
 cobrarle de todos modos, diciéndolo claramente, es el intercambio menos malo.
 
+### 3.1 Programas revisados (diciembre de 2026)
+
+Revisión de las páginas de afiliados de las herramientas del catálogo. Nada está firmado: el alta,
+las cuentas y la aceptación de los contratos las hace Juan. Las condiciones son las que publicaba
+cada página al revisarla; se comprueban de nuevo en el formulario de alta.
+
+**Viables:**
+
+| Programa | Comisión | Alta |
+| --- | --- | --- |
+| **ElevenLabs** | 22 % de los pagos del primer año | Libre (PartnerStack) |
+| **Synthesia** | 25 % (hasta 267 $ por cliente); el plan Enterprise no cuenta | La aprueban ellos |
+| **HeyGen** | Entre 30 % durante 6 meses y 35 % durante 3: sus propias páginas se contradicen | La aprueban ellos |
+| **Descript** | 25 $ fijos por cada nuevo suscriptor | Libre (PartnerStack) |
+| **Higgsfield** | Hasta 25 % durante 12 meses | Piden «tener audiencia» |
+
+Por dónde empezar: ElevenLabs y Descript. El alta es libre y los dos van por PartnerStack, así que
+una sola cuenta sirve para ambos.
+
+**No sirven por ahora:**
+
+- **Lovable:** hasta 450 $ por suscriptor, pero exige 10.000 visitas al mes.
+- **Bolt y Replit:** sólo dan créditos por recomendar, no dinero.
+- **Canva:** programa cerrado a nuevas altas.
+- **JetBrains:** no se encontró programa.
+- **Perplexity:** sólo para estudiantes universitarios.
+- **Claude, Google Flow, Codex y Midjourney** (las fichas con más clics): sin comprobar.
+
+**Por confirmar en cada alta:** duración de la cookie, si aceptan webs en español y pago mínimo.
+
+**Qué cambia en la web al activarlos:** nada en el contenido ni en el orden (`placementBoost` es
+`min(0).max(0)`). El botón de salida de esas fichas lleva el aviso de afiliado antes del clic, y la
+ficha aparece en `/transparencia-afiliados`, que se genera sola.
+
+**Fuentes:**
+
+- ElevenLabs: <https://elevenlabs.io/affiliates>, <https://elevenlabs.io/blog/join-the-elevenlabs-affiliate-program>
+- Synthesia: <https://synthesia.io/partners/affiliates>, <https://www.synthesia.io/terms/affiliate-terms>
+- HeyGen: <https://www.heygen.com/affiliate-program>, <https://www.heygen.com/affiliate-terms-conditions>
+- Descript: <https://descript.com/affiliate>, <https://descript.com/affiliate-terms>
+- Higgsfield: <https://higgsfield.ai/affiliate>
+- Lovable: <https://lovable.dev/affiliates>
+- Bolt: <https://support.bolt.new/external-resources/referral-program>
+- Replit: <https://replit.discourse.group/t/affiliate-program/622>
+- Canva: <https://www.canva.com/en_in/help/canva-affiliate-marketing-program/>
+- Perplexity: <https://partners.dub.co/perplexity>
+
 ---
 
 ## 4. Radar Pro
