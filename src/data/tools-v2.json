@@ -14768,16 +14768,17 @@
     "freePlan": {
       "requiresSignup": "yes",
       "requiresCreditCard": "unverified",
-      "hasWatermark": "unverified",
+      "hasWatermark": "no",
       "commercialUse": "no",
       "creditReset": "monthly",
       "creditsAmount": "100 exportaciones/mes (25/semana)",
       "verifiedAt": "2026-12-16",
-      "summary": "Plan gratuito con 100 exportaciones al mes (25 a la semana), que se renuevan cada mes en el día y la hora en que creaste la cuenta. En la web exporta hasta 2000 × 2000 píxeles. Sólo para uso personal, no comercial.",
+      "summary": "Plan gratuito con 100 exportaciones al mes (25 a la semana), que se renuevan cada mes en el día y la hora en que creaste la cuenta. Las exportaciones no llevan marca de agua. En la web exporta hasta 2000 × 2000 píxeles. Sólo para uso personal, no comercial.",
       "limits": [
         "100 exportaciones al mes, 25 a la semana",
         "Se renuevan cada mes, en el día y la hora en que creaste la cuenta",
         "Hasta 2000 × 2000 píxeles en la web",
+        "Sin marca de agua en las exportaciones incluidas; al agotarlas, la ayuda dice que hay que esperar o pagar",
         "Menos créditos de IA que los planes de pago; la cifra no se publica",
         "Sólo uso personal, no comercial",
         "De pago: Pro, 7,50 $/mes con pago anual"
@@ -14853,6 +14854,13 @@
         "kind": "docs",
         "publisher": "photoroom.com",
         "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://www.photoroom.com/blog/new-in-product-august-2024",
+        "label": "Novedades de agosto de 2024: sin marca de agua en el plan gratuito",
+        "kind": "official",
+        "publisher": "photoroom.com",
+        "checkedAt": "2026-12-16"
       }
     ],
     "evidence": [
@@ -14918,9 +14926,18 @@
         "sourceUrl": "https://help.photoroom.com/en/articles/13366906-free-trials-of-photoroom",
         "sourceKind": "help",
         "lookedFor": "Si el plan gratuito pide tarjeta. La ayuda dice que basta con crear una cuenta y no menciona tarjeta; los términos (2.6) piden un método de pago a las «Free Account», pero las definen como prueba u oferta que pasa a suscripción de pago, no como el plan gratuito."
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "scope": "product",
+        "field": "freePlan.hasWatermark",
+        "outcome": "stated",
+        "sourceUrl": "https://www.photoroom.com/blog/new-in-product-august-2024",
+        "sourceKind": "official",
+        "quote": "starting now, free users will enjoy a cleaner look in their images as the Photoroom watermark in the bottom right corner is no longer visible."
       }
     ],
-    "auditNotes": "Ficha creada el 2026-12-16. Marca de agua sin confirmar porque sus propias fuentes se contradicen: el blog de agosto de 2024 dice «No more watermark for free users» y una guía de su blog de 2026 dice que «additional exports carry a watermark», mientras la ayuda del límite dice que al llegar a él hay que esperar o pagar. Los términos lo confirman: «for your own personal, non commercial purposes»."
+    "auditNotes": "Ficha creada el 2026-12-16. Marca de agua resuelta el 2026-12-16: la nota oficial de agosto de 2024 la quitó del plan gratuito («No more watermark for free users»), y su blog del 4 de diciembre de 2026 lo mantiene para las exportaciones incluidas: «The free plan is limited to 25 exports a week (100 a month), and additional exports carry a watermark.» Lo de «additional exports» no cuadra con la ayuda, que al llegar al límite sólo ofrece «Upgrade the subscription for the Space» o esperar; por eso el límite dice que hay que esperar o pagar. Se revisaron los 892 artículos en inglés de help.photoroom.com: ninguno habla de marca de agua en el plan gratuito. Los términos lo confirman: «for your own personal, non commercial purposes»."
   },
   {
     "id": "tool_playground-ai",
