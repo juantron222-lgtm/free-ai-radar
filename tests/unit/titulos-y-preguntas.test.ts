@@ -97,6 +97,17 @@ describe('las preguntas frecuentes sólo preguntan lo que la ficha sabe', () => 
     }
   });
 
+  it('«¿cuánto cuesta?» sólo con el precio que la ficha tiene, y tal cual', () => {
+    const cuesta = (slug: string) => preguntasDeFicha(getTool(slug)!).find((p) => p.pregunta.startsWith('¿Cuánto cuesta'))?.respuesta;
+    expect(cuesta('lovable')).toMatch(/^El plan de pago más barato es Pro, 25 €\/mes/);
+    // Una ficha sin precio comprobado no hace la pregunta.
+    for (const t of vivas) {
+      const r = cuesta(t.slug);
+      const conPrecio = t.freePlan.limits.some((l) => /^(Plan de pago más barato|Plan más barato|Suscripción más barata|De pago): /.test(l));
+      expect(Boolean(r), t.slug).toBe(conPrecio);
+    }
+  });
+
   it('una retirada no tiene preguntas', () => {
     for (const t of getAllTools().filter((x) => x.verification === 'discontinued')) expect(preguntasDeFicha(t)).toEqual([]);
   });

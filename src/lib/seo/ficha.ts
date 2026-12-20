@@ -161,6 +161,20 @@ const RENOVACION: Partial<Record<Tool['freePlan']['creditReset'], string>> = {
   one_off: 'No se renuevan: se dan una sola vez',
 };
 
+/**
+ * Lo que cuesta pasar a un plan de pago, tal como lo dice la ficha. «Lovable
+ * precios» se busca y la respuesta estaba escondida entre los límites. Si la
+ * ficha no tiene el precio comprobado, la pregunta no se hace.
+ */
+export function precioDePago(tool: Tool): string | undefined {
+  for (const l of tool.freePlan.limits) {
+    const barato = /^(?:Plan de pago más barato|Plan más barato|Suscripción más barata): (.+)$/.exec(l);
+    if (barato) return conPunto(`El plan de pago más barato es ${barato[1]}`);
+    if (/^De pago: .+$/.test(l)) return conPunto(l);
+  }
+  return undefined;
+}
+
 export function preguntasDeFicha(tool: Tool): PreguntaFrecuente[] {
   if (tool.verification === 'discontinued') return [];
   const { requiresCreditCard: tarjeta, requiresSignup: registro, commercialUse: comercial, creditReset, creditsAmount, limits, summary } =
@@ -168,6 +182,8 @@ export function preguntasDeFicha(tool: Tool): PreguntaFrecuente[] {
   const out: PreguntaFrecuente[] = [{ pregunta: `¿${tool.name} es gratis?`, respuesta: `${conPunto(respuestaEnFrase(tool))} ${conPunto(summary)}` }];
   const gratis = tool.freeModel !== 'paid_only';
 
+  const precio = precioDePago(tool);
+  if (precio) out.push({ pregunta: `¿Cuánto cuesta ${tool.name}?`, respuesta: precio });
   if (gratis && tarjeta === 'no') out.push({ pregunta: `¿${tool.name} pide tarjeta?`, respuesta: 'No. Para usar su plan gratuito no hace falta introducir una tarjeta.' });
   if (gratis && tarjeta === 'yes') out.push({ pregunta: `¿${tool.name} pide tarjeta?`, respuesta: 'Sí. Pide una tarjeta para acceder a su plan gratuito.' });
   if (registro === 'no') out.push({ pregunta: `¿Hay que registrarse para usar ${tool.name}?`, respuesta: 'No. Se puede usar sin crear una cuenta.' });
