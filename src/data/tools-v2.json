@@ -11014,7 +11014,9 @@
     "bestFor": [],
     "notFor": [],
     "alternatives": [
-      "base44"
+      "base44",
+      "bolt-new",
+      "v0-by-vercel"
     ],
     "alternativeNames": [],
     "changelog": [],
@@ -11045,12 +11047,15 @@
     "descriptionShort": "Construye una aplicación web desde una descripción y la despliega. Su plan gratuito reparte cinco créditos de construcción al día —hasta treinta al mes— más veinte créditos de nube mensuales y cuatro para las funciones de IA que incorpores a lo que crees.",
     "verdict": "Empieza de cero: no abre tu repositorio, te devuelve uno. Los créditos diarios con tope mensual son una forma poco común de racionar, y conviene leerla antes de planificar una tarde.",
     "freePlan": {
-      "summary": "Plan gratuito con cinco créditos de construcción al día, hasta un máximo de treinta al mes. Incluye veinte créditos de nube mensuales y cuatro créditos utilizables por las funciones de IA integradas en las aplicaciones que generes.",
+      "summary": "Plan gratuito con cinco créditos de construcción al día, hasta un máximo de treinta al mes. Incluye veinte créditos de nube mensuales y cuatro créditos utilizables por las funciones de IA integradas en las aplicaciones que generes. Puedes publicar la web gratis en una dirección lovable.app, con la etiqueta «Edit with Lovable».",
       "limits": [
         "5 créditos de construcción al día (máximo 30 al mes)",
         "Se renuevan cada día a las 00:00 UTC y no se acumulan",
         "20 créditos de nube al mes",
-        "4 créditos para las funciones de IA de tus aplicaciones"
+        "4 créditos para las funciones de IA de tus aplicaciones",
+        "Publicar y alojar la web es gratis, con hasta 5 direcciones lovable.app; el dominio propio es de pago",
+        "La web publicada lleva la etiqueta «Edit with Lovable»; sólo se quita con un plan de pago",
+        "Plan de pago más barato: Pro, 25 €/mes, con 100 créditos al mes"
       ],
       "requiresSignup": "yes",
       "requiresCreditCard": "no",
@@ -11058,7 +11063,7 @@
       "commercialUse": "yes",
       "creditsAmount": "5 créditos/día (tope de 30/mes)",
       "creditReset": "daily",
-      "verifiedAt": "2026-11-22",
+      "verifiedAt": "2026-12-20",
       "includedCapabilities": [
         {
           "capability": "code-generation",
@@ -11133,7 +11138,7 @@
     ],
     "evidence": [
       {
-        "checkedAt": "2026-11-22",
+        "checkedAt": "2026-12-20",
         "scope": "product",
         "field": "freePlan.limits",
         "outcome": "stated",
@@ -11151,7 +11156,7 @@
         "quote": "refresh every day at 00:00 UTC"
       },
       {
-        "checkedAt": "2026-11-22",
+        "checkedAt": "2026-12-20",
         "field": "freePlan.requiresCreditCard",
         "outcome": "stated",
         "scope": "product",
@@ -11160,7 +11165,7 @@
         "quote": "Free · Discover what Lovable can do for you · €0 · Get started · No credit card needed"
       },
       {
-        "checkedAt": "2026-11-22",
+        "checkedAt": "2026-12-20",
         "scope": "product",
         "field": "freePlan.commercialUse",
         "outcome": "stated",
@@ -11171,9 +11176,10 @@
     ],
     "slug": "lovable",
     "id": "tool_lovable",
-    "nextReviewAt": "2027-01-21",
-    "lastVerifiedAt": "2026-11-22",
-    "updatedAt": "2026-11-22"
+    "nextReviewAt": "2027-03-20",
+    "lastVerifiedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "auditNotes": "2026-12-20: publicación gratis: «publishing to a lovable.app URL and hosting the app are free on all plans.» Etiqueta, a «Can I hide the Lovable badge (watermark)?»: «Yes, on paid plans. Hide Lovable badge is a per-project setting in Project settings → Publishing.» Precio leído desde España en https://lovable.dev/pricing: «€25 / month», «100 monthly credits», y en Free «5 lovable.app domains»."
   },
   {
     "skillLevel": "beginner",
@@ -14167,7 +14173,7 @@
     "descriptionLong": "Pika Labs permite generar vídeos cortos (3-10 segundos) a partir de descripciones de texto o imágenes de referencia. Su interfaz es extremadamente simple y los resultados son rápidos. La versión 2.0 mejoró significativamente la calidad y coherencia de los vídeos. Popular para crear contenido viral en redes sociales.",
     "kind": "app",
     "verification": "verified",
-    "nextReviewAt": "2026-12-20",
+    "nextReviewAt": "2027-03-20",
     "categorySlug": "video",
     "secondaryCategories": [],
     "tags": [
@@ -14194,7 +14200,7 @@
       "hasWatermark": "no",
       "commercialUse": "no",
       "creditReset": "none",
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-20"
     },
     "openSource": "no",
     "hosting": "cloud",
@@ -14271,8 +14277,8 @@
     },
     "status": "published",
     "detectedAt": "2024-03-10",
-    "lastVerifiedAt": "2026-09-21",
-    "updatedAt": "2026-09-21",
+    "lastVerifiedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
     "evidence": [
       {
         "field": "freePlan.requiresCreditCard",
@@ -14289,7 +14295,7 @@
         "sourceUrl": "https://pika.art/pricing",
         "sourceKind": "pricing",
         "scope": "product",
-        "checkedAt": "2026-12-05",
+        "checkedAt": "2026-12-20",
         "quote": "Free · Try all models with credit packs · Free · START FREE · Included: · All models · Included: · 2 video · 2 image + audio in parallel · Included: · No watermark · Not included: · Commercial license […] Free: $0; credit packs available; no watermark."
       },
       {
@@ -14298,7 +14304,7 @@
         "sourceUrl": "https://pika.art/pricing",
         "sourceKind": "pricing",
         "scope": "product",
-        "checkedAt": "2026-09-21",
+        "checkedAt": "2026-12-20",
         "quote": "Included: No watermark",
         "basis": "Es la fila de la columna «Free», que la propia página etiqueta «Included:»."
       },
@@ -14308,7 +14314,7 @@
         "sourceUrl": "https://pika.art/pricing",
         "sourceKind": "pricing",
         "scope": "product",
-        "checkedAt": "2026-09-21",
+        "checkedAt": "2026-12-20",
         "quote": "Not included: Commercial license",
         "basis": "Es la fila de la columna «Free», que la propia página etiqueta «Not included:»."
       }
@@ -17647,6 +17653,12 @@
         "kind": "launch",
         "summary": "DeepSeek publicó V4.1-Flash y lo puso a atender la API bajo el nombre «deepseek-flash». El mismo anuncio retira V4-Flash y V4-Flash-Vision-Exp, y redirige a este modelo las peticiones de V4-Pro a partir de las 04:00 UTC del 14 de septiembre, al precio de Flash, hasta que salga V4.1-Pro.",
         "sourceUrl": "https://api-docs.deepseek.com/news/news260910"
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "other",
+        "summary": "DeepSeek actualiza el modelo a la versión V4.1-Flash-1214 en la web, la app y la API, con mejoras para tareas largas de agente y para manejar un ordenador. El precio y la forma de llamarlo no cambian.",
+        "sourceUrl": "https://api-docs.deepseek.com/updates"
       }
     ],
     "affiliation": {
@@ -17685,7 +17697,7 @@
       "hasWatermark": "unverified",
       "creditReset": "unknown",
       "commercialUse": "yes",
-      "verifiedAt": "2026-09-21",
+      "verifiedAt": "2026-12-20",
       "summary": "Repositorio y pesos bajo licencia MIT. La API se paga por token: 0,15 $ por millón de entrada sin caché y 0,60 $ de salida en hora valle, y el doble en hora punta. DeepSeek no publica en esa página si el alta pide tarjeta.",
       "limits": [
         "Pesos y código: MIT",
@@ -17700,7 +17712,7 @@
           "condition": "pesos descargables, en tu equipo",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-12",
+            "checkedAt": "2026-12-20",
             "scope": "weights",
             "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
             "sourceKind": "repo",
@@ -17712,7 +17724,7 @@
           "condition": "pesos descargables, en tu equipo",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-12",
+            "checkedAt": "2026-12-20",
             "scope": "weights",
             "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
             "sourceKind": "repo",
@@ -17766,17 +17778,24 @@
         "kind": "official",
         "publisher": "api-docs.deepseek.com",
         "checkedAt": "2026-09-21"
+      },
+      {
+        "url": "https://api-docs.deepseek.com/updates",
+        "label": "Registro de cambios de la API",
+        "kind": "docs",
+        "publisher": "api-docs.deepseek.com",
+        "checkedAt": "2026-12-20"
       }
     ],
     "evidence": [
       {
-        "checkedAt": "2026-11-02",
+        "checkedAt": "2026-12-20",
         "field": "freePlan.limits",
         "outcome": "stated",
         "scope": "api",
         "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing/",
         "sourceKind": "pricing",
-        "quote": "MODEL VERSION DeepSeek-V4.1-Flash-1017 DeepSeek-V4-Pro-0813 · CONTEXT LENGTH 1M MAX OUTPUT MAXIMUM: 384K · 1M INPUT TOKENS (CACHE MISS) OFF-PEAK $0.15 $0.66 PEAK $0.3 $1.32 1M OUTPUT TOKENS OFF-PEAK $0.6 $1.98 PEAK $1.2 $3.96 [Columnas: la primera es DeepSeek-V4.1-Flash, la segunda DeepSeek-V4-Pro.]"
+        "quote": "MODEL VERSION DeepSeek-V4.1-Flash-1214 DeepSeek-V4-Pro-0813 · CONTEXT LENGTH 1M MAX OUTPUT MAXIMUM: 384K · 1M INPUT TOKENS (CACHE MISS) OFF-PEAK $0.15 $0.66 PEAK $0.3 $1.32 1M OUTPUT TOKENS OFF-PEAK $0.6 $1.98 PEAK $1.2 $3.96 [Columnas: la primera es DeepSeek-V4.1-Flash, la segunda DeepSeek-V4-Pro.]"
       },
       {
         "field": "capabilities",
@@ -17784,7 +17803,7 @@
         "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
         "sourceKind": "repo",
         "scope": "weights",
-        "checkedAt": "2026-09-21",
+        "checkedAt": "2026-12-20",
         "quote": "We introduce DeepSeek-V4.1-Flash, a multimodal Mixture-of-Experts (MoE) model with 552B backbone parameters and support for contexts of up to one million tokens. The model natively processes images and text, and generates text autoregressively."
       },
       {
@@ -17793,7 +17812,7 @@
         "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
         "sourceKind": "repo",
         "scope": "weights",
-        "checkedAt": "2026-09-21",
+        "checkedAt": "2026-12-20",
         "quote": "This repository and the model weights are licensed under the MIT License."
       },
       {
@@ -17802,7 +17821,7 @@
         "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/main/LICENSE",
         "sourceKind": "licence",
         "scope": "weights",
-        "checkedAt": "2026-09-21",
+        "checkedAt": "2026-12-20",
         "quote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
         "basis": "La ficha oficial del modelo remite a ese fichero: «This repository and the model weights are licensed under the MIT License». Habla de los pesos: la API de DeepSeek tiene sus propias condiciones y no se han leído."
       },
@@ -17827,9 +17846,9 @@
     ],
     "slug": "deepseek-v4-1-flash",
     "id": "tool_deepseek-v4-1-flash",
-    "nextReviewAt": "2026-12-20",
-    "lastVerifiedAt": "2026-09-21",
-    "updatedAt": "2026-12-16"
+    "nextReviewAt": "2027-03-20",
+    "lastVerifiedAt": "2026-12-20",
+    "updatedAt": "2026-12-20"
   },
   {
     "secondaryCategories": [],
@@ -17884,7 +17903,7 @@
       "hasWatermark": "no",
       "commercialUse": "unverified",
       "creditReset": "daily",
-      "verifiedAt": "2026-09-24",
+      "verifiedAt": "2026-12-20",
       "summary": "Gratis para cualquiera con una cuenta personal de Microsoft. Cada día da 15 creaciones rápidas; cuando se agotan se sigue creando gratis a velocidad estándar, más lenta, hasta 200 peticiones cada 24 horas. Las cuentas de trabajo o de centro educativo (Entra ID) no pueden usarlo. Sus términos de uso, los de Copilot, sólo permiten un uso personal.",
       "limits": [
         "15 creaciones rápidas al día, que se renuevan al día siguiente",
@@ -17900,7 +17919,7 @@
           "condition": "15 creaciones rápidas al día; después, a velocidad estándar",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-11",
+            "checkedAt": "2026-12-20",
             "scope": "product",
             "sourceUrl": "https://www.bing.com/images/create/help",
             "sourceKind": "help",
@@ -17959,7 +17978,7 @@
         "sourceUrl": "https://www.bing.com/images/create/help",
         "sourceKind": "help",
         "scope": "product",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "Every day, you'll get a total of 15 free fast image creations with Bing Image Creator's fastest speed. If you use up your 15 fast free image creations, they'll replenish the next day! You can keep enjoying the Bing Image Creator's fast creation experience by using Microsoft Rewards points or you can continue creating for free at our standard speed if you don't mind waiting."
       },
       {
@@ -17968,7 +17987,7 @@
         "sourceUrl": "https://www.bing.com/images/create/help",
         "sourceKind": "help",
         "scope": "product",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "Bing Image Creator is a fantastic tool that's free for everyone with a Microsoft Account (MSA)! Sign up for a new Microsoft Account or sign into your existing Microsoft Account, then you're ready to start creating amazing images."
       },
       {
@@ -17977,7 +17996,7 @@
         "sourceUrl": "https://www.bing.com/images/create/help",
         "sourceKind": "help",
         "scope": "product",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "If you use up your 15 fast free image creations, they'll replenish the next day!"
       },
       {
@@ -17986,7 +18005,7 @@
         "sourceUrl": "https://www.bing.com/images/create/ai-image-generator/faq",
         "sourceKind": "help",
         "scope": "product",
-        "checkedAt": "2026-12-05",
+        "checkedAt": "2026-12-20",
         "quote": "After signing in, you can turn the watermark on or off in Settings for images you create",
         "basis": "Con sesión iniciada, quien crea decide si la imagen lleva marca visible. La página no dice qué pasa sin iniciar sesión."
       },
@@ -17996,7 +18015,7 @@
         "sourceUrl": "https://www.bing.com/images/create/help",
         "sourceKind": "help",
         "scope": "product",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "We may use images uploaded to generally improve our image processing services, but we will not use them to train models or personalize your Bing Image Creator experience."
       },
       {
@@ -18005,7 +18024,7 @@
         "sourceUrl": "https://www.bing.com/images/create/help",
         "sourceKind": "help",
         "scope": "product",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "Bing Image Creator is a cutting-edge, AI-powered tool that transforms your words and uploaded images into stunning visuals. Whether you're looking to create realistic images or artistic masterpieces, this free feature is perfect for quick and easy image creation or image editing."
       },
       {
@@ -18028,9 +18047,9 @@
       }
     ],
     "id": "tool_bing-image-creator",
-    "nextReviewAt": "2026-12-23",
-    "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-11-02",
+    "nextReviewAt": "2027-03-20",
+    "lastVerifiedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
     "auditNotes": "El 5 de diciembre de 2026 la ayuda ya no dice «you can choose to add a visible watermark»: ahora hay un interruptor «Remove watermark» y la frase «After signing in, you can turn the watermark on or off in Settings». Sigue en «no» para quien inicia sesión; sin sesión no consta."
   },
   {
@@ -18473,7 +18492,7 @@
       "hasWatermark": "unverified",
       "commercialUse": "yes",
       "creditReset": "none",
-      "verifiedAt": "2026-09-24",
+      "verifiedAt": "2026-12-20",
       "summary": "Pesos descargables con licencia Apache 2.0. Sin cuotas: se ejecuta en tu equipo, en ComfyUI o con Diffusers. La propia ficha del modelo dice que se puede usar con fines personales, científicos y comerciales.",
       "limits": [
         "Pesos con licencia Apache 2.0",
@@ -18511,7 +18530,7 @@
         "sourceUrl": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
         "sourceKind": "repo",
         "scope": "weights",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "Released under the apache-2.0 licence, the model can be used for personal, scientific, and commercial purposes."
       },
       {
@@ -18520,7 +18539,7 @@
         "sourceUrl": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
         "sourceKind": "repo",
         "scope": "weights",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "License: apache-2.0"
       },
       {
@@ -18529,11 +18548,11 @@
         "sourceUrl": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
         "sourceKind": "repo",
         "scope": "weights",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "FLUX.1 [schnell] is a 12 billion parameter rectified flow transformer capable of generating images from text descriptions. … can generate high-quality images in only 1 to 4 steps."
       },
       {
-        "checkedAt": "2026-12-16",
+        "checkedAt": "2026-12-20",
         "scope": "product",
         "field": "freePlan.requiresSignup",
         "outcome": "stated",
@@ -18552,9 +18571,9 @@
       }
     ],
     "id": "tool_flux-1-schnell",
-    "nextReviewAt": "2026-12-23",
-    "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-12-16"
+    "nextReviewAt": "2027-03-20",
+    "lastVerifiedAt": "2026-12-20",
+    "updatedAt": "2026-12-20"
   },
   {
     "secondaryCategories": [],
@@ -18612,7 +18631,7 @@
       "hasWatermark": "unverified",
       "commercialUse": "no",
       "creditReset": "none",
-      "verifiedAt": "2026-09-24",
+      "verifiedAt": "2026-12-20",
       "summary": "Pesos descargables en Hugging Face bajo el Acuerdo de Licencia de Investigación de Qwen, que limita el uso a investigación o evaluación. Para cualquier uso comercial hay que pedir una licencia aparte.",
       "limits": [
         "Licencia de investigación: sólo uso no comercial",
@@ -18626,7 +18645,7 @@
           "condition": "pesos descargables, en tu equipo; sólo uso no comercial",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-12",
+            "checkedAt": "2026-12-20",
             "scope": "weights",
             "sourceUrl": "https://huggingface.co/Qwen/Qwen-Image-2.1",
             "sourceKind": "repo",
@@ -18638,7 +18657,7 @@
           "condition": "pesos descargables, en tu equipo; sólo uso no comercial",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-12",
+            "checkedAt": "2026-12-20",
             "scope": "weights",
             "sourceUrl": "https://huggingface.co/Qwen/Qwen-Image-2.1",
             "sourceKind": "repo",
@@ -18685,7 +18704,7 @@
         "sourceUrl": "https://raw.githubusercontent.com/QwenLM/Qwen-Image-2.1/main/LICENSE",
         "sourceKind": "licence",
         "scope": "weights",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "You shall not use the Materials for any commercial purpose without obtaining a separate commercial license from us."
       },
       {
@@ -18694,7 +18713,7 @@
         "sourceUrl": "https://huggingface.co/Qwen/Qwen-Image-2.1",
         "sourceKind": "repo",
         "scope": "weights",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "Native Transparency, Unified Creation and Editing — Generate regular or transparent (RGBA) images from text, edit transparent layers, and extract subjects from photographs—all in one model."
       },
       {
@@ -18717,9 +18736,9 @@
       }
     ],
     "id": "tool_qwen-image-2-1",
-    "nextReviewAt": "2026-12-23",
-    "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-12-16"
+    "nextReviewAt": "2027-03-20",
+    "lastVerifiedAt": "2026-12-20",
+    "updatedAt": "2026-12-20"
   },
   {
     "secondaryCategories": [
@@ -18779,7 +18798,7 @@
       "hasWatermark": "unverified",
       "commercialUse": "unverified",
       "creditReset": "daily",
-      "verifiedAt": "2026-12-05",
+      "verifiedAt": "2026-12-20",
       "summary": "Plan gratuito con 50 créditos diarios de Google Flow, con acceso a Omni 1.2 Flash (vídeos de hasta 10 segundos), Veo 3.1 Lite, Nano Banana Pro y Nano Banana 2.1: texto a vídeo, fotogramas a vídeo, edición de vídeo y escalado de imagen a 2K. La extensión de vídeo ya no entra en el plan gratuito: empieza en Google AI Plus, que cuesta 4,99 $ al mes y suma 200 créditos mensuales.",
       "limits": [
         "50 créditos de Google Flow al día",
@@ -18796,7 +18815,7 @@
           "condition": "50 créditos al día",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-12-05",
+            "checkedAt": "2026-12-20",
             "scope": "product",
             "sourceUrl": "https://flow.google.com/about",
             "sourceKind": "pricing",
@@ -18808,7 +18827,7 @@
           "condition": "50 créditos al día (Frames to Video)",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-12-05",
+            "checkedAt": "2026-12-20",
             "scope": "product",
             "sourceUrl": "https://flow.google.com/about",
             "sourceKind": "pricing",
@@ -18820,7 +18839,7 @@
           "condition": "50 créditos al día (Video-to-video editing)",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-12-05",
+            "checkedAt": "2026-12-20",
             "scope": "product",
             "sourceUrl": "https://flow.google.com/about",
             "sourceKind": "pricing",
@@ -18832,7 +18851,7 @@
           "condition": "50 créditos al día, con Nano Banana Pro",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-12-05",
+            "checkedAt": "2026-12-20",
             "scope": "product",
             "sourceUrl": "https://flow.google.com/about",
             "sourceKind": "pricing",
@@ -18879,7 +18898,7 @@
         "sourceUrl": "https://flow.google.com/about",
         "sourceKind": "pricing",
         "scope": "product",
-        "checkedAt": "2026-12-05",
+        "checkedAt": "2026-12-20",
         "quote": "Try Google Flow free of charge or upgrade to one of our plans below. Free of Charge · Get started · Included Features: · 50 daily Google Flow credits · Omni 1.2 Flash (≤10s) · Nano Banana Pro · Nano Banana 2.1 · Veo 3.1 Lite · Google Flow Tools (Usage only) · Agent · Text to Video · Frames to Video · Ingredients to Video · Video-to-video editing · Scenebuilder · 2K image upscaling"
       },
       {
@@ -18888,7 +18907,7 @@
         "sourceUrl": "https://flow.google.com/about",
         "sourceKind": "pricing",
         "scope": "product",
-        "checkedAt": "2026-12-05",
+        "checkedAt": "2026-12-20",
         "quote": "50 daily Google Flow credits"
       },
       {
@@ -18897,7 +18916,7 @@
         "sourceUrl": "https://flow.google.com/about",
         "sourceKind": "pricing",
         "scope": "product",
-        "checkedAt": "2026-12-05",
+        "checkedAt": "2026-12-20",
         "quote": "Text to Video · Frames to Video · Ingredients to Video · Video-to-video editing · Scenebuilder · 2K image upscaling · Characters · Avatars […] Video Extension (with Ingredients)"
       },
       {
@@ -18906,7 +18925,7 @@
         "sourceUrl": "https://flow.google.com/about",
         "sourceKind": "pricing",
         "scope": "product",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "Try Google Flow with a Google Account Without a Google AI Subscription · Free of Charge"
       },
       {
@@ -18933,14 +18952,14 @@
         "sourceUrl": "https://flow.google.com/about",
         "sourceKind": "pricing",
         "scope": "product",
-        "checkedAt": "2026-12-05",
+        "checkedAt": "2026-12-20",
         "quote": "Free of Charge · Get started · Included Features: · 50 daily Google Flow credits · Omni 1.2 Flash (≤10s) · Nano Banana Pro · Nano Banana 2.1 · Veo 3.1 Lite · Google Flow Tools (Usage only) · Agent · Text to Video · Frames to Video · Ingredients to Video · Video-to-video editing · Scenebuilder · 2K image upscaling […] Google AI Plus · $4.99/mo* · Get started · Included Features: · 50 daily Google Flow credits · + · 200 monthly Google Flow credits · Everything for free users · + · Omni 1.2 Flash (11-15s) · Video Extension (with Ingredients)"
       }
     ],
     "id": "tool_google-flow",
-    "nextReviewAt": "2026-12-23",
-    "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-09-24",
+    "nextReviewAt": "2027-03-20",
+    "lastVerifiedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
     "auditNotes": "Revisada el 5 de diciembre de 2026: la extensión de vídeo sale del plan gratuito; modelos renombrados (Omni 1.2 Flash, Veo 3.1 Lite)."
   },
   {
@@ -18992,7 +19011,7 @@
       "hasWatermark": "yes",
       "commercialUse": "no",
       "creditReset": "monthly",
-      "verifiedAt": "2026-10-12",
+      "verifiedAt": "2026-12-20",
       "summary": "Plan Free «para siempre» a 0 $: 60 créditos al mes, clips hasta 1080p y subtítulos automáticos. Los clips llevan marca de agua y no se pueden editar. El plan de pago más barato es Starter, 15 $ al mes con 150 créditos.",
       "limits": [
         "60 créditos al mes",
@@ -19027,7 +19046,7 @@
     ],
     "evidence": [
       {
-        "checkedAt": "2026-10-12",
+        "checkedAt": "2026-12-20",
         "scope": "product",
         "field": "freePlan.limits",
         "outcome": "stated",
@@ -19036,7 +19055,7 @@
         "quote": "Free forever · $0 USD/mo · Create an account · 60 credits per month · Up to 1080p rendered clips · Auto reframe · AI captions with emoji and keyword highlighter · Has watermark · No editing · After 3 days, the clips will no longer be exportable"
       },
       {
-        "checkedAt": "2026-10-12",
+        "checkedAt": "2026-12-20",
         "scope": "product",
         "field": "freePlan.hasWatermark",
         "outcome": "stated",
@@ -19050,7 +19069,7 @@
         "sourceUrl": "https://www.opus.pro/pricing",
         "sourceKind": "pricing",
         "scope": "product",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "Free · $0 USD/mo · Create an account"
       },
       {
@@ -19059,7 +19078,7 @@
         "sourceUrl": "https://www.opus.pro/pricing",
         "sourceKind": "pricing",
         "scope": "product",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "60 credits per month"
       },
       {
@@ -19072,7 +19091,7 @@
         "lookedFor": "Si el plan gratuito pide tarjeta. La página de precios sólo dice «No credit card required» de las pruebas de los planes de pago; del plan Free no lo dice."
       },
       {
-        "checkedAt": "2026-10-12",
+        "checkedAt": "2026-12-20",
         "scope": "product",
         "field": "freePlan.commercialUse",
         "outcome": "stated",
@@ -19082,9 +19101,9 @@
       }
     ],
     "id": "tool_opusclip",
-    "nextReviewAt": "2026-12-23",
-    "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-09-24"
+    "nextReviewAt": "2027-03-20",
+    "lastVerifiedAt": "2026-12-20",
+    "updatedAt": "2026-12-20"
   },
   {
     "secondaryCategories": [],
@@ -19142,7 +19161,7 @@
       "hasWatermark": "yes",
       "commercialUse": "no",
       "creditReset": "daily",
-      "verifiedAt": "2026-12-05",
+      "verifiedAt": "2026-12-20",
       "summary": "Sin suscripción, Vidu da créditos de prueba al registrarse y créditos por iniciar sesión cada día. La página no publica cuántos ni cuánto vídeo sale de ellos. Lo que se descarga en el plan gratuito lleva marca de agua y no se puede usar comercialmente.",
       "limits": [
         "Créditos de prueba al registrarse",
@@ -19183,7 +19202,7 @@
     ],
     "evidence": [
       {
-        "checkedAt": "2026-12-05",
+        "checkedAt": "2026-12-20",
         "scope": "product",
         "field": "freePlan.limits",
         "outcome": "stated",
@@ -19197,7 +19216,7 @@
         "sourceUrl": "https://www.vidu.com/pricing",
         "sourceKind": "pricing",
         "scope": "product",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "Daily Login: Earn credits by logging in every day."
       },
       {
@@ -19206,7 +19225,7 @@
         "sourceUrl": "https://www.vidu.com/pricing",
         "sourceKind": "pricing",
         "scope": "product",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "Sign-up Bonus: New users receive trial credits upon registering for Vidu."
       },
       {
@@ -19219,7 +19238,7 @@
         "lookedFor": "Si el plan gratuito pide tarjeta. Ni la página de precios ni las condiciones lo mencionan; las condiciones sólo hablan del método de pago de las suscripciones."
       },
       {
-        "checkedAt": "2026-10-11",
+        "checkedAt": "2026-12-20",
         "scope": "product",
         "field": "freePlan.commercialUse",
         "outcome": "stated",
@@ -19228,7 +19247,7 @@
         "quote": "Vidu grants you a limited, non-exclusive, non-transferable, non-sublicensable, and revocable license to access and use Vidu and Vidu Content for personal, non-commercial purposes, for paid users, this license extends to commercial use."
       },
       {
-        "checkedAt": "2026-10-22",
+        "checkedAt": "2026-12-20",
         "scope": "product",
         "field": "freePlan.hasWatermark",
         "outcome": "stated",
@@ -19238,9 +19257,9 @@
       }
     ],
     "id": "tool_vidu",
-    "nextReviewAt": "2026-12-23",
-    "lastVerifiedAt": "2026-10-22",
-    "updatedAt": "2026-10-22",
+    "nextReviewAt": "2027-03-20",
+    "lastVerifiedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
     "auditNotes": "Revisada el 5 de diciembre de 2026: Q4 a 540P baja de 4 a 2 créditos por segundo."
   },
   {
@@ -19456,7 +19475,7 @@
       "hasWatermark": "unverified",
       "commercialUse": "unverified",
       "creditReset": "daily",
-      "verifiedAt": "2026-10-11",
+      "verifiedAt": "2026-12-20",
       "summary": "Plan gratuito: tres transcripciones al día, cada archivo de hasta 30 minutos, de uno en uno y con menor prioridad. Se entra con una dirección de correo.",
       "limits": [
         "3 transcripciones al día",
@@ -19470,7 +19489,7 @@
           "condition": "3 archivos al día, de hasta 30 minutos",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-11",
+            "checkedAt": "2026-12-20",
             "scope": "product",
             "sourceUrl": "https://turboscribe.ai/pricing",
             "sourceKind": "pricing",
@@ -19514,7 +19533,7 @@
         "sourceUrl": "https://turboscribe.ai/pricing",
         "sourceKind": "pricing",
         "scope": "product",
-        "checkedAt": "2026-10-11",
+        "checkedAt": "2026-12-20",
         "quote": "TurboScribe Free · 100% Free · 3 Transcripts Daily · Transcribe 3 files for free every day. · 30 Minute Uploads · Each file can be up to 30 minutes long. Upload 1 file at a time. · Lower Priority · Wait longer before your files are transcribed."
       },
       {
@@ -19523,7 +19542,7 @@
         "sourceUrl": "https://turboscribe.ai/pricing",
         "sourceKind": "pricing",
         "scope": "product",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "Transcribe 3 files for free every day."
       },
       {
@@ -19532,11 +19551,11 @@
         "sourceUrl": "https://turboscribe.ai/pricing",
         "sourceKind": "pricing",
         "scope": "product",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "Start Transcribing for Free · Sign up with email address"
       },
       {
-        "checkedAt": "2026-10-11",
+        "checkedAt": "2026-12-20",
         "scope": "product",
         "field": "freePlan.requiresCreditCard",
         "outcome": "stated",
@@ -19555,9 +19574,9 @@
       }
     ],
     "id": "tool_turboscribe",
-    "nextReviewAt": "2026-12-23",
-    "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-09-24"
+    "nextReviewAt": "2027-03-20",
+    "lastVerifiedAt": "2026-12-20",
+    "updatedAt": "2026-12-20"
   },
   {
     "secondaryCategories": [],
@@ -19608,7 +19627,7 @@
       "hasWatermark": "unverified",
       "commercialUse": "unverified",
       "creditReset": "unknown",
-      "verifiedAt": "2026-10-12",
+      "verifiedAt": "2026-12-20",
       "summary": "Plan Starter a 0 €, «siempre gratis» y sin tarjeta: 10 minutos de proceso, vistas previas del resultado y archivos de hasta 200 MB. La página no dice si esos minutos se renuevan.",
       "limits": [
         "10 minutos de proceso; no publica si se renuevan",
@@ -19659,7 +19678,7 @@
         "sourceUrl": "https://www.lalal.ai/pricing/",
         "sourceKind": "pricing",
         "scope": "product",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "Starter · €0 · Always free · Get Free · Try out our service. · No credit card needed. · 10 Minutes · Free Result Previews · 200MB Upload File Limit"
       },
       {
@@ -19668,7 +19687,7 @@
         "sourceUrl": "https://www.lalal.ai/pricing/",
         "sourceKind": "pricing",
         "scope": "product",
-        "checkedAt": "2026-10-12",
+        "checkedAt": "2026-12-20",
         "quote": "No credit card needed."
       },
       {
@@ -19681,7 +19700,7 @@
         "lookedFor": "Si se puede usar comercialmente el audio procesado o generado. Los términos piden no quitar las marcas que llevan los resultados generados, pero no dicen si pueden usarse con fines comerciales."
       },
       {
-        "checkedAt": "2026-12-16",
+        "checkedAt": "2026-12-20",
         "scope": "product",
         "field": "freePlan.requiresSignup",
         "outcome": "stated",
@@ -19691,9 +19710,9 @@
       }
     ],
     "id": "tool_lalal-ai",
-    "nextReviewAt": "2026-12-23",
-    "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-12-16"
+    "nextReviewAt": "2027-03-20",
+    "lastVerifiedAt": "2026-12-20",
+    "updatedAt": "2026-12-20"
   },
   {
     "secondaryCategories": [],
@@ -19737,7 +19756,7 @@
     ],
     "freeModel": "credits",
     "tagline": "Texto a voz con 150 voces: prueba de 10 $ en la API y 10 minutos gratis en el estudio, sin descargas.",
-    "descriptionShort": "Generador de voz a partir de texto, con más de 150 voces en más de 35 idiomas, y doblaje. Gratis ofrece dos cosas: una prueba de la API con 10 $ sin tarjeta, y un plan del estudio web con 10 minutos de voz, sin descargas ni uso comercial.",
+    "descriptionShort": "Generador de voz a partir de texto, con más de 200 voces en más de 35 idiomas, y doblaje. Gratis ofrece dos cosas: una prueba de la API con 10 $ sin tarjeta, y un plan del estudio web con 10 minutos de voz, sin descargas ni uso comercial.",
     "verdict": "Para quien programa hay una prueba de 10 $ sin tarjeta, aunque su página ya no promete que vuelva cada mes. Para quien quiere el estudio web hay un plan gratuito de 10 minutos de voz, pero no deja descargar el audio ni usarlo comercialmente.",
     "freePlan": {
       "requiresSignup": "unverified",
@@ -19745,12 +19764,12 @@
       "hasWatermark": "unverified",
       "commercialUse": "no",
       "creditReset": "unknown",
-      "verifiedAt": "2026-10-11",
-      "summary": "Prueba gratuita de la API: 10 $ para llamadas, sin tarjeta, con acceso a todos los puntos de la API, más de 150 voces en más de 35 idiomas y 5 peticiones simultáneas. La página ya no dice que ese crédito se renueve cada mes. El estudio web tiene un plan gratuito de 10 minutos de voz, pero sin descargas y sin derechos comerciales.",
+      "verifiedAt": "2026-12-20",
+      "summary": "Prueba gratuita de la API: 10 $ para llamadas, sin tarjeta, más de 200 voces en más de 35 idiomas, una voz clonada al instante y 5 peticiones simultáneas. La página ya no dice que ese crédito se renueve cada mes. El estudio web tiene un plan gratuito de 10 minutos de voz, pero sin descargas y sin derechos comerciales.",
       "limits": [
         "Estudio web gratis: 10 proyectos y 10 minutos de voz, sin descargas y sin derechos comerciales",
         "API: prueba gratuita con 10 $ para llamadas; la página ya no dice que se renueven cada mes",
-        "Más de 150 voces en más de 35 idiomas",
+        "Más de 200 voces en más de 35 idiomas",
         "5 peticiones simultáneas",
         "Los términos generales permiten el uso comercial de las voces, pero el plan gratuito del estudio dice «No Commercial Rights»"
       ],
@@ -19761,11 +19780,11 @@
           "condition": "prueba de 10 $ en la API",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-11",
+            "checkedAt": "2026-12-20",
             "scope": "api",
             "sourceUrl": "https://murf.ai/pricing",
             "sourceKind": "pricing",
-            "quote": "Free Trial · Get access to all API endpoints. Explore, build, and test without barriers · Get Started · No credit card required · $10 FREE for API calls · 150+ voices in 35+ languages and styles · 5 concurrent requests"
+            "quote": "Free Trial · Explore, build, and test Text to Speech and Speech to Text without barriers · Get Started · No credit card required · $10 FREE for API calls · 200+ voices in 35+ languages and accents · 1 Instant voice clone · Up to 5 concurrent requests for TTS, Up to 5 concurrent requests for STT"
           }
         }
       ]
@@ -19802,13 +19821,13 @@
     ],
     "evidence": [
       {
-        "checkedAt": "2026-10-11",
+        "checkedAt": "2026-12-20",
         "scope": "api",
         "field": "freePlan.limits",
         "outcome": "stated",
         "sourceUrl": "https://murf.ai/pricing",
         "sourceKind": "pricing",
-        "quote": "Free Trial · Get access to all API endpoints. Explore, build, and test without barriers · Get Started · No credit card required · $10 FREE for API calls · 150+ voices in 35+ languages and styles · 5 concurrent requests"
+        "quote": "Free Trial · Explore, build, and test Text to Speech and Speech to Text without barriers · Get Started · No credit card required · $10 FREE for API calls · 200+ voices in 35+ languages and accents · 1 Instant voice clone · Up to 5 concurrent requests for TTS, Up to 5 concurrent requests for STT"
       },
       {
         "field": "freePlan.requiresCreditCard",
@@ -19816,7 +19835,7 @@
         "sourceUrl": "https://murf.ai/pricing",
         "sourceKind": "pricing",
         "scope": "api",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "No credit card required"
       },
       {
@@ -19838,7 +19857,7 @@
         "lookedFor": "Si el audio gratuito lleva marca. Ni la página de precios ni las condiciones la mencionan."
       },
       {
-        "checkedAt": "2026-12-08",
+        "checkedAt": "2026-12-20",
         "scope": "web",
         "field": "freePlan.commercialUse",
         "outcome": "stated",
@@ -19848,9 +19867,9 @@
       }
     ],
     "id": "tool_murf-ai",
-    "nextReviewAt": "2026-12-23",
-    "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-11-02"
+    "nextReviewAt": "2027-03-20",
+    "lastVerifiedAt": "2026-12-20",
+    "updatedAt": "2026-12-20"
   },
   {
     "secondaryCategories": [],
@@ -19902,7 +19921,7 @@
       "hasWatermark": "unverified",
       "commercialUse": "yes",
       "creditReset": "monthly",
-      "verifiedAt": "2026-10-12",
+      "verifiedAt": "2026-12-20",
       "summary": "Plan gratuito con un número limitado de subidas al mes y parte de las funciones; la cantidad no se publica. Para todas las funciones y subidas ilimitadas hay que pagar.",
       "limits": [
         "Subidas limitadas cada mes; la cantidad no se publica",
@@ -19937,7 +19956,7 @@
         "sourceUrl": "https://moises.ai/",
         "sourceKind": "official",
         "scope": "product",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "Moises offers a free tier that provides a limited number of uploads each month, with access to a select set of features."
       },
       {
@@ -19946,7 +19965,7 @@
         "sourceUrl": "https://moises.ai/",
         "sourceKind": "official",
         "scope": "product",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "a limited number of uploads each month"
       },
       {
@@ -19959,7 +19978,7 @@
         "lookedFor": "Si el plan gratuito pide tarjeta. Las condiciones sólo hablan de tarjeta para pagar funciones de pago; la portada no lo dice."
       },
       {
-        "checkedAt": "2026-10-12",
+        "checkedAt": "2026-12-20",
         "scope": "product",
         "field": "freePlan.commercialUse",
         "outcome": "stated",
@@ -19969,9 +19988,9 @@
       }
     ],
     "id": "tool_moises",
-    "nextReviewAt": "2026-12-23",
-    "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-09-24"
+    "nextReviewAt": "2027-03-20",
+    "lastVerifiedAt": "2026-12-20",
+    "updatedAt": "2026-12-20"
   },
   {
     "secondaryCategories": [],
@@ -20034,7 +20053,7 @@
       "hasWatermark": "unverified",
       "commercialUse": "no",
       "creditReset": "none",
-      "verifiedAt": "2026-10-17",
+      "verifiedAt": "2026-12-20",
       "summary": "Plan Personal a 0 $, «gratis para siempre»: el editor completo y uso ilimitado con tus propias claves de API o con agentes externos. Las predicciones de edición y los modelos alojados por Zed son de Pro, que cuesta 10 $ al mes y tiene prueba de 14 días sin tarjeta.",
       "limits": [
         "Uso ilimitado con tus propias claves o con agentes externos",
@@ -20048,7 +20067,7 @@
           "condition": "sólo con tus propias claves o con agentes externos; las predicciones de edición son de Pro",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-17",
+            "checkedAt": "2026-12-20",
             "scope": "product",
             "sourceUrl": "https://zed.dev/pricing",
             "sourceKind": "pricing",
@@ -20100,7 +20119,7 @@
         "sourceUrl": "https://zed.dev/pricing",
         "sourceKind": "pricing",
         "scope": "product",
-        "checkedAt": "2026-10-17",
+        "checkedAt": "2026-12-20",
         "quote": "PERSONAL · $0 · forever · The next-generation code editor. Free forever. · Unlimited use with your API keys or external agents like Claude Agent, Codex CLI, and more · PRO · $10 · per month · Unlimited edit predictions"
       },
       {
@@ -20109,7 +20128,7 @@
         "sourceUrl": "https://raw.githubusercontent.com/zed-industries/zed/main/LICENSE-GPL",
         "sourceKind": "licence",
         "scope": "local",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "The GNU General Public License is a free, copyleft license for software and other kinds of works."
       },
       {
@@ -20122,7 +20141,7 @@
         "lookedFor": "Si el plan Personal pide tarjeta. La página de precios sólo dice que la prueba de Pro no la pide («No credit card is required»); del plan gratuito no dice nada."
       },
       {
-        "checkedAt": "2026-12-05",
+        "checkedAt": "2026-12-20",
         "scope": "cloud",
         "field": "freePlan.commercialUse",
         "outcome": "stated",
@@ -20131,7 +20150,7 @@
         "quote": "Customer may access and use each Product Customer uses only for Customer's internal business purposes or for individuals, for personal non-commercial purposes"
       },
       {
-        "checkedAt": "2026-12-16",
+        "checkedAt": "2026-12-20",
         "scope": "product",
         "field": "freePlan.requiresSignup",
         "outcome": "stated",
@@ -20141,9 +20160,9 @@
       }
     ],
     "id": "tool_zed",
-    "nextReviewAt": "2026-12-23",
-    "lastVerifiedAt": "2026-10-17",
-    "updatedAt": "2026-12-16"
+    "nextReviewAt": "2027-03-20",
+    "lastVerifiedAt": "2026-12-20",
+    "updatedAt": "2026-12-20"
   },
   {
     "secondaryCategories": [],
@@ -20196,7 +20215,7 @@
       "hasWatermark": "unverified",
       "commercialUse": "unverified",
       "creditReset": "monthly",
-      "verifiedAt": "2026-10-12",
+      "verifiedAt": "2026-12-20",
       "summary": "Plan Free a 0 $: sólo el modo automático, con un uso básico mensual limitado que la tabla no cuantifica. Pro cuesta 20 $ al mes.",
       "limits": [
         "Sólo modo automático",
@@ -20210,7 +20229,7 @@
           "condition": "autocompletado limitado, sin cifra publicada",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-12",
+            "checkedAt": "2026-12-20",
             "scope": "product",
             "sourceUrl": "https://www.trae.ai/pricing",
             "sourceKind": "pricing",
@@ -20250,7 +20269,7 @@
     ],
     "evidence": [
       {
-        "checkedAt": "2026-10-12",
+        "checkedAt": "2026-12-20",
         "scope": "product",
         "field": "freePlan.limits",
         "outcome": "stated",
@@ -20264,7 +20283,7 @@
         "sourceUrl": "https://www.trae.ai/pricing",
         "sourceKind": "pricing",
         "scope": "product",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "Monthly Basic Usage"
       },
       {
@@ -20286,7 +20305,7 @@
         "lookedFor": "Si el plan gratuito permite uso comercial de lo generado. Las condiciones no hablan de uso comercial."
       },
       {
-        "checkedAt": "2026-12-16",
+        "checkedAt": "2026-12-20",
         "scope": "product",
         "field": "freePlan.requiresSignup",
         "outcome": "stated",
@@ -20296,9 +20315,9 @@
       }
     ],
     "id": "tool_trae",
-    "nextReviewAt": "2026-12-23",
-    "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-12-16"
+    "nextReviewAt": "2027-03-20",
+    "lastVerifiedAt": "2026-12-20",
+    "updatedAt": "2026-12-20"
   },
   {
     "secondaryCategories": [
@@ -20355,7 +20374,7 @@
       "hasWatermark": "unverified",
       "commercialUse": "yes",
       "creditReset": "none",
-      "verifiedAt": "2026-09-24",
+      "verifiedAt": "2026-12-20",
       "summary": "Plan Free y de código abierto (MIT) para desarrolladores individuales. La inferencia se paga aparte, pero se puede usar sin plan de pago: con modelos gratuitos a través de su pasarela, con modelos locales o con tus propias claves.",
       "limits": [
         "La herramienta es gratuita y MIT",
@@ -20369,7 +20388,7 @@
           "condition": "pagas al proveedor del modelo, sin recargo",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-12",
+            "checkedAt": "2026-12-20",
             "scope": "local",
             "sourceUrl": "https://github.com/Kilo-Org/kilocode",
             "sourceKind": "repo",
@@ -20381,7 +20400,7 @@
           "condition": "pagas al proveedor del modelo, sin recargo",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-12",
+            "checkedAt": "2026-12-20",
             "scope": "local",
             "sourceUrl": "https://github.com/Kilo-Org/kilocode",
             "sourceKind": "repo",
@@ -20428,7 +20447,7 @@
         "sourceUrl": "https://kilo.ai/pricing",
         "sourceKind": "pricing",
         "scope": "product",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "Free & Open Source · For every developer building with AI · Free · Usage is billed separately · Open source VS Code, JetBrains & CLI extensions · Auto Free routes to free models through Kilo Gateway where available"
       },
       {
@@ -20437,7 +20456,7 @@
         "sourceUrl": "https://raw.githubusercontent.com/Kilo-Org/kilocode/main/LICENSE",
         "sourceKind": "licence",
         "scope": "local",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
         "basis": "Es la licencia del código de las extensiones y la CLI; los modelos que se conecten tienen sus propias condiciones."
       },
@@ -20447,7 +20466,7 @@
         "sourceUrl": "https://raw.githubusercontent.com/Kilo-Org/kilocode/main/LICENSE",
         "sourceKind": "licence",
         "scope": "local",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "MIT License"
       },
       {
@@ -20470,9 +20489,9 @@
       }
     ],
     "id": "tool_kilo-code",
-    "nextReviewAt": "2026-12-23",
-    "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-12-16"
+    "nextReviewAt": "2027-03-20",
+    "lastVerifiedAt": "2026-12-20",
+    "updatedAt": "2026-12-20"
   },
   {
     "secondaryCategories": [
@@ -20525,7 +20544,7 @@
       "hasWatermark": "unverified",
       "commercialUse": "unverified",
       "creditReset": "daily",
-      "verifiedAt": "2026-10-11",
+      "verifiedAt": "2026-12-20",
       "summary": "Plan de entrada: 15 tareas al día y 3 simultáneas, con Gemini 2.5 Pro. Los planes Pro y Ultra suben a 100 y 300 tareas diarias y dan acceso a Gemini 3 Pro.",
       "limits": [
         "15 tareas al día",
@@ -20539,7 +20558,7 @@
           "condition": "15 tareas al día, 3 a la vez",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-11",
+            "checkedAt": "2026-12-20",
             "scope": "product",
             "sourceUrl": "https://jules.google/",
             "sourceKind": "official",
@@ -20551,7 +20570,7 @@
           "condition": "15 tareas al día, 3 a la vez",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-11",
+            "checkedAt": "2026-12-20",
             "scope": "product",
             "sourceUrl": "https://jules.google/",
             "sourceKind": "official",
@@ -20596,7 +20615,7 @@
         "sourceUrl": "https://jules.google/",
         "sourceKind": "official",
         "scope": "product",
-        "checkedAt": "2026-10-11",
+        "checkedAt": "2026-12-20",
         "quote": "Jules · Get started with real coding tasks. · 15 tasks per day · 3 concurrent tasks · Powered by Gemini 2.5 Pro"
       },
       {
@@ -20605,7 +20624,7 @@
         "sourceUrl": "https://jules.google/",
         "sourceKind": "official",
         "scope": "product",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "15 tasks per day"
       },
       {
@@ -20614,7 +20633,7 @@
         "sourceUrl": "https://jules.google/",
         "sourceKind": "official",
         "scope": "product",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "Jules creates a PR of the changes. Approve the PR, merge it to your branch, and publish it on GitHub."
       },
       {
@@ -20636,7 +20655,7 @@
         "lookedFor": "Si el plan gratuito permite usar comercialmente el código generado. Las condiciones de Google sólo dicen «Google won’t claim ownership over that content»; la documentación y las preguntas frecuentes de Jules no hablan de uso comercial."
       },
       {
-        "checkedAt": "2026-12-16",
+        "checkedAt": "2026-12-20",
         "scope": "product",
         "field": "freePlan.requiresSignup",
         "outcome": "stated",
@@ -20646,9 +20665,9 @@
       }
     ],
     "id": "tool_jules",
-    "nextReviewAt": "2026-12-23",
-    "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-12-16"
+    "nextReviewAt": "2027-03-20",
+    "lastVerifiedAt": "2026-12-20",
+    "updatedAt": "2026-12-20"
   },
   {
     "secondaryCategories": [],
@@ -20703,7 +20722,7 @@
       "hasWatermark": "unverified",
       "commercialUse": "yes",
       "creditReset": "none",
-      "verifiedAt": "2026-09-24",
+      "verifiedAt": "2026-12-20",
       "summary": "Biblioteca con licencia MIT. Sin cuotas propias: se instala y se ejecuta en tu equipo. El coste es el del modelo que se conecte.",
       "limits": [
         "Licencia MIT",
@@ -20716,7 +20735,7 @@
           "condition": "en tu equipo; necesita un modelo",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-12",
+            "checkedAt": "2026-12-20",
             "scope": "local",
             "sourceUrl": "https://github.com/browser-use/browser-use",
             "sourceKind": "repo",
@@ -20762,7 +20781,7 @@
         "sourceUrl": "https://raw.githubusercontent.com/browser-use/browser-use/main/LICENSE",
         "sourceKind": "licence",
         "scope": "local",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software"
       },
       {
@@ -20771,7 +20790,7 @@
         "sourceUrl": "https://raw.githubusercontent.com/browser-use/browser-use/main/LICENSE",
         "sourceKind": "licence",
         "scope": "local",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "MIT License"
       },
       {
@@ -20780,7 +20799,7 @@
         "sourceUrl": "https://github.com/browser-use/browser-use",
         "sourceKind": "repo",
         "scope": "local",
-        "checkedAt": "2026-12-08",
+        "checkedAt": "2026-12-20",
         "quote": "The open-source browser agent. Give it a task and the model does it in a real browser by writing Python […] The Python library is free and MIT-licensed. Model inference and hosted browsers are separate"
       },
       {
@@ -20794,9 +20813,9 @@
       }
     ],
     "id": "tool_browser-use",
-    "nextReviewAt": "2026-12-23",
-    "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-12-16"
+    "nextReviewAt": "2027-03-20",
+    "lastVerifiedAt": "2026-12-20",
+    "updatedAt": "2026-12-20"
   },
   {
     "secondaryCategories": [],
@@ -20852,7 +20871,7 @@
       "hasWatermark": "unverified",
       "commercialUse": "yes",
       "creditReset": "none",
-      "verifiedAt": "2026-09-24",
+      "verifiedAt": "2026-12-20",
       "summary": "Código abierto con licencia MIT: se instala en tu equipo o servidor sin cuotas propias. El coste es el de los modelos que se conecten.",
       "limits": [
         "Licencia MIT",
@@ -20865,7 +20884,7 @@
           "condition": "autoalojado; necesita un modelo",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-12",
+            "checkedAt": "2026-12-20",
             "scope": "local",
             "sourceUrl": "https://github.com/langflow-ai/langflow",
             "sourceKind": "repo",
@@ -20911,7 +20930,7 @@
         "sourceUrl": "https://raw.githubusercontent.com/langflow-ai/langflow/main/LICENSE",
         "sourceKind": "licence",
         "scope": "local",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software"
       },
       {
@@ -20920,7 +20939,7 @@
         "sourceUrl": "https://raw.githubusercontent.com/langflow-ai/langflow/main/LICENSE",
         "sourceKind": "licence",
         "scope": "local",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "MIT License"
       },
       {
@@ -20929,7 +20948,7 @@
         "sourceUrl": "https://github.com/langflow-ai/langflow",
         "sourceKind": "repo",
         "scope": "local",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
       },
       {
@@ -20952,9 +20971,9 @@
       }
     ],
     "id": "tool_langflow",
-    "nextReviewAt": "2026-12-23",
-    "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-12-16"
+    "nextReviewAt": "2027-03-20",
+    "lastVerifiedAt": "2026-12-20",
+    "updatedAt": "2026-12-20"
   },
   {
     "secondaryCategories": [],
@@ -21141,7 +21160,7 @@
       "hasWatermark": "unverified",
       "commercialUse": "unverified",
       "creditReset": "none",
-      "verifiedAt": "2026-09-24",
+      "verifiedAt": "2026-12-20",
       "summary": "Biblioteca con licencia Apache 2.0, sin cuotas propias. El coste es el del modelo que se conecte.",
       "limits": [
         "Licencia Apache 2.0",
@@ -21154,7 +21173,7 @@
           "condition": "biblioteca de código abierto; necesita un modelo",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-12",
+            "checkedAt": "2026-12-20",
             "scope": "local",
             "sourceUrl": "https://github.com/huggingface/smolagents",
             "sourceKind": "repo",
@@ -21199,7 +21218,7 @@
         "sourceUrl": "https://github.com/huggingface/smolagents",
         "sourceKind": "repo",
         "scope": "local",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "Apache-2.0 license"
       },
       {
@@ -21208,7 +21227,7 @@
         "sourceUrl": "https://github.com/huggingface/smolagents",
         "sourceKind": "repo",
         "scope": "local",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "smolagents is a library that enables you to run powerful agents in a few lines of code."
       },
       {
@@ -21240,9 +21259,9 @@
       }
     ],
     "id": "tool_smolagents",
-    "nextReviewAt": "2026-12-23",
-    "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-12-16"
+    "nextReviewAt": "2027-03-20",
+    "lastVerifiedAt": "2026-12-20",
+    "updatedAt": "2026-12-20"
   },
   {
     "secondaryCategories": [],
@@ -21298,7 +21317,7 @@
       "hasWatermark": "unverified",
       "commercialUse": "unverified",
       "creditReset": "none",
-      "verifiedAt": "2026-09-24",
+      "verifiedAt": "2026-12-20",
       "summary": "Código abierto con licencia Apache 2.0: se instala en tu equipo o servidor sin cuotas propias. El coste es el del modelo que se conecte.",
       "limits": [
         "Licencia Apache 2.0",
@@ -21311,7 +21330,7 @@
           "condition": "código abierto; necesita un modelo",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-12",
+            "checkedAt": "2026-12-20",
             "scope": "local",
             "sourceUrl": "https://github.com/letta-ai/letta",
             "sourceKind": "repo",
@@ -21363,7 +21382,7 @@
         "sourceUrl": "https://github.com/letta-ai/letta",
         "sourceKind": "repo",
         "scope": "local",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "Apache-2.0 license"
       },
       {
@@ -21372,11 +21391,11 @@
         "sourceUrl": "https://github.com/letta-ai/letta",
         "sourceKind": "repo",
         "scope": "local",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "Build stateful agents with memory that can learn and improve over time."
       },
       {
-        "checkedAt": "2026-12-16",
+        "checkedAt": "2026-12-20",
         "scope": "product",
         "field": "freePlan.requiresSignup",
         "outcome": "stated",
@@ -21404,9 +21423,9 @@
       }
     ],
     "id": "tool_letta",
-    "nextReviewAt": "2026-12-23",
-    "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-12-16"
+    "nextReviewAt": "2027-03-20",
+    "lastVerifiedAt": "2026-12-20",
+    "updatedAt": "2026-12-20"
   },
   {
     "secondaryCategories": [],
@@ -21466,7 +21485,7 @@
       "hasWatermark": "unverified",
       "commercialUse": "yes",
       "creditReset": "none",
-      "verifiedAt": "2026-09-24",
+      "verifiedAt": "2026-12-20",
       "summary": "Pesos descargables con licencia Apache 2.0, que la propia ficha presenta como apta para despliegue comercial. gpt-oss-20b funciona con 16 GB de memoria; gpt-oss-120b, en una GPU de 80 GB.",
       "limits": [
         "Pesos con licencia Apache 2.0",
@@ -21480,7 +21499,7 @@
           "condition": "pesos descargables, en tu equipo",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-12",
+            "checkedAt": "2026-12-20",
             "scope": "weights",
             "sourceUrl": "https://huggingface.co/openai/gpt-oss-120b",
             "sourceKind": "repo",
@@ -21492,7 +21511,7 @@
           "condition": "pesos descargables, en tu equipo",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-10-12",
+            "checkedAt": "2026-12-20",
             "scope": "weights",
             "sourceUrl": "https://huggingface.co/openai/gpt-oss-120b",
             "sourceKind": "repo",
@@ -21539,7 +21558,7 @@
         "sourceUrl": "https://huggingface.co/openai/gpt-oss-120b",
         "sourceKind": "repo",
         "scope": "weights",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "Permissive Apache 2.0 license: Build freely without copyleft restrictions or patent risk—ideal for experimentation, customization, and commercial deployment."
       },
       {
@@ -21548,7 +21567,7 @@
         "sourceUrl": "https://huggingface.co/openai/gpt-oss-120b",
         "sourceKind": "repo",
         "scope": "weights",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "License: apache-2.0"
       },
       {
@@ -21557,7 +21576,7 @@
         "sourceUrl": "https://huggingface.co/openai/gpt-oss-120b",
         "sourceKind": "repo",
         "scope": "weights",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "gpt-oss-120b — for production, general purpose, high reasoning use cases that fit into a single 80GB GPU (like NVIDIA H100 or AMD MI300X) (117B parameters with 5.1B active parameters) · gpt-oss-20b — for lower latency, and local or specialized use cases (21B parameters with 3.6B active parameters)"
       },
       {
@@ -21566,7 +21585,7 @@
         "sourceUrl": "https://huggingface.co/openai/gpt-oss-120b",
         "sourceKind": "repo",
         "scope": "weights",
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-20",
         "quote": "Welcome to the gpt-oss series, OpenAI’s open-weight models designed for powerful reasoning, agentic tasks, and versatile developer use cases."
       },
       {
@@ -21589,9 +21608,9 @@
       }
     ],
     "id": "tool_gpt-oss",
-    "nextReviewAt": "2026-12-23",
-    "lastVerifiedAt": "2026-09-24",
-    "updatedAt": "2026-12-16"
+    "nextReviewAt": "2027-03-20",
+    "lastVerifiedAt": "2026-12-20",
+    "updatedAt": "2026-12-20"
   },
   {
     "skillLevel": "intermediate",
