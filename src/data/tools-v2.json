@@ -10000,6 +10000,12 @@
         "kind": "other",
         "summary": "La tarjeta del plan gratuito marca ahora como incluidos Krea 3, el nuevo modelo propio, y Krea Agent, y deja de equiparar las 100 unidades diarias a una generación de Nano Banana 2. Krea no publica la fecha del cambio: el 17 de octubre de 2026 la tabla aún daba esa equivalencia y la ficha hablaba de Krea 2.",
         "sourceUrl": "https://www.krea.ai/pricing"
+      },
+      {
+        "date": "2026-12-20",
+        "kind": "free_plan_improved",
+        "sourceUrl": "https://www.krea.ai/pricing",
+        "summary": "La tabla de precios da ahora al plan gratuito acceso limitado a vídeo —unos 2 vídeos de 5 segundos al día con LTX-2—, a otros modelos de imagen y a 3D. Krea no publica la fecha del cambio: el 9 de noviembre de 2026 la tarjeta Free marcaba el vídeo y el 3D como no incluidos."
       }
     ],
     "affiliation": {
@@ -10025,16 +10031,18 @@
     ],
     "skillLevel": "intermediate",
     "freeModel": "credits",
-    "tagline": "Cien unidades al día con Krea 3, su modelo propio, y sin tarjeta; pero sin vídeo ni licencia comercial.",
-    "descriptionShort": "Estudio de imagen, vídeo y 3D en el navegador que reúne modelos propios y de terceros. Su plan gratuito da 100 unidades de cómputo al día con Krea 3, su modelo propio más reciente, y los modelos en tiempo real; no incluye vídeo ni la licencia comercial.",
-    "verdict": "Sirve para probar su modelo propio, Krea 3, y la generación en tiempo real: cien unidades al día y sin tarjeta. Lo demás —los modelos de terceros, el vídeo, el 3D y el permiso para usar el resultado en un trabajo— es de pago.",
+    "tagline": "Cien unidades al día: unas 5 imágenes con Krea 3 o 2 vídeos cortos, sin tarjeta y sin licencia comercial.",
+    "descriptionShort": "Estudio de imagen, vídeo y 3D en el navegador que reúne modelos propios y de terceros. Su plan gratuito da 100 unidades de cómputo al día: unas 5 imágenes con Krea 3, su modelo propio, o unos 2 vídeos cortos con LTX-2. No incluye la licencia comercial.",
+    "verdict": "Sirve para probar su modelo propio, Krea 3, y la generación en tiempo real, sin tarjeta; ahora también deja hacer un par de vídeos cortos al día. Lo que no da es permiso para usar el resultado en un trabajo: la licencia comercial empieza en el plan Basic.",
     "freePlan": {
-      "summary": "Plan gratuito con 100 unidades de cómputo al día. Incluye Krea 3, su modelo propio más reciente, Krea Agent, los modelos en tiempo real y un escalado limitado hasta 2K. La tabla marca como no incluidos el resto de modelos de imagen, los de vídeo, los de 3D, el entrenamiento LoRA, Krea Nodes, App Builder y la licencia comercial. No pide tarjeta.",
+      "summary": "Plan gratuito con 100 unidades de cómputo al día. Da para unas 5 imágenes al día con Krea 3, su modelo propio, o unos 2 vídeos cortos con LTX-2, además de Krea Agent, los modelos en tiempo real, un escalado limitado hasta 2K y cuotas pequeñas en otros modelos. No incluye la licencia comercial, Krea Nodes ni App Builder. No pide tarjeta.",
       "limits": [
         "100 unidades de cómputo al día",
-        "Incluye Krea 3, Krea Agent y los modelos en tiempo real",
-        "El resto de modelos de imagen, los de vídeo y los de 3D no están incluidos",
-        "Escalado limitado hasta 2K; el entrenamiento LoRA ya no está incluido (hasta octubre lo estaba, con 50 imágenes)",
+        "Krea 3, su modelo propio: unas 5 imágenes al día; también Krea Agent y los modelos en tiempo real",
+        "Vídeo limitado: unos 2 vídeos al día con LTX-2 (5 s, 512p); el resto de modelos de vídeo no entran",
+        "Otros modelos de imagen, 3D y sincronización de labios, limitados: la tabla da una cifra diaria para cada uno",
+        "Escalado limitado hasta 2K",
+        "Entrenamiento LoRA sin aclarar: la tabla lo marca como no incluido y a la vez da un entrenamiento al día",
         "Sin licencia comercial",
         "Sin Krea Nodes ni App Builder"
       ],
@@ -10044,11 +10052,11 @@
       "commercialUse": "no",
       "creditsAmount": "100 unidades/día",
       "creditReset": "daily",
-      "verifiedAt": "2026-11-09",
+      "verifiedAt": "2026-12-20",
       "includedCapabilities": [
         {
           "capability": "text-to-image",
-          "condition": "con Krea 3 y los modelos en tiempo real, dentro de las 100 unidades diarias",
+          "condition": "con Krea 3 (unas 5 imágenes al día) y los modelos en tiempo real, dentro de las 100 unidades diarias",
           "evidence": {
             "outcome": "stated",
             "checkedAt": "2026-10-23",
@@ -10081,12 +10089,21 @@
             "sourceKind": "pricing",
             "quote": "Free · 100 units / day · […] Limited image upscaling · Upscale images up to 2K resolution using our basic upscaling models. [En la tarjeta Free, lleva una marca de verificación. Leído en la tarjeta del plan Free el 23 de octubre de 2026: los iconos no tienen texto.]"
           }
+        },
+        {
+          "capability": "text-to-video",
+          "condition": "unos 2 vídeos al día con LTX-2 (5 s, 512p)",
+          "evidence": {
+            "outcome": "stated",
+            "checkedAt": "2026-12-20",
+            "scope": "product",
+            "sourceUrl": "https://www.krea.ai/pricing",
+            "sourceKind": "pricing",
+            "quote": "LTX-2 19B 5s, 512p~2 videos/day [tabla de generaciones de la página de precios, columna Free]"
+          }
         }
       ],
-      "excludedCapabilities": [
-        "text-to-video",
-        "video-editing"
-      ]
+      "excludedCapabilities": []
     },
     "capabilities": [
       "text-to-image",
@@ -10100,7 +10117,7 @@
     "startEffort": "signup",
     "startEffortReason": "Pide registro antes de generar y las unidades diarias van asociadas a la cuenta.",
     "scores": {
-      "freeReal": 3,
+      "freeReal": 4,
       "usefulness": 9,
       "ease": 7,
       "transparency": 8,
@@ -10126,27 +10143,27 @@
       {
         "field": "capabilities",
         "outcome": "stated",
-        "sourceUrl": "https://www.krea.ai/",
-        "sourceKind": "official",
-        "checkedAt": "2026-08-13",
-        "quote": "Generate — Text to Image · Realtime Image Generation · Text to Video · Motion Transfer · Text to 3D Object · Image to 3D Object. Edit — Upscaling · Background Remover · AI Image Editor · Frame Interpolation · Video Style Transfer · Video Upscaling",
+        "sourceUrl": "https://www.krea.ai/pricing",
+        "sourceKind": "pricing",
+        "checkedAt": "2026-12-20",
+        "quote": "Video Generation Generation counts. […] Image Generation Generation counts. […] Enhancer",
         "scope": "cloud"
       },
       {
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-20",
         "field": "freePlan.limits",
         "outcome": "stated",
         "scope": "product",
         "sourceUrl": "https://www.krea.ai/pricing",
         "sourceKind": "pricing",
-        "quote": "Free · 100 units / day · Krea 3 · Krea Agent · No credit card required · Full access to real-time models · All image models · All video models · All 3D & lipsync models · LoRA training · Limited image upscaling · Krea Nodes · App Builder · Commercial license [En la tarjeta Free llevan marca de verificación «Krea 3», «Krea Agent», «No credit card required», «Full access to real-time models» y «Limited image upscaling»; llevan una cruz «All image models», «All video models», «All 3D & lipsync models», «LoRA training», «Krea Nodes», «App Builder» y «Commercial license». Leído en la tarjeta del plan Free el 2026-11-09: los iconos no tienen texto.]"
+        "quote": "The Free plan costs $0 and comes with 100 compute units per day.Included: Krea 3, Krea Agent, No credit card required, Full access to real-time models, Limited image upscaling.Not included: Krea Bots, All image models, All video models, All 3D & lipsync models, LoRA training, Krea Nodes, App Builder, Early access to new features, Commercial license [Tabla «Features & Access», columna Free: Access to video models Limited; «Access to image models», «Access to 3D models» y «Access to lipsync models», «Limited»; «Commercial license», con aspa. Tabla de generaciones, columna Free: «Krea 3 ~5 images/day» y «LTX-2 19B 5s, 512p~2 videos/day». Leído el 2026-12-20: los iconos no tienen texto.]"
       },
       {
         "field": "freePlan.requiresCreditCard",
         "outcome": "stated",
         "sourceUrl": "https://www.krea.ai/pricing",
         "sourceKind": "pricing",
-        "checkedAt": "2026-09-15",
+        "checkedAt": "2026-12-20",
         "scope": "product",
         "quote": "No credit card required",
         "basis": "Aparece en la tarjeta del plan Free («100 units /day»)."
@@ -10166,24 +10183,15 @@
         "sourceUrl": "https://www.krea.ai/pricing",
         "sourceKind": "pricing",
         "scope": "product",
-        "checkedAt": "2026-09-21",
+        "checkedAt": "2026-12-20",
         "quote": "Commercial license — Use all generated content for commercial purposes including marketing, products, and client work.",
         "basis": "En la tarjeta del plan Free esa fila lleva el icono de equis (`lucide-x`), el mismo que marca «All image models» o «Krea Nodes»; en Basic y superiores lleva el de visto (`lucide-check`)."
-      },
-      {
-        "checkedAt": "2026-10-23",
-        "scope": "product",
-        "field": "freePlan.excludedCapabilities",
-        "outcome": "stated",
-        "sourceUrl": "https://www.krea.ai/pricing",
-        "sourceKind": "pricing",
-        "quote": "Free · 100 units / day · […] All video models [En la tarjeta Free, «All video models» lleva una cruz y no aparece ningún otro modelo de vídeo; Basic marca «Selected video models» y Pro y Max, «All video models». Leído en la tarjeta del plan Free el 23 de octubre de 2026: los iconos no tienen texto.]"
       }
     ],
-    "auditNotes": "commercialUse es «no» y no «unverified» porque la tabla lo declara explícitamente: «Commercial license» aparece con aspa en la columna Free y con visto en Basic, Pro y Max. Los precios de los planes de pago no están en el DOM de la página, así que el precio mínimo queda sin verificar.",
-    "nextReviewAt": "2026-12-20",
-    "lastVerifiedAt": "2026-11-09",
-    "updatedAt": "2026-11-09",
+    "auditNotes": "commercialUse es «no» y no «unverified» porque la tabla lo declara explícitamente: «Commercial license» aparece con aspa en la columna Free y con visto en Basic, Pro y Max. Los precios de los planes de pago no están en el DOM de la página, así que el precio mínimo queda sin verificar. 2026-12-20: su propia página dice dos cosas que encajan mal: la pregunta frecuente pone «All video models» entre lo no incluido, y la tabla da a Free «Access to video models Limited» y una cifra diaria con LTX-2. Se lee como «no todos, pero algunos». LoRA: «Access to LoRA Training» lleva aspa en Free, pero la fila «Train LoRA» de «Other Models» da «1 training/day» (leído en el navegador el 2026-12-20); queda sin aclarar.",
+    "nextReviewAt": "2027-01-20",
+    "lastVerifiedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
     "licences": {},
     "access": {}
   },
