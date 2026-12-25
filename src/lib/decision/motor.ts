@@ -30,6 +30,8 @@ import { INTENCIONES } from '@lib/search/intents';
 // ---------------------------------------------------------------------------
 
 export const IDS_DE_TAREA = [
+  'chat',
+  'crear-app',
   'programar',
   'transcribir',
   'quitar-fondo',
@@ -40,7 +42,6 @@ export const IDS_DE_TAREA = [
   'crear-musica',
   'generar-voz',
   'clonar-voz',
-  'agente',
   'modelo-de-lenguaje',
 ] as const;
 export type IdDeTarea = (typeof IDS_DE_TAREA)[number];
@@ -50,11 +51,14 @@ export type IdDeTarea = (typeof IDS_DE_TAREA)[number];
  *
  * Las capacidades salen de `INTENCIONES` y no se copian: si el buscador
  * aprende que «Generar vídeo» incluye otra capacidad, el motor lo aprende a la
- * vez. Fuera, por ahora: «Crear una aplicación» (se reconoce por tipo de
- * producto, y la inclusión gratuita se cita por capacidad) y «Usarlo por API»
- * (sólo una ficha tiene citado que su plan gratuito la incluya).
+ * vez. Fuera, por ahora: «Usarlo por API» (sólo una ficha tiene citado que su
+ * plan gratuito la incluya) y «Usar un agente que haga la tarea» (en 26 de 35
+ * no consta si el plan gratuito lo incluye, y las que quedaban eran bibliotecas
+ * de programación: una mala respuesta para quien quiere que algo trabaje solo).
  */
 const INTENCION_DE: Record<IdDeTarea, string> = {
+  chat: 'Elegir un modelo de lenguaje',
+  'crear-app': 'Programar con IA',
   programar: 'Programar con IA',
   transcribir: 'Transcribir audio a texto',
   'quitar-fondo': 'Quitar el fondo de una imagen',
@@ -65,8 +69,30 @@ const INTENCION_DE: Record<IdDeTarea, string> = {
   'crear-musica': 'Crear música',
   'generar-voz': 'Generar una voz',
   'clonar-voz': 'Clonar una voz',
-  agente: 'Usar un agente que haga la tarea',
   'modelo-de-lenguaje': 'Elegir un modelo de lenguaje',
+};
+
+/**
+ * Lo que el motor pregunta con más precisión que el buscador.
+ *
+ * El buscador amplía a propósito; una recomendación no puede. Con las
+ * capacidades solas, «una persona a cámara» ponía primero ElevenLabs, que
+ * dobla y no genera a nadie; «modelo de lenguaje» incluía Gamma, que hace
+ * presentaciones; y «programar» abría con Lovable y Bolt, que son para quien no
+ * programa (visto el 25 de diciembre de 2026). La categoría y el tipo de
+ * producto ya son datos de la ficha: aquí sólo se usan para separar.
+ */
+const CATEGORIAS_DE_CHAT = ['escritura', 'investigacion'];
+const CATEGORIAS_DE_MODELO = ['modelos', 'modelos-open-source'];
+const PRECISION: Partial<Record<IdDeTarea, { etiqueta?: string; capacidades?: readonly string[]; admite?: (f: FichaMotor) => boolean }>> = {
+  chat: { etiqueta: 'Preguntar y escribir con un chat', admite: (f) => CATEGORIAS_DE_CHAT.includes(f.categoria) },
+  'crear-app': { etiqueta: 'Crear una app o una web sin programar', admite: (f) => f.producto === 'app-builder' },
+  programar: { admite: (f) => f.producto !== undefined && f.producto !== 'app-builder' },
+  'persona-a-camara': { capacidades: ['avatar-video', 'lip-sync'] },
+  'modelo-de-lenguaje': {
+    etiqueta: 'Usar un modelo por API o en mi equipo',
+    admite: (f) => CATEGORIAS_DE_MODELO.includes(f.categoria),
+  },
 };
 
 /** Las que producen imagen, vídeo o audio: sólo en ellas tiene sentido preguntar por la marca de agua. */
@@ -86,12 +112,20 @@ export interface Tarea {
   etiqueta: string;
   capacidades: readonly string[];
   conMarcaDeAgua: boolean;
+  /** Además de la capacidad, qué clase de herramienta responde a la tarea. */
+  admite?: (ficha: FichaMotor) => boolean;
+}
+
+/** Si la herramienta sirve para la tarea, sea gratis o de pago. */
+export function haceLaTarea(ficha: FichaMotor, tarea: Tarea): boolean {
+  return ficha.capacidades.some((c) => tarea.capacidades.includes(c)) && (tarea.admite?.(ficha) ?? true);
 }
 
 export const TAREAS: readonly Tarea[] = IDS_DE_TAREA.flatMap((id) => {
   const intencion = INTENCIONES.find((i) => i.etiqueta === INTENCION_DE[id]);
   if (!intencion?.capacidades?.length) return [];
-  return [{ id, etiqueta: intencion.etiqueta, capacidades: intencion.capacidades, conMarcaDeAgua: CON_RESULTADO_QUE_SE_VE.has(id) }];
+  const { etiqueta = intencion.etiqueta, capacidades = intencion.capacidades, admite } = PRECISION[id] ?? {};
+  return [{ id, etiqueta, capacidades, conMarcaDeAgua: CON_RESULTADO_QUE_SE_VE.has(id), ...(admite ? { admite } : {}) }];
 });
 
 export function tareaPorId(id: string | null | undefined): Tarea | undefined {
@@ -113,13 +147,13 @@ export function tareaPorId(id: string | null | undefined): Tarea | undefined {
 export const IDS_DE_EXIGENCIA = ['sin-tarjeta', 'sin-registro', 'comercial', 'sin-marca', 'en-local', 'abierto'] as const;
 export type IdDeExigencia = (typeof IDS_DE_EXIGENCIA)[number];
 
-export const EXIGENCIAS: Record<IdDeExigencia, { etiqueta: string; dato: string; descartadas: string }> = {
-  'sin-tarjeta': { etiqueta: 'Sin dar una tarjeta', dato: 'Si pide tarjeta', descartadas: 'piden tarjeta' },
-  'sin-registro': { etiqueta: 'Sin registrarme', dato: 'Si pide registro', descartadas: 'piden registro' },
-  comercial: { etiqueta: 'Poder usarlo para trabajar (uso comercial)', dato: 'Si permite uso comercial', descartadas: 'no permiten uso comercial' },
-  'sin-marca': { etiqueta: 'Sin marca de agua', dato: 'Si pone marca de agua', descartadas: 'ponen marca de agua' },
-  'en-local': { etiqueta: 'Que funcione en mi equipo', dato: 'Si funciona en tu equipo', descartadas: 'sólo funcionan en la nube' },
-  abierto: { etiqueta: 'Que sea de código abierto', dato: 'Si es de código abierto', descartadas: 'no son de código abierto' },
+export const EXIGENCIAS: Record<IdDeExigencia, { etiqueta: string; /** Para títulos: «Transcribir audio a texto, sin tarjeta y con uso comercial». */ corta: string; dato: string; descartadas: string }> = {
+  'sin-tarjeta': { etiqueta: 'Sin dar una tarjeta', corta: 'sin tarjeta', dato: 'Si pide tarjeta', descartadas: 'piden tarjeta' },
+  'sin-registro': { etiqueta: 'Sin registrarme', corta: 'sin registro', dato: 'Si pide registro', descartadas: 'piden registro' },
+  comercial: { etiqueta: 'Poder usarlo para trabajar (uso comercial)', corta: 'con uso comercial', dato: 'Si permite uso comercial', descartadas: 'no permiten uso comercial' },
+  'sin-marca': { etiqueta: 'Sin marca de agua', corta: 'sin marca de agua', dato: 'Si pone marca de agua', descartadas: 'ponen marca de agua' },
+  'en-local': { etiqueta: 'Que funcione en mi equipo', corta: 'en mi equipo', dato: 'Si funciona en tu equipo', descartadas: 'sólo funcionan en la nube' },
+  abierto: { etiqueta: 'Que sea de código abierto', corta: 'de código abierto', dato: 'Si es de código abierto', descartadas: 'no son de código abierto' },
 };
 
 export const DONDE = ['navegador', 'ordenador', 'movil'] as const;
@@ -173,10 +207,15 @@ export interface FichaMotor {
   slug: string;
   nombre: string;
   vertical: string;
+  /** El slug de su categoría y su tipo de producto: separan tareas que comparten capacidad. */
+  categoria: string;
+  producto?: string;
   logo?: string;
   /** `nivelDeAcceso`: 0 gratis continuo · 1 para probar · 2 no sabemos · 3 de pago · 4 retirada. */
   nivel: number;
   acceso: string;
+  /** Da créditos y su página no dice si vuelven: va detrás de las que sí lo dicen. */
+  renovacionSinConfirmar?: boolean;
   esfuerzo: 'instant' | 'signup' | 'install' | 'technical';
   esfuerzoTexto: string;
   plataformas: readonly string[];
@@ -273,6 +312,7 @@ function comparar(donde: Donde | undefined) {
     return (
       a.dudas.length - b.dudas.length ||
       a.ficha.nivel - b.ficha.nivel ||
+      Number(a.ficha.renovacionSinConfirmar ?? false) - Number(b.ficha.renovacionSinConfirmar ?? false) ||
       encaja(a) - encaja(b) ||
       ESFUERZO[a.ficha.esfuerzo] - ESFUERZO[b.ficha.esfuerzo] ||
       (a.ficha.cuota ? 0 : 1) - (b.ficha.cuota ? 0 : 1) ||
@@ -309,7 +349,7 @@ export function decidir(fichas: readonly FichaMotor[], consulta: Consulta): Resp
 
   for (const ficha of fichas) {
     if (ficha.nivel === 4) continue;
-    if (!ficha.capacidades.some((c) => tarea.capacidades.includes(c))) continue;
+    if (!haceLaTarea(ficha, tarea)) continue;
 
     // 1. Un hecho comprobado en contra descarta. Cada ficha cuenta una vez,
     //    por la primera exigencia que no cumple.

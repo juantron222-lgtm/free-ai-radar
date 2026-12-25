@@ -76,6 +76,7 @@ export const GET: APIRoute = () => {
       changefreq: 'daily',
       priority: 0.8,
     },
+    { path: ROUTES.elegir, lastmod: newestVerification, changefreq: 'weekly', priority: 0.9 },
     { path: ROUTES.models, lastmod: masReciente(getToolsByCategory('modelos')), changefreq: 'weekly', priority: 0.8 },
     { path: ROUTES.agents, lastmod: masReciente(getToolsByCategory('agentes')), changefreq: 'weekly', priority: 0.8 },
     { path: ROUTES.collections, lastmod: newestVerification, changefreq: 'weekly', priority: 0.7 },

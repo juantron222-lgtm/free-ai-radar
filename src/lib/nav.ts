@@ -37,7 +37,7 @@ export const ROUTES = {
   models: '/modelos',
   agents: '/agentes',
   compare: '/comparar',
-  /** «Pregúntale al Radar». Sin enlazar desde ningún sitio hasta que Juan lo revise. */
+  /** «Pregúntale al Radar»: qué usar para una tarea, con tus condiciones. */
   elegir: '/elegir',
   collections: '/colecciones',
   collection: (slug: string) => `/colecciones/${slug}`,
@@ -199,6 +199,7 @@ export const FOOTER_NAV: ReadonlyArray<{ title: string; items: NavItem[] }> = [
     title: 'Descubrir',
     items: [
       { label: 'Todas las herramientas', href: ROUTES.tools },
+      { label: 'Pregúntale al Radar', href: ROUTES.elegir },
       ...VERTICALS.map((v) => ({ label: v.label, href: v.href })),
       { label: 'Categorías', href: ROUTES.categories },
       { label: 'Colecciones', href: ROUTES.collections },

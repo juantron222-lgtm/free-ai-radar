@@ -195,6 +195,19 @@ const description =
           </ul>
         </nav>
 
+        {/*
+          Para quien no sabe el nombre ni la clase, sólo lo que quiere hacer.
+          Las puertas piden una clase y la caja pide una palabra; esto pide una
+          tarea y tus condiciones, y contesta con herramientas concretas.
+        */}
+        <a class="hero-elegir" href={ROUTES.elegir}>
+          <span class="hero-elegir-textos">
+            <strong>¿No sabes cuál usar? Pregúntale al Radar</strong>
+            <span>Dinos qué quieres hacer y qué condiciones pones: sin tarjeta, para trabajar…</span>
+          </span>
+          <span class="hero-elegir-flecha" aria-hidden="true">→</span>
+        </a>
+
         <form class="hero-buscar" role="search" action={ROUTES.tools} method="get">
           {/*
             La etiqueta sigue ahí, para quien no ve la lupa.
@@ -805,6 +818,46 @@ const description =
   }
 
   .hero-ejemplo:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+  }
+
+  .hero-elegir {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-s);
+    margin-block: var(--space-xs);
+    padding: var(--space-xs) var(--space-s);
+    border: 1px solid var(--signal);
+    border-radius: var(--radius-l);
+    background: color-mix(in oklab, var(--signal) 8%, var(--surface));
+    color: var(--ink);
+    text-decoration: none;
+  }
+
+  .hero-elegir-textos {
+    display: grid;
+    gap: 0.125rem;
+    font-size: 0.875rem;
+  }
+
+  .hero-elegir strong {
+    font-size: 1rem;
+    color: var(--ink-strong);
+  }
+
+  .hero-elegir-flecha {
+    flex: none;
+    font-size: 1.25rem;
+    color: var(--signal-strong);
+  }
+
+  .hero-elegir:hover {
+    border-color: var(--signal-strong);
+  }
+
+  .hero-elegir:focus-visible {
     outline: 2px solid var(--focus);
     outline-offset: 2px;
   }

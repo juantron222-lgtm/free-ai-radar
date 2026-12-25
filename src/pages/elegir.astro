@@ -14,6 +14,7 @@ import {
   leerConsulta,
   TAREAS,
   urlDeConsulta,
+  type Consulta,
   type Resultado,
 } from '@lib/decision/motor';
 import { ROUTES } from '@lib/nav';
@@ -26,7 +27,8 @@ import { ROUTES } from '@lib/nav';
  * ni un kilobyte de script, y la respuesta es la misma URL que se comparte. El
  * coste por consulta es una función de Vercel, que a este tráfico es nada.
  *
- * Sin enlazar desde ningún sitio y con `noindex` hasta que Juan la revise.
+ * La portada de la herramienta se indexa; las respuestas no: son miles de
+ * combinaciones de las mismas fichas. Se comparten igual, con su propio título.
  */
 export const prerender = false;
 
@@ -39,7 +41,7 @@ const nombres = (rs: readonly { nombre: string }[]) => rs.map((r) => r.nombre).j
 const lista = (xs: readonly string[]) =>
   xs.length <= 1 ? xs.join('') : `${xs.slice(0, -1).join(', ')} y ${xs[xs.length - 1]}`;
 
-const pedidas = respuesta ? respuesta.exigencias.map((id) => EXIGENCIAS[id].etiqueta.toLowerCase()) : [];
+const pedidas = respuesta ? respuesta.exigencias.map((id) => EXIGENCIAS[id].corta) : [];
 const cumplenTodo = respuesta ? respuesta.recomendadas.length + respuesta.tambien.length : 0;
 const totalDescartadas = respuesta ? respuesta.descartadas.reduce((n, d) => n + d.fichas.length, 0) : 0;
 
@@ -47,9 +49,24 @@ const tituloRespuesta = respuesta
   ? `${respuesta.tarea.etiqueta}${pedidas.length ? `, ${lista(pedidas)}` : ''}`
   : '';
 
-const title = respuesta ? `${respuesta.tarea.etiqueta}: qué herramienta usar` : 'Pregúntale al Radar: qué IA usar para lo que quieres hacer';
+const title = respuesta ? `${tituloRespuesta}: qué IA usar` : 'Pregúntale al Radar: qué IA usar para lo que quieres hacer';
 const description =
   'Elige qué quieres hacer y qué condiciones pones. Te decimos qué herramientas lo cumplen según su página oficial, y qué no sabemos todavía.';
+/*
+ * Consultas ya montadas para quien llega sin saber qué marcar. Sólo salen las
+ * que hoy tienen respuesta: un ejemplo que lleva a «ninguna» no enseña nada.
+ */
+const EJEMPLOS: readonly { texto: string; consulta: Consulta }[] = [
+  { texto: 'Transcribir audio sin dar una tarjeta', consulta: { tarea: 'transcribir', exigencias: ['sin-tarjeta'] } },
+  { texto: 'Generar imágenes para usarlas en el trabajo', consulta: { tarea: 'generar-imagenes', exigencias: ['comercial'] } },
+  { texto: 'Generar imágenes sin registrarme', consulta: { tarea: 'generar-imagenes', exigencias: ['sin-registro'] } },
+  { texto: 'Crear música sin dar una tarjeta', consulta: { tarea: 'crear-musica', exigencias: ['sin-tarjeta'] } },
+  { texto: 'Un modelo en mi equipo con uso comercial', consulta: { tarea: 'modelo-de-lenguaje', exigencias: ['comercial', 'en-local'] } },
+];
+const ejemplos = consulta
+  ? []
+  : EJEMPLOS.filter((e) => decidir(fichasDelCatalogo(), e.consulta).recomendadas.length > 0);
+
 const crumbs = [
   { name: 'Inicio', path: ROUTES.home },
   { name: 'Pregúntale al Radar', path: ROUTES.elegir },
@@ -60,7 +77,7 @@ const sinExigencia = (id: (typeof IDS_DE_EXIGENCIA)[number]) =>
   consulta ? urlDeConsulta({ ...consulta, exigencias: consulta.exigencias.filter((x) => x !== id) }) : ROUTES.elegir;
 ---
 
-<BaseLayout title={title} description={description} crumbs={crumbs} migasEnCabecera noindex>
+<BaseLayout title={title} description={description} crumbs={crumbs} migasEnCabecera noindex={params.size > 0} canonicalQuery={consulta ? ['tarea', ...IDS_DE_EXIGENCIA, 'donde'] : []}>
   <CabeceraPagina titulo="Pregúntale al Radar" crumbs={crumbs}>
     <p class="cabecera-entradilla">
       Dinos qué quieres hacer y qué condiciones pones. Te decimos qué herramientas lo cumplen según lo
@@ -120,7 +137,13 @@ const sinExigencia = (id: (typeof IDS_DE_EXIGENCIA)[number]) =>
       <button type="submit" class="btn btn-primary elegir-enviar">Ver qué uso</button>
     </form>
 
-    <section id="respuesta" class="respuesta" aria-labelledby="respuesta-titulo" aria-live="polite">
+    <section
+      id="respuesta"
+      class="respuesta"
+      aria-labelledby="respuesta-titulo"
+      data-tarea={respuesta?.tarea.id}
+      data-pide={respuesta?.exigencias.join(',')}
+    >
       {tareaDesconocida && (
         <div class="aviso" role="status">
           <h2 id="respuesta-titulo">No conocemos esa tarea</h2>
@@ -130,6 +153,16 @@ const sinExigencia = (id: (typeof IDS_DE_EXIGENCIA)[number]) =>
 
       {!respuesta && !tareaDesconocida && (
         <div class="inicio">
+          {ejemplos.length > 0 && (
+            <nav class="ejemplos" aria-labelledby="ejemplos-t">
+              <h2 id="ejemplos-t">O empieza por una de estas</h2>
+              <ul>
+                {ejemplos.map((e) => (
+                  <li><a href={`${urlDeConsulta(e.consulta)}#respuesta`}>{e.texto}</a></li>
+                ))}
+              </ul>
+            </nav>
+          )}
           <h2 id="respuesta-titulo">Cómo decide</h2>
           <ul>
             <li>Sólo recomienda una herramienta si su página oficial dice que el plan gratuito incluye lo que quieres hacer.</li>
@@ -148,6 +181,9 @@ const sinExigencia = (id: (typeof IDS_DE_EXIGENCIA)[number]) =>
             {respuesta.posibles.length} sin confirmar · {totalDescartadas}{' '}
             {totalDescartadas === 1 ? 'descartada' : 'descartadas'} · {respuesta.siPagas.length} sólo pagando
           </p>
+          <div class="respuesta-acciones">
+            <button type="button" class="btn btn-secondary btn-sm" data-copiar-respuesta={consulta ? urlDeConsulta(consulta) : undefined} hidden>Copiar enlace a esta respuesta</button>
+          </div>
           {respuesta.ignoradas.length > 0 && (
             <p class="respuesta-nota">
               «{lista(respuesta.ignoradas.map((id) => EXIGENCIAS[id].etiqueta.toLowerCase()))}» no se ha tenido en
@@ -220,7 +256,7 @@ const sinExigencia = (id: (typeof IDS_DE_EXIGENCIA)[number]) =>
               <p class="vacio-titulo">Ninguna cumple todo lo que pides con datos comprobados.</p>
               {respuesta.vaciaPor ? (
                 <p>
-                  La condición que deja la respuesta vacía es «{EXIGENCIAS[respuesta.vaciaPor.exigencia].etiqueta.toLowerCase()}».{' '}
+                  La condición que deja la respuesta vacía es «{EXIGENCIAS[respuesta.vaciaPor.exigencia].corta}».{' '}
                   <a href={sinExigencia(respuesta.vaciaPor.exigencia)}>
                     Sin ella, {respuesta.vaciaPor.sinElla === 1 ? 'hay 1 que cumple' : `hay ${respuesta.vaciaPor.sinElla} que cumplen`}
                   </a>
@@ -295,12 +331,77 @@ const sinExigencia = (id: (typeof IDS_DE_EXIGENCIA)[number]) =>
   </div>
 </BaseLayout>
 
+{/*
+  Sin esto la página funciona igual: el botón nace oculto y sólo aparece si hay
+  JavaScript. La medición pasa por el aviso de cookies, como los filtros.
+*/}
+<script>
+  import { medir } from '@lib/client/uso';
+
+  const respuesta = document.querySelector<HTMLElement>('#respuesta[data-tarea]');
+  if (respuesta) {
+    medir('filtro', `tarea=${respuesta.dataset.tarea}`);
+    for (const id of (respuesta.dataset.pide ?? '').split(',').filter(Boolean)) medir('filtro', `pide=${id}`);
+  }
+
+  const boton = document.querySelector<HTMLButtonElement>('[data-copiar-respuesta]');
+  if (boton) {
+    const rotulo = boton.textContent;
+    boton.hidden = false;
+    boton.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(new URL(boton.dataset.copiarRespuesta || location.href, location.origin).href);
+        boton.textContent = 'Enlace copiado';
+      } catch {
+        boton.textContent = 'Copia la URL de la barra';
+      }
+      window.setTimeout(() => (boton.textContent = rotulo), 2000);
+    });
+  }
+</script>
+
 <style>
   /* Base a 375 px; sube con min-width. */
   .elegir {
+    padding-block-start: var(--space-m);
     display: grid;
     gap: var(--space-l);
     padding-block-end: var(--space-2xl);
+  }
+
+  .ejemplos {
+    margin-block-end: var(--space-m);
+  }
+
+  .ejemplos ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2xs);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .ejemplos a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    padding: 0.25rem 0.875rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-full);
+    background: var(--surface);
+    color: var(--ink);
+    font-size: 0.9375rem;
+    text-decoration: none;
+  }
+
+  .ejemplos a:hover {
+    border-color: var(--signal);
+    color: var(--signal-strong);
+  }
+
+  .respuesta-acciones {
+    margin-block: var(--space-2xs) var(--space-s);
   }
 
   .elegir-form {

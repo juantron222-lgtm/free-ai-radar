@@ -777,11 +777,22 @@ test.describe('Pregúntale al Radar', () => {
     await page.getByRole('button', { name: 'Ver qué uso' }).click();
 
     await expect(page).toHaveURL(/\/elegir\?tarea=transcribir&sin-tarjeta=1/);
-    await expect(page.getByRole('heading', { level: 2, name: /Transcribir audio a texto, sin dar una tarjeta/ })).toBeVisible();
+    await expect(page.getByRole('heading', { level: 2, name: /Transcribir audio a texto, sin tarjeta/ })).toBeVisible();
     // Cada recomendada dice por qué, y cada razón lleva su fuente.
     const primera = page.locator('.recomendada').first();
     await expect(primera.getByRole('heading', { name: 'Por qué' })).toBeVisible();
     await expect(primera.locator('.fuentecita').first()).toBeVisible();
+  });
+
+  test('se llega desde la portada, y la portada de la herramienta sí se indexa', async ({ page }) => {
+    await page.goto('/');
+    await page.getByRole('link', { name: /Pregúntale al Radar/ }).first().click();
+    await expect(page).toHaveURL(/\/elegir$/);
+    await expect(page.locator('meta[name="robots"]')).not.toHaveAttribute('content', /noindex/);
+    // Los ejemplos llevan siempre a una respuesta con recomendadas.
+    await page.getByRole('navigation', { name: /empieza por una de estas/ }).getByRole('link').first().click();
+    await expect(page.locator('.recomendada').first()).toBeVisible();
+    await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
   });
 
   test('una tarea desconocida lo dice, y no se indexa', async ({ page }) => {

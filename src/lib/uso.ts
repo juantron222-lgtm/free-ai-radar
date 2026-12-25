@@ -31,6 +31,9 @@ export const PARAMETROS_DE_FILTRO = [
   'oss',
   'fresh',
   'sort',
+  // De /elegir: qué tarea se pregunta y con qué condiciones.
+  'tarea',
+  'pide',
 ] as const;
 
 export const LARGO_MAXIMO_BUSQUEDA = 60;

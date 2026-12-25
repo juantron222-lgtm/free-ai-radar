@@ -4,6 +4,7 @@ import { construirFichasMotor } from '@lib/decision/fichas';
 import {
   decidir,
   EXIGENCIAS,
+  haceLaTarea,
   IDS_DE_EXIGENCIA,
   IDS_DE_TAREA,
   leerConsulta,
@@ -20,7 +21,7 @@ import {
  * El motor de decisión: las reglas que no puede romper nunca.
  *
  * Las pruebas de verdad corren sobre el catálogo real y sobre todas las
- * consultas posibles —las doce tareas por las 64 combinaciones de
+ * consultas posibles —cada tarea por las 64 combinaciones de
  * exigencias—, porque un motor que acierta en tres ejemplos y miente en el
  * cuarto es peor que no tener motor.
  */
@@ -108,7 +109,7 @@ describe('las reglas que no se rompen, en todas las consultas posibles', () => {
   it('no pierde ni repite ninguna herramienta', () => {
     for (const { respuesta } of TODAS) {
       const candidatas = fichas.filter(
-        (f) => f.nivel !== 4 && f.capacidades.some((c) => respuesta.tarea.capacidades.includes(c))
+        (f) => f.nivel !== 4 && haceLaTarea(f, respuesta.tarea)
       );
       const vistas = [
         ...aFavor(respuesta),
@@ -138,6 +139,33 @@ describe('casos que ya nos han pasado', () => {
     expect(aFavor(r).map((x) => x.ficha.slug)).not.toContain('elevenlabs');
   });
 
+  it('doblar no es poner a una persona a cámara', () => {
+    const r = decidir(fichas, { tarea: 'persona-a-camara', exigencias: [] });
+    expect(aFavor(r).map((x) => x.ficha.slug)).toContain('heygen');
+    expect(aFavor(r).map((x) => x.ficha.slug)).not.toContain('elevenlabs');
+  });
+
+  it('chat y modelos no se mezclan, y Gamma no es ninguna de las dos', () => {
+    const vistas = (tarea: 'chat' | 'modelo-de-lenguaje') =>
+      fichas.filter((f) => haceLaTarea(f, TAREAS.find((t) => t.id === tarea)!)).map((f) => f.slug);
+    expect(vistas('chat')).toEqual(expect.arrayContaining(['chatgpt', 'claude', 'google-gemini']));
+    expect(vistas('chat').filter((s) => vistas('modelo-de-lenguaje').includes(s))).toEqual([]);
+    expect([...vistas('chat'), ...vistas('modelo-de-lenguaje')]).not.toContain('gamma');
+  });
+
+  it('programar y crear una app no comparten herramientas', () => {
+    const vistas = (tarea: 'programar' | 'crear-app') =>
+      fichas.filter((f) => haceLaTarea(f, TAREAS.find((t) => t.id === tarea)!)).map((f) => f.slug);
+    expect(vistas('crear-app')).toContain('lovable');
+    expect(vistas('programar')).not.toContain('lovable');
+    expect(vistas('programar')).toContain('github-copilot');
+  });
+
+  it('una prueba que no se sabe si vuelve va detrás de los créditos que vuelven', () => {
+    const voz = aFavor(decidir(fichas, { tarea: 'generar-voz', exigencias: [] })).map((x) => x.ficha.slug);
+    expect(voz.indexOf('murf-ai')).toBeGreaterThan(voz.indexOf('fish-audio'));
+  });
+
   it('la marca de agua no cuenta en una tarea que no produce imagen, vídeo ni audio', () => {
     const r = decidir(fichas, { tarea: 'programar', exigencias: ['sin-marca'] });
     expect(r.exigencias).toEqual([]);
@@ -152,6 +180,7 @@ describe('con fichas de prueba', () => {
     slug,
     nombre: slug,
     vertical: 'Audio',
+    categoria: 'voz',
     nivel: 0,
     acceso: 'Gratis real',
     esfuerzo: 'instant',

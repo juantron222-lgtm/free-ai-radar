@@ -64,7 +64,7 @@ interface CrawlResult {
  * reached are silently unchecked, and the suite still reports green. Growing
  * the catalogue must never quietly shrink the coverage of this test.
  */
-const RUNAWAY_LIMIT = 250;
+const RUNAWAY_LIMIT = 800;
 
 /**
  * Walks the site breadth-first from `/`.
@@ -266,7 +266,7 @@ test.describe('rastreo del sitio', () => {
      * being cut off mid-crawl and reporting the pages it had not reached yet
      * as missing sections, which reads exactly like a broken site.
      */
-    test.setTimeout(6 * 60 * 1000);
+    test.setTimeout(9 * 60 * 1000);
 
     origin = new URL(baseURL ?? 'http://localhost:4321').origin;
     const context = await browser.newContext();

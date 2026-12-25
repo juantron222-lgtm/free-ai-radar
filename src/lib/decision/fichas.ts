@@ -112,8 +112,12 @@ function hechosDe(tool: Tool): Record<IdDeExigencia, Hecho> {
   };
 }
 
+const renovacionSinConfirmar = (tool: Tool): boolean =>
+  tool.freeModel === 'credits' && (tool.freePlan.creditReset ?? 'unknown') === 'unknown';
+
 function accesoDe(tool: Tool): string {
   if (tool.freeModel === 'credits' && tool.freePlan.creditReset === 'one_off') return 'Créditos gratis de una sola vez';
+  if (renovacionSinConfirmar(tool)) return 'Créditos gratis; no consta si se renuevan';
   return FREE_MODELS.find((m) => m.id === tool.freeModel)?.label ?? 'Sin comprobar';
 }
 
@@ -134,6 +138,9 @@ export function construirFichasMotor(tools: readonly Tool[]): FichaMotor[] {
       slug: tool.slug,
       nombre: tool.name,
       vertical: getCategory(tool.categorySlug)?.name ?? tool.categorySlug,
+      categoria: tool.categorySlug,
+      ...(tool.productType ? { producto: tool.productType } : {}),
+      ...(renovacionSinConfirmar(tool) ? { renovacionSinConfirmar: true } : {}),
       ...(logo ? { logo } : {}),
       nivel: nivelDeAcceso(tool),
       acceso: accesoDe(tool),
