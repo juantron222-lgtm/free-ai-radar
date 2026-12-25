@@ -16575,9 +16575,19 @@
     "cons": [],
     "bestFor": [],
     "notFor": [],
-    "alternatives": [],
+    "alternatives": [
+      "ltx-2",
+      "wan-2-2"
+    ],
     "alternativeNames": [],
-    "changelog": [],
+    "changelog": [
+      {
+        "date": "2026-12-25",
+        "kind": "shutdown",
+        "sourceUrl": "https://huggingface.co/genmo",
+        "summary": "Genmo ya no tiene públicos el código ni los pesos de Mochi 1: su cuenta de GitHub no muestra repositorios y la de Hugging Face, ningún modelo. Lo vimos el 25 de diciembre de 2026; Genmo no publica desde cuándo."
+      }
+    ],
     "affiliation": {
       "isAffiliate": false
     },
@@ -16590,7 +16600,7 @@
     "slug": "mochi-1",
     "name": "Mochi 1",
     "kind": "model",
-    "verification": "verified",
+    "verification": "discontinued",
     "categorySlug": "video",
     "officialUrl": "https://github.com/genmoai/mochi",
     "repoUrl": "https://github.com/genmoai/mochi",
@@ -16601,23 +16611,23 @@
       "linux"
     ],
     "freeModel": "open_source",
-    "tagline": "Apache 2.0 a 480p, y por debajo de 20 GB si se ejecuta desde ComfyUI.",
-    "descriptionShort": "Modelo de vídeo de Genmo con licencia Apache 2.0 y 10.000 millones de parámetros. Genera a 480p. El repositorio pide unos 60 GB de VRAM, pero apunta que la optimización de ComfyUI lo baja por debajo de 20 GB.",
-    "verdict": "La nota de ComfyUI es lo interesante: es la diferencia entre necesitar una GPU de centro de datos y poder usarlo en un equipo bueno de sobremesa.",
+    "tagline": "Genmo ha retirado el repositorio y los pesos; queda la copia de Comfy Org.",
+    "descriptionShort": "Modelo de vídeo de Genmo, de octubre de 2024, con licencia Apache 2.0. En diciembre de 2026 Genmo ya no tiene repositorios ni modelos públicos en GitHub ni en Hugging Face. Comfy Org conserva una copia de los pesos para ComfyUI con la misma licencia.",
+    "verdict": "No empieces nada nuevo con él: Genmo se ha pasado a la robótica y ya no publica ni el código ni los pesos. Si lo necesitas, la copia de Comfy Org funciona desde ComfyUI; para empezar de cero, mira LTX-2.5 o Wan 2.2.",
     "freePlan": {
-      "summary": "Pesos bajo licencia Apache 2.0, descrita en el repositorio como permisiva. Genera a 480p. Unos 60 GB de VRAM en una sola GPU según el repositorio, o menos de 20 GB con la optimización de ComfyUI.",
+      "summary": "El repositorio oficial y los pesos de Genmo ya no son públicos. Comfy Org mantiene en Hugging Face una copia para ComfyUI con licencia Apache 2.0. Generaba a 480p y, según el repositorio original, pedía unos 60 GB de VRAM, o menos de 20 GB con ComfyUI.",
       "limits": [
+        "El repositorio y los pesos oficiales ya no están publicados",
+        "Queda la copia de Comfy Org para ComfyUI, con licencia Apache 2.0",
         "Genera a 480p",
-        "≈60 GB de VRAM en una sola GPU con este repositorio",
-        "Menos de 20 GB con la optimización de ComfyUI",
-        "Versión preliminar: distorsiones con movimiento extremo, orientada a estilos fotorrealistas"
+        "Menos de 20 GB de VRAM con ComfyUI, según el repositorio original"
       ],
       "requiresSignup": "no",
       "requiresCreditCard": "no",
       "hasWatermark": "unverified",
       "commercialUse": "yes",
       "creditReset": "none",
-      "verifiedAt": "2026-11-22",
+      "verifiedAt": "2026-12-25",
       "includedCapabilities": [
         {
           "capability": "text-to-video",
@@ -16661,6 +16671,13 @@
         "kind": "docs",
         "publisher": "www.genmo.ai",
         "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://huggingface.co/Comfy-Org/Mochi-Preview",
+        "label": "Copia de los pesos para ComfyUI",
+        "kind": "repo",
+        "publisher": "huggingface.co",
+        "checkedAt": "2026-12-25"
       }
     ],
     "evidence": [
@@ -16692,9 +16709,9 @@
         "quote": "Licensed under the Apache 2.0 license, a preview of Mochi 1 is freely available for personal and commercial use."
       }
     ],
-    "nextReviewAt": "2027-02-20",
-    "lastVerifiedAt": "2026-11-22",
-    "updatedAt": "2026-12-16",
+    "nextReviewAt": "2027-03-15",
+    "lastVerifiedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
     "skillLevel": "beginner",
     "licences": {
       "code": "Apache-2.0",
