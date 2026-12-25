@@ -1,5 +1,230 @@
 [
   {
+    "id": "news-2026-12-23-cohere-aleph-alpha",
+    "slug": "cohere-y-aleph-alpha-ya-son-una-empresa",
+    "title": "Cohere y la alemana Aleph Alpha completan su fusión y seguirán con el nombre de Cohere",
+    "author": "Redacción de Free AI Radar",
+    "summary": "Cohere anunció el 23 de diciembre que su unión con Aleph Alpha, empresa alemana de IA, está cerrada y con los permisos de los reguladores. Funcionarán como una sola compañía bajo la marca Cohere. Ilhan Scheer dirigirá las operaciones y Samuel Weinbach, la investigación. La empresa seguirá invirtiendo en Canadá y Alemania como centros estratégicos.",
+    "impact": "Para quien usa herramientas de IA gratis no cambia nada hoy: el anuncio habla de gobiernos, bancos, sanidad e industria, no de un producto para particulares. Importa por otra cosa. Aleph Alpha era uno de los nombres europeos de la IA y pasa a llamarse Cohere, con Canadá y Alemania como centros de investigación y producto. El texto no da el importe de la operación ni dice qué pasa con los productos que Aleph Alpha ya tenía.",
+    "category": "empresa-mercado",
+    "eventType": "anuncio",
+    "availability": "unknown",
+    "publishedAt": "2026-12-23",
+    "checkedAt": "2026-12-25",
+    "officialUrl": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+    "sources": [
+      {
+        "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+        "kind": "official",
+        "label": "Cohere and Aleph Alpha complete business combination",
+        "checkedAt": "2026-12-25",
+        "publisher": "cohere.com"
+      }
+    ],
+    "relatedTools": [],
+    "affectsFreePlan": "unverified",
+    "verification": "verified",
+    "status": "published",
+    "unconfirmed": [],
+    "frontPage": true
+  },
+  {
+    "id": "news-2026-12-22-heygen-condiciones",
+    "slug": "heygen-propiedad-videos-plan-gratuito",
+    "title": "HeyGen se queda la propiedad de los vídeos del plan gratuito y podrá cederlos para entrenar otras IA",
+    "author": "Redacción de Free AI Radar",
+    "summary": "HeyGen cambió sus condiciones con fecha del 22 de diciembre. Los vídeos generados con el plan gratuito pasan a ser propiedad de HeyGen, que podrá usarlos, venderlos o cederlos. Lo que subas y generes gratis también podrá entregarse a otras empresas para entrenar sus modelos de IA. Lo que ya estaba prohibido sigue igual: nada de uso comercial, anuncios ni encargos de clientes con el plan gratuito. En los planes de pago, los vídeos son tuyos.",
+    "impact": "Piénsatelo antes de subir tu cara, tu voz o material de otra persona a una cuenta gratuita. Hasta ahora HeyGen se reservaba tu contenido para entrenar sus propios modelos; la novedad es que también puede cederlo a terceros. Las condiciones ponen dos límites: el consentimiento, donde la ley lo exija, y los datos personales que trata por encargo de un cliente. Si quieres los vídeos para trabajar, hace falta un plan de pago, igual que antes.",
+    "category": "plan-gratuito",
+    "eventType": "actualizacion",
+    "availability": "available",
+    "publishedAt": "2026-12-22",
+    "checkedAt": "2026-12-25",
+    "officialUrl": "https://www.heygen.com/terms",
+    "sources": [
+      {
+        "url": "https://www.heygen.com/terms",
+        "kind": "official",
+        "label": "HeyGen Terms of Service",
+        "checkedAt": "2026-12-25",
+        "publisher": "heygen.com"
+      }
+    ],
+    "relatedTools": [
+      "heygen"
+    ],
+    "affectsFreePlan": "yes",
+    "verification": "verified",
+    "status": "published",
+    "unconfirmed": [],
+    "frontPage": true
+  },
+  {
+    "id": "news-2026-12-21-claude-5-6",
+    "slug": "claude-sonnet-5-6-en-el-plan-gratuito",
+    "title": "Claude estrena Opus 5.6 y Sonnet 5.6, y el segundo pasa a ser el modelo del plan gratuito",
+    "author": "Redacción de Free AI Radar",
+    "summary": "Anthropic lanzó el 21 de diciembre dos modelos, Claude Opus 5.6 y Claude Sonnet 5.6. Sonnet 5.6 es desde ese día el modelo por defecto en el plan gratuito de claude.ai; Opus 5.6 se queda en los planes de pago. En la API cuestan lo mismo que sus antecesores: 4 $ por millón de tokens de entrada y 20 $ de salida Opus, y 2 $ y 10 $ Sonnet.",
+    "impact": "Si usas Claude gratis, no tienes que hacer nada: el cambio de modelo ya está puesto. Anthropic dice que las respuestas de Sonnet 5.6 se leen mejor que las de Sonnet 5.5, y eso sale de sus propias pruebas. La contrapartida la cuenta la misma página: los filtros en biología, ciberseguridad, criptografía y una parte de la investigación en IA son estrictos de salida y desviarán algunas peticiones a un modelo anterior. Si programas con la API, ojo: el razonamiento ya no se puede apagar.",
+    "category": "modelo-lenguaje",
+    "eventType": "lanzamiento",
+    "availability": "available",
+    "publishedAt": "2026-12-21",
+    "checkedAt": "2026-12-25",
+    "officialUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "sources": [
+      {
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "kind": "official",
+        "label": "Claude Opus 5.6 and Claude Sonnet 5.6",
+        "checkedAt": "2026-12-25",
+        "publisher": "anthropic.com"
+      }
+    ],
+    "relatedTools": [
+      "claude",
+      "claude-opus-5",
+      "claude-sonnet-5"
+    ],
+    "affectsFreePlan": "yes",
+    "verification": "verified",
+    "status": "published",
+    "unconfirmed": [],
+    "frontPage": true
+  },
+  {
+    "id": "news-2026-12-18-gemini-helium",
+    "slug": "gemini-helium-para-todos-en-la-app",
+    "title": "Gemini Helium llega a la app de Gemini para todos los usuarios y también a la API",
+    "author": "Redacción de Free AI Radar",
+    "summary": "Google presentó el 18 de diciembre Gemini Helium, un modelo pensado para ir rápido y gastar poco. Está en la app de Gemini para todos los usuarios, en la API, en Google AI Studio y en Antigravity; en el Modo IA del buscador, sólo para suscriptores de Google AI Pro y Ultra. Por API cuesta 1,50 $ por millón de tokens de entrada y 7,50 $ de salida, con una ventana de contexto de un millón de tokens.",
+    "impact": "Si usas la app de Gemini sin pagar, lo tienes desde el primer día, aunque Google no dice en el anuncio cuántos mensajes te da. Será además el modelo por defecto de su nuevo agente. Google afirma que iguala a Gemini 4 Hydrogen gastando más de un 40 % menos de tokens de salida: es su medición, y el precio por token es el mismo que tenía Hydrogen, así que el ahorro depende de que esa cuenta se cumpla en tu caso.",
+    "category": "modelo-lenguaje",
+    "eventType": "lanzamiento",
+    "availability": "available",
+    "publishedAt": "2026-12-18",
+    "checkedAt": "2026-12-25",
+    "officialUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "sources": [
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "kind": "official",
+        "label": "Introducing Gemini Helium",
+        "checkedAt": "2026-12-25",
+        "publisher": "blog.google"
+      }
+    ],
+    "relatedTools": [
+      "google-gemini",
+      "gemini-4-hydrogen"
+    ],
+    "affectsFreePlan": "yes",
+    "verification": "verified",
+    "status": "published",
+    "unconfirmed": [],
+    "frontPage": true
+  },
+  {
+    "id": "news-2026-12-18-gpt-live-1-2",
+    "slug": "gpt-live-1-2-voz-que-ve-por-la-camara",
+    "title": "La voz de ChatGPT ya mira por la cámara mientras habla; el plan gratuito estrena una versión más ligera",
+    "author": "Redacción de Free AI Radar",
+    "summary": "OpenAI lanzó el 18 de diciembre GPT-Live-1.2, el modelo de voz de ChatGPT que escucha, habla y ve a la vez. Es el modelo por defecto en Plus, Pro, Business y Enterprise, con vídeo en directo y pantalla compartida en iOS y Android. Los planes Free y Go reciben otra versión, GPT-Live-1.2 Quip. Llegan además 15 voces nuevas, entre ellas en español de España. También está en la API.",
+    "impact": "En el anuncio, el vídeo en directo y compartir pantalla aparecen con los planes de pago; de Quip, la versión de Free y Go, sólo cuenta que entiende mejor el audio y sigue mejor las instrucciones que la anterior. Si pagas, sirve para apuntar a un mueble a medio montar o a una carta en otro idioma y preguntar en voz alta. Con cuidado: OpenAI avisa de que puede perderse movimientos rápidos, leer mal la letra pequeña o dar por hecho un paso que te has saltado.",
+    "category": "audio",
+    "eventType": "lanzamiento",
+    "availability": "available",
+    "publishedAt": "2026-12-18",
+    "checkedAt": "2026-12-25",
+    "officialUrl": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "sources": [
+      {
+        "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+        "kind": "official",
+        "label": "Introducing GPT-Live-1.2 with full-duplex video",
+        "checkedAt": "2026-12-25",
+        "publisher": "openai.com"
+      }
+    ],
+    "relatedTools": [
+      "chatgpt"
+    ],
+    "affectsFreePlan": "yes",
+    "verification": "verified",
+    "status": "published",
+    "unconfirmed": [],
+    "frontPage": true
+  },
+  {
+    "id": "news-2026-12-17-mistral-5",
+    "slug": "mistral-5-nano-y-flash-pesos-abiertos",
+    "title": "Mistral abre los pesos de Mistral 5 Nano y Flash, gratis salvo que ganes mucho dinero con ellos",
+    "author": "Redacción de Free AI Radar",
+    "summary": "Mistral publicó el 17 de diciembre las versiones preliminares de Mistral 5 Nano, de 95.000 millones de parámetros, y Mistral 5 Flash, de 422.000 millones, hechas con NVIDIA. Los pesos se descargan de Hugging Face y los dos modelos están también en su API: Nano a 0,105 $ por millón de tokens de entrada y 0,30 $ de salida, y Flash a 0,21 $ y 0,60 $. En su aplicación, Mistral Vibe, son para usuarios de pago.",
+    "impact": "Abierto, con letra pequeña: la licencia es una MIT modificada y Mistral la resume en que se usan gratis salvo que ganes mucho dinero con ellos, como quien aloja modelos o una empresa grande. Si es tu caso, lee la licencia antes. Tampoco son para un portátil: el pequeño está pensado para una GPU NVIDIA Hopper, que es material de centro de datos. Y son versiones preliminares; la propia empresa dice que vendrán mejoras pronto.",
+    "category": "local-open-source",
+    "eventType": "preview-beta",
+    "availability": "preview",
+    "publishedAt": "2026-12-17",
+    "checkedAt": "2026-12-25",
+    "officialUrl": "https://mistral.ai/news/mistral-5/",
+    "sources": [
+      {
+        "url": "https://mistral.ai/news/mistral-5/",
+        "kind": "official",
+        "label": "Mistral 5. Nano and Flash",
+        "checkedAt": "2026-12-25",
+        "publisher": "mistral.ai"
+      }
+    ],
+    "relatedTools": [
+      "mistral-large-4"
+    ],
+    "affectsFreePlan": "unverified",
+    "verification": "verified",
+    "status": "published",
+    "unconfirmed": [],
+    "frontPage": true
+  },
+  {
+    "id": "news-2026-12-17-suno-spin",
+    "slug": "suno-spin-cambia-la-cancion-en-tiempo-real",
+    "title": "Suno estrena Spin: cambias la canción mientras suena, y entra en todos los planes",
+    "author": "Redacción de Free AI Radar",
+    "summary": "Suno presentó el 17 de diciembre Spin, otra forma de crear música en su aplicación para iOS y Android. Partes de un ambiente, un género o una canción tuya y vas cambiándola sobre la marcha: otra voz, otro ritmo, otra letra, más bajo o menos piano. Cuando pulsas «Done», genera la siguiente canción con todo lo que has añadido. Todos los planes incluyen una cantidad mensual de Spin, aparte de los créditos de canciones.",
+    "impact": "Lo bueno para quien no paga es que no gasta los 50 créditos diarios del plan gratuito: va en una cuenta aparte que se renueva cada mes. Lo que el anuncio no dice es cuánto da cada plan. Y lo demás del plan gratuito no cambia: la página de precios sigue dejándolo sin descargas mensuales y sin derechos comerciales.",
+    "category": "audio",
+    "eventType": "lanzamiento",
+    "availability": "available",
+    "publishedAt": "2026-12-17",
+    "checkedAt": "2026-12-25",
+    "officialUrl": "https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno",
+    "sources": [
+      {
+        "url": "https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno",
+        "kind": "official",
+        "label": "Start a Spin: a new way to create on Suno",
+        "checkedAt": "2026-12-25",
+        "publisher": "suno.com"
+      },
+      {
+        "url": "https://suno.com/pricing",
+        "kind": "pricing",
+        "label": "Suno Pricing",
+        "checkedAt": "2026-12-25",
+        "publisher": "suno.com"
+      }
+    ],
+    "relatedTools": [
+      "suno-ai"
+    ],
+    "affectsFreePlan": "yes",
+    "verification": "verified",
+    "status": "published",
+    "unconfirmed": [],
+    "frontPage": true
+  },
+  {
     "id": "news-2026-12-10-gemini-transcribe-1",
     "slug": "gemini-transcribe-1-y-los-subtitulos-de-youtube",
     "title": "Gemini Transcribe 1 pasa a los subtítulos automáticos de todo YouTube",
