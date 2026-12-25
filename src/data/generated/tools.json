@@ -10864,7 +10864,9 @@
     "languages": [
       "en"
     ],
-    "privacy": {},
+    "privacy": {
+      "trainsOnUserData": "yes"
+    },
     "descriptionLong": "",
     "pros": [],
     "cons": [],
@@ -10872,7 +10874,14 @@
     "notFor": [],
     "alternatives": [],
     "alternativeNames": [],
-    "changelog": [],
+    "changelog": [
+      {
+        "date": "2026-12-22",
+        "kind": "free_plan_reduced",
+        "sourceUrl": "https://www.heygen.com/terms",
+        "summary": "Las condiciones nuevas dejan en propiedad de HeyGen los vídeos generados con el plan gratuito y permiten ceder ese contenido a terceros para entrenar modelos de IA. El uso comercial ya estaba prohibido en el plan gratuito."
+      }
+    ],
     "affiliation": {
       "isAffiliate": false
     },
@@ -10895,33 +10904,35 @@
       "web"
     ],
     "freeModel": "credits",
-    "tagline": "Tres vídeos con avatar al mes, de hasta un minuto.",
-    "descriptionShort": "Vídeo con avatares digitales, traducción con sincronía labial y doblaje. Su plan gratuito permite tres vídeos al mes de hasta un minuto; quitar la marca de agua es de pago.",
-    "verdict": "La opción a mirar si lo que necesitas es una persona hablando a cámara sin grabarla. Tres vídeos al mes dan para probar el formato, no para producir con él.",
+    "tagline": "Tres vídeos con avatar al mes, de hasta un minuto y sin uso comercial.",
+    "descriptionShort": "Vídeo con avatares digitales, traducción con sincronía labial y doblaje. Su plan gratuito permite tres vídeos al mes de hasta un minuto, con marca de agua y sólo para uso personal: no se pueden usar con fines comerciales.",
+    "verdict": "La opción a mirar si lo que necesitas es una persona hablando a cámara sin grabarla. Pero el plan gratuito es sólo para probar: los vídeos son propiedad de HeyGen y no se pueden usar para trabajar. Para eso hace falta un plan de pago.",
     "freePlan": {
-      "summary": "Plan gratuito con 3 vídeos al mes, con marca de agua, de hasta 1 minuto, con Avatar 6 y Video Agent, más de 500 presentadores de catálogo y un avatar propio. La eliminación de la marca de agua es de pago. El más barato es Creator, 29 $/mes con 600 créditos.",
+      "summary": "Plan gratuito con 3 vídeos al mes, con marca de agua, de hasta 1 minuto, con Avatar 6 y Video Agent, más de 500 presentadores de catálogo y un avatar propio. La eliminación de la marca de agua es de pago. El más barato es Creator, 29 $/mes con 600 créditos. Lo que generes gratis sólo se puede usar de forma personal y no comercial y, desde el 22 de diciembre de 2026, es propiedad de HeyGen.",
       "limits": [
         "3 vídeos al mes, con marca de agua",
         "Hasta 1 minuto por vídeo",
         "Incluye Avatar 6 y Video Agent",
         "1 avatar propio y más de 500 presentadores de catálogo",
         "La eliminación de marca de agua es de pago",
+        "Uso comercial NO permitido: los vídeos gratuitos son propiedad de HeyGen",
+        "Lo que subas y generes gratis puede servir para entrenar modelos, también de terceros",
         "Plan de pago más barato: Creator, 29 $/mes (600 créditos)"
       ],
       "requiresSignup": "yes",
       "requiresCreditCard": "no",
       "hasWatermark": "yes",
-      "commercialUse": "yes",
+      "commercialUse": "no",
       "creditsAmount": "3 vídeos/mes",
       "creditReset": "monthly",
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-12-25",
       "includedCapabilities": [
         {
           "capability": "avatar-video",
           "condition": "3 vídeos al mes, de hasta 1 minuto, con marca de agua",
           "evidence": {
             "outcome": "stated",
-            "checkedAt": "2026-11-20",
+            "checkedAt": "2026-12-25",
             "scope": "product",
             "sourceUrl": "https://www.heygen.com/pricing",
             "sourceKind": "pricing",
@@ -10950,31 +10961,31 @@
         "label": "Web oficial",
         "kind": "official",
         "publisher": "heygen.com",
-        "checkedAt": "2026-11-20"
+        "checkedAt": "2026-12-25"
       },
       {
         "url": "https://www.heygen.com/pricing",
         "label": "Página oficial de precios",
         "kind": "pricing",
         "publisher": "heygen.com",
-        "checkedAt": "2026-11-20"
+        "checkedAt": "2026-12-25"
       },
       {
         "url": "https://www.heygen.com/terms",
         "label": "Condiciones de uso",
         "kind": "docs",
-        "checkedAt": "2026-11-20"
+        "checkedAt": "2026-12-25"
       },
       {
         "url": "https://help.heygen.com/en/articles/11057301-how-to-remove-the-heygen-watermark",
         "label": "Centro de ayuda oficial",
         "kind": "docs",
-        "checkedAt": "2026-11-20"
+        "checkedAt": "2026-12-25"
       }
     ],
     "evidence": [
       {
-        "checkedAt": "2026-11-20",
+        "checkedAt": "2026-12-25",
         "scope": "product",
         "field": "freePlan.limits",
         "outcome": "stated",
@@ -10987,7 +10998,7 @@
         "outcome": "stated",
         "sourceUrl": "https://www.heygen.com/pricing",
         "sourceKind": "pricing",
-        "checkedAt": "2026-12-08",
+        "checkedAt": "2026-12-25",
         "quote": "Avatar Lipsync, our proven AI Avatar engine […] Video Translation & Languages […] limited trial access to premium features like Avatar 6, Video Agent, and lip-sync translation",
         "scope": "cloud"
       },
@@ -10996,7 +11007,7 @@
         "outcome": "stated",
         "sourceUrl": "https://www.heygen.com/pricing",
         "sourceKind": "pricing",
-        "checkedAt": "2026-12-05",
+        "checkedAt": "2026-12-25",
         "scope": "product",
         "quote": "You can try HeyGen's AI video generator for free, no credit card required."
       },
@@ -11005,9 +11016,9 @@
         "outcome": "stated",
         "sourceUrl": "https://www.heygen.com/terms",
         "sourceKind": "terms",
-        "checkedAt": "2026-11-20",
+        "checkedAt": "2026-12-25",
         "scope": "product",
-        "quote": "As between HeyGen and you, you own all rights in your User Input or User Output, and does not restrict your ability to use User Output for your own purposes (including for commercial purposes)"
+        "quote": "HeyGen retains ownership of all User Output generated under a Free Plan and grants you a limited, non-exclusive, non-transferable, revocable license to your User Output generated under a Free Plan solely for personal, non-commercial, and internal evaluation purposes."
       },
       {
         "field": "freePlan.hasWatermark",
@@ -11015,16 +11026,26 @@
         "sourceUrl": "https://help.heygen.com/en/articles/11057301-how-to-remove-the-heygen-watermark",
         "sourceKind": "help",
         "scope": "product",
-        "checkedAt": "2026-11-20",
+        "checkedAt": "2026-12-25",
         "quote": "Free user videos automatically include the HeyGen watermark without the option for removal."
+      },
+      {
+        "checkedAt": "2026-12-25",
+        "scope": "product",
+        "field": "privacy.trainsOnUserData",
+        "outcome": "stated",
+        "sourceUrl": "https://www.heygen.com/terms",
+        "sourceKind": "terms",
+        "quote": "“Training Purposes” includes licensing or otherwise providing such Eligible Free Plan Content to third parties to develop, train, fine-tune, evaluate, test, improve or otherwise modify their own artificial intelligence and machine learning models."
       }
     ],
-    "nextReviewAt": "2027-01-19",
-    "lastVerifiedAt": "2026-11-20",
-    "updatedAt": "2026-11-20",
+    "nextReviewAt": "2027-02-12",
+    "lastVerifiedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
     "skillLevel": "beginner",
     "licences": {},
-    "access": {}
+    "access": {},
+    "auditNotes": "Corrección del 25 de diciembre de 2026: la ficha decía que el plan gratuito permitía uso comercial. Era un error nuestro: la frase citada era la de los planes de pago, y la sección 4 de las condiciones ya lo prohibía para el gratuito, al menos desde las del 16 de octubre de 2026."
   },
   {
     "secondaryCategories": [],
