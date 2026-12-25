@@ -75,12 +75,13 @@ const REGLAS: Regla[] = [
     aplica: (t) => t.freePlan.creditReset === 'one_off',
     choca: /(?<!\bno vuelven )\b(al mes|cada mes|mensual(es)?|al día|cada día|diari[oa]s?|a la semana|semanal(es)?)\b/i,
     /*
-     * Dos cosas que vuelven y no son los créditos: un tope de mensajes (v0:
-     * «siete mensajes al día») y la asignación que conservan las cuentas
+     * Tres cosas que vuelven y no son los créditos: un tope de mensajes (v0:
+     * «siete mensajes al día»), uno de ejecuciones (Dify: 500 al mes, aparte de
+     * sus 200 créditos de una sola vez) y la asignación que conservan las cuentas
      * anteriores a un cambio (v0, 17 de octubre de 2026: las cuentas gratuitas
      * de antes siguen con 5 $ al mes; las nuevas, una sola vez).
      */
-    ignora: new RegExp(`${DE_PAGO_O_PRUEBA.source}|no vuelven|mensajes|cuentas (gratuitas )?anteriores`, 'i'),
+    ignora: new RegExp(`${DE_PAGO_O_PRUEBA.source}|no vuelven|mensajes|ejecuciones de aplicaciones|cuentas (gratuitas )?anteriores`, 'i'),
   },
   {
     id: 'cuota que vuelve contada como de una vez',

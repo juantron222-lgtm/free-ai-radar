@@ -38,7 +38,7 @@ const HOY = new Date().toISOString().slice(0, 10);
 const CACHE = join(ROOT, '.data/vigilante', HOY);
 const SALIDA = join(ROOT, 'docs/vigilante');
 const PAUSA_MS = 1500;
-const EN_PARALELO = 4;
+const EN_PARALELO = Number(process.env.VIGILANTE_PARALELO) || 4;
 
 const solo = process.argv.find((a) => a.startsWith('--solo='))?.slice(7).split(',');
 
@@ -96,7 +96,8 @@ async function main() {
     const h = new URL(u).hostname;
     porSitio.set(h, [...(porSitio.get(h) ?? []), u]);
   }
-  const colas = [...porSitio.values()];
+  // Los sitios con más páginas primero: si no, el último alarga él solo la pasada.
+  const colas = [...porSitio.values()].sort((a, b) => b.length - a.length);
 
   const browser = await chromium.launch();
   const contexto = await browser.newContext({

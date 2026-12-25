@@ -1623,5 +1623,19 @@
     "luminancia": 57,
     "cobertura": 1,
     "placa": "ninguna"
+  },
+  "gemini-helium": {
+    "ruta": "/logos/gemini-helium.png",
+    "sourceUrl": "https://www.gstatic.com/images/branding/productlogos/ai_studio/v1/web-512dp/logo_ai_studio_color_1x_web_512dp.png",
+    "sourceKind": "favicon",
+    "formatoOriginal": "png",
+    "descubiertoEn": "https://ai.google.dev/gemini-api/docs/models",
+    "ancho": 128,
+    "alto": 128,
+    "bytes": 3897,
+    "obtenidoEl": "2026-12-25",
+    "luminancia": 135,
+    "cobertura": 0.5,
+    "placa": "tema"
   }
 }
