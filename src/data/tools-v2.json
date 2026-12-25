@@ -952,7 +952,7 @@
     "name": "ChatGPT",
     "tagline": "Plan gratuito con cuenta obligatoria: conversaciones de texto cotidianas ilimitadas; el resto de herramientas, con límites que no publica.",
     "descriptionShort": "El asistente de OpenAI en el navegador y en móvil. Su plan gratuito da conversaciones de texto cotidianas ilimitadas —sujetas a medidas contra el abuso— y límites propios, sin cifra publicada, para archivos, imágenes, voz y otras herramientas. Exige cuenta. En diciembre de 2026 usa GPT-6 Luna por defecto, y OpenAI cambia esa asignación sin aviso.",
-    "descriptionLong": "ChatGPT es el asistente de OpenAI. El plan gratuito da conversación con capacidades de texto y visión, generación de imágenes, navegación web, análisis de archivos y GPTs, además de la conversación por voz en la aplicación móvil. Hace falta crear una cuenta. El 30 de agosto de 2026, el modelo asignado por defecto era GPT-5.6 Luna, sin acceso a GPT-5.6 Sol. Esa asignación la decide OpenAI y ha cambiado varias veces, así que la fecha forma parte del dato.",
+    "descriptionLong": "ChatGPT es el asistente de OpenAI. El plan gratuito da conversación con capacidades de texto y visión, generación de imágenes, navegación web, análisis de archivos y GPTs, además de la conversación por voz en la aplicación móvil. Hace falta crear una cuenta. El 25 de diciembre de 2026, el modelo asignado por defecto es GPT-6 Luna. Esa asignación la decide OpenAI y ha cambiado varias veces, así que la fecha forma parte del dato.",
     "kind": "app",
     "verification": "partially_verified",
     "nextReviewAt": "2027-02-14",
